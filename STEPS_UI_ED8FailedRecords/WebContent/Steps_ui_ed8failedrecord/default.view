@@ -1,0 +1,154 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<view>
+  <property name='pageManagedBean' value='Steps_ui_ed8failedrecorddefaultviewview' />
+  <property name='preferencesBean' value='Steps_ui_ed8failedrecord' />
+  <design-time-attribute name='portlet' value='STEPS_UI_ED8FailedRecord' />
+  <control component-type='com.webmethods.caf.faces.output.ErrorMessages' renderer-type='com.webmethods.caf.faces.output.ErrorMessages'>
+  </control>
+  <control component-type='javax.faces.HtmlForm' renderer-type='javax.faces.Form'>
+    <property name='defaultFocus' value='_first' />
+    <property name='id' value='defaultForm' />
+    <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+      <property name='id' value='ED8Form' />
+      <property name='label' value='Process ED8CSVRecords' />
+      <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+        <property name='id' value='propertyLine' />
+        <property name='label' value='ED8Flat File Name' />
+        <control component-type='com.webmethods.caf.faces.input.File' renderer-type='com.webmethods.caf.faces.input.File'>
+          <validator validator-id='com.webmethods.caf.faces.validator.ExactRegExp'>
+            <property name='customErrorMsg' value='File should end with .CSV extension.' />
+            <property name='pattern' value='^.*\.(CSV|csv)$' />
+            <property name='showCAFErrorMsg' value='false' />
+          </validator>
+          <property name='id' value='file' />
+          <property name='onblur' value=' ' />
+          <property name='onchange' value=' ' />
+          <property name='onclick' value=' ' />
+          <property name='ondblclick' value=' ' />
+          <property name='onfocus' value=' ' />
+          <property name='onkeydown' value=' ' />
+          <property name='onkeypress' value=' ' />
+          <property name='onkeyup' value=' ' />
+          <property name='onmousedown' value=' ' />
+          <property name='onmousemove' value=' ' />
+          <property name='onmouseout' value=' ' />
+          <property name='onmouseover' value=' ' />
+          <property name='onmouseup' value=' ' />
+          <property name='onselect' value=' ' />
+          <property name='required' value='true' />
+          <property name='title' value='Select ED8 CSV file from...' />
+          <property name='value' value='#{Steps_ui_ed8failedrecorddefaultviewview.attachFileItem}' />
+          <property name='width' value='input20' />
+        </control>
+        <control component-type='javax.faces.HtmlCommandButton' renderer-type='javax.faces.Button'>
+          <property name='action' value='#{Steps_ui_ed8failedrecorddefaultviewview.fetchED8FailedRecordsAction}' />
+          <property name='id' value='htmlCommandButton' />
+          <property name='value' value='insert text here' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.tree.AsyncTree' renderer-type='com.webmethods.caf.faces.tree.AsyncTree'>
+        <property name='footerClass' value='portlet-section-footer' />
+        <property name='headerClass' value='portlet-section-subheader' />
+        <property name='id' value='asyncTree' />
+        <property name='onclick' value=' ' />
+        <property name='ondblclick' value=' ' />
+        <property name='onkeydown' value=' ' />
+        <property name='onkeypress' value=' ' />
+        <property name='onkeyup' value=' ' />
+        <property name='onmousedown' value=' ' />
+        <property name='onmousemove' value=' ' />
+        <property name='onmouseout' value=' ' />
+        <property name='onmouseover' value=' ' />
+        <property name='onmouseup' value=' ' />
+        <property name='rowClasses' value='portlet-section-body,portlet-section-alternate' />
+        <property name='selectedRowClass' value='portlet-section-selected' />
+        <property name='style' value='table {&#13;&#10;border: none;&#13;&#10;border-collapse: collapse;&#13;&#10;}&#13;&#10;table td {&#13;&#10;border-left : 1px solid black;&#13;&#10;border-right : 1px solid black;&#13;&#10;}&#13;&#10;table td:first-child{&#13;&#10;border-left : none;&#13;&#10;}&#13;&#10;table td:last-child{&#13;&#10;border-right : none;&#13;&#10;}' />
+        <property name='value' value='#{Steps_ui_ed8failedrecorddefaultviewview.steps_ui_ed8failedrecords1ListProvider}' />
+        <property name='var' value='steps_ui_ed8failedrecords1List' />
+        <property name='width' value='100%' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText' />
+            <property name='value' value='Tree of failed ED8 Records' />
+          </control>
+        </facet>
+        <facet name='footer'>
+          <control component-type='com.webmethods.caf.faces.table.PrevNext' renderer-type='com.webmethods.caf.faces.table.PrevNext'>
+            <property name='id' value='prevNext' />
+            <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+              <property name='id' value='blockPanel' />
+              <property name='style' value='text-align:center;' />
+              <control component-type='com.webmethods.caf.faces.table.DataTotal' renderer-type='com.webmethods.caf.faces.table.DataTotal'>
+                <property name='id' value='dataTotal' />
+              </control>
+            </control>
+          </control>
+        </facet>
+        <control component-type='com.webmethods.caf.faces.tree.TreeControl' renderer-type='com.webmethods.caf.faces.tree.TreeControl'>
+          <property name='id' value='treeControl' />
+          <property name='sort' value='#{steps_ui_ed8failedrecords1List.nodeName}' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText2' />
+            <property name='value' value='#{steps_ui_ed8failedrecords1List.nodeName}' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.table.HiddenColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+          <property name='id' value='hiddenColumn' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText1' />
+            <property name='value' value='#{steps_ui_ed8failedrecords1List.studRefId}' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+          <property name='id' value='htmlTableColumn' />
+          <property name='label' value='Stud Session Id' />
+          <property name='sort' value='#{steps_ui_ed8failedrecords1List.studSessionId}' />
+          <facet name='header'>
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText4' />
+              <property name='value' value='Stud Session Id' />
+            </control>
+          </facet>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText3' />
+            <property name='value' value='#{steps_ui_ed8failedrecords1List.studSessionId}' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+          <property name='id' value='htmlTableColumn1' />
+          <property name='label' value='Stud Course Year ID' />
+          <property name='sort' value='#{steps_ui_ed8failedrecords1List.studCourseYearID}' />
+          <facet name='header'>
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText6' />
+              <property name='value' value='Stud Course Year ID' />
+            </control>
+          </facet>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText5' />
+            <property name='value' value='#{steps_ui_ed8failedrecords1List.studCourseYearID}' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+          <property name='id' value='htmlTableColumn2' />
+          <property name='label' value='Record Failed Reason' />
+          <property name='sort' value='#{steps_ui_ed8failedrecords1List.recordFailedReason}' />
+          <facet name='header'>
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText8' />
+              <property name='value' value='Record Failed Reason' />
+            </control>
+          </facet>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText7' />
+            <property name='value' value='#{steps_ui_ed8failedrecords1List.recordFailedReason}' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+        <property name='id' value='script1' />
+        <property name='value' value='#{Steps_ui_ed8failedrecorddefaultviewview.clientSideMessageQueue}' />
+      </control>
+    </control>
+  </control>
+</view>

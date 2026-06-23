@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions xmlns:tns="http://WMSTEPSIS/STEPS_UI_Maintenance/DSAAllowances/WSD/isSessToBeAdded_WSD" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" name="isSessToBeAdded_WSD" targetNamespace="http://WMSTEPSIS/STEPS_UI_Maintenance/DSAAllowances/WSD/isSessToBeAdded_WSD">
+  <wsdl:types>
+    <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/STEPS_UI_Maintenance/DSAAllowances/WSD/isSessToBeAdded_WSD" targetNamespace="http://WMSTEPSIS/STEPS_UI_Maintenance/DSAAllowances/WSD/isSessToBeAdded_WSD">
+          <xsd:complexType name="isSessionToBeAdded">
+            <xsd:sequence>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="isSessionToBeAddedResponse">
+            <xsd:sequence>
+              <xsd:element name="isSession" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        			<xsd:element name="isSessionToBeAdded" type="tns:isSessionToBeAdded"/>
+			<xsd:element name="isSessionToBeAddedResponse" type="tns:isSessionToBeAddedResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="isSessToBeAdded_WSD_PortType_isSessionToBeAddedResponse">
+    <wsdl:part name="parameters" element="tns:isSessionToBeAddedResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="isSessToBeAdded_WSD_PortType_isSessionToBeAdded">
+    <wsdl:part name="parameters" element="tns:isSessionToBeAdded">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="isSessToBeAdded_WSD_PortType">
+    <wsdl:operation name="isSessionToBeAdded">
+      <wsdl:input message="tns:isSessToBeAdded_WSD_PortType_isSessionToBeAdded">
+    </wsdl:input>
+      <wsdl:output message="tns:isSessToBeAdded_WSD_PortType_isSessionToBeAddedResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_UI_Maintenance_DSAAllowances_WSD_isSessToBeAdded_WSD_Binder" type="tns:isSessToBeAdded_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="isSessionToBeAdded">
+      <soap:operation soapAction="STEPS_UI_Maintenance_DSAAllowances_WSD_isSessToBeAdded_WSD_Binder_isSessionToBeAdded" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="isSessToBeAdded_WSD">
+    <wsdl:port name="STEPS_UI_Maintenance_DSAAllowances_WSD_isSessToBeAdded_WSD_Port" binding="tns:STEPS_UI_Maintenance_DSAAllowances_WSD_isSessToBeAdded_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/STEPS_UI_Maintenance.DSAAllowances.WSD:isSessToBeAdded_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

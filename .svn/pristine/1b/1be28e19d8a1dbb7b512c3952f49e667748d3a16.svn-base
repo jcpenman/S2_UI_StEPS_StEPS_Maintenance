@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions xmlns:tns="http://WMSTEPSIS/STEPS_UI_Maintenance/QualityAssurance/WSD/getQAUsers_WSD" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" name="getQAUsers_WSD" targetNamespace="http://WMSTEPSIS/STEPS_UI_Maintenance/QualityAssurance/WSD/getQAUsers_WSD">
+  <wsdl:types>
+    <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/STEPS_UI_Maintenance/QualityAssurance/WSD/getQAUsers_WSD" xmlns:SOAP_ENC="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" targetNamespace="http://WMSTEPSIS/STEPS_UI_Maintenance/QualityAssurance/WSD/getQAUsers_WSD">
+          
+          <xsd:complexType name="getQAUsers">
+            <xsd:sequence>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="getQAUsersResponse">
+            <xsd:sequence>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+              <xsd:element name="QAUsers" nillable="true" type="tns:ArrayOfQAUser"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="QAUser">
+            <xsd:sequence>
+              <xsd:element name="username" nillable="true" type="xsd:string"/>
+              <xsd:element name="qa_type" nillable="true" type="xsd:string"/>
+              <xsd:element name="qa_level" nillable="true" type="xsd:string"/>
+              <xsd:element name="no_processed" nillable="true" type="xsd:string"/>
+              <xsd:element name="no_qa" nillable="true" type="xsd:string"/>
+              <xsd:element name="no_fail_qa" nillable="true" type="xsd:string"/>
+              <xsd:element name="last_updated_by" nillable="true" type="xsd:string"/>
+              <xsd:element name="last_updated_on" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="ArrayOfQAUser">
+<xsd:sequence>
+			<xsd:element name="ArrayOfQAUserItem" type="tns:QAUser" maxOccurs="unbounded"/>
+		</xsd:sequence>
+
+          </xsd:complexType>
+        			<xsd:element name="getQAUsers" type="tns:getQAUsers"/>
+			<xsd:element name="getQAUsersResponse" type="tns:getQAUsersResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="getQAUsers_WSD_PortType_getQAUsersResponse">
+    <wsdl:part name="parameters" element="tns:getQAUsersResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="getQAUsers_WSD_PortType_getQAUsers">
+    <wsdl:part name="parameters" element="tns:getQAUsers">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="getQAUsers_WSD_PortType">
+    <wsdl:operation name="getQAUsers">
+      <wsdl:input message="tns:getQAUsers_WSD_PortType_getQAUsers">
+    </wsdl:input>
+      <wsdl:output message="tns:getQAUsers_WSD_PortType_getQAUsersResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_UI_Maintenance_QualityAssurance_WSD_getQAUsers_WSD_Binder" type="tns:getQAUsers_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="getQAUsers">
+      <soap:operation soapAction="STEPS_UI_Maintenance_QualityAssurance_WSD_getQAUsers_WSD_Binder_getQAUsers" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="getQAUsers_WSD">
+    <wsdl:port name="STEPS_UI_Maintenance_QualityAssurance_WSD_getQAUsers_WSD_Port" binding="tns:STEPS_UI_Maintenance_QualityAssurance_WSD_getQAUsers_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/STEPS_UI_Maintenance.QualityAssurance.WSD:getQAUsers_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

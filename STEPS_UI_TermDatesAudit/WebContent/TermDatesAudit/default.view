@@ -1,0 +1,175 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<view>
+  <property name='pageManagedBean' value='TermDatesAuditDefaultviewView' />
+  <property name='preferencesBean' value='TermDatesAudit' />
+  <design-time-attribute name='portlet' value='TermDatesAudit' />
+  <control component-type='com.webmethods.caf.faces.output.ErrorMessages' renderer-type='com.webmethods.caf.faces.output.ErrorMessages'>
+    <property name='id' value='messages' />
+    <property name='rendered' value='false' />
+  </control>
+  <control component-type='com.webmethods.caf.faces.command.CommandForm' renderer-type='com.webmethods.caf.faces.Form'>
+    <property name='defaultFocus' value='_first' />
+    <property name='id' value='searchForm' />
+    <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+      <property name='id' value='searchBlockPanel' />
+      <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+        <property name='id' value='searchCriteriaPropertyGroup' />
+        <property name='label' value='Term Dates Audit - Search Criteria' />
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='id' value='institutionCodePropertyLine' />
+          <property name='label' value='Institution Code' />
+          <property name='style' value='margin-top:10px;' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+            <property name='id' value='institutionCodeInputText' />
+            <property name='maxlength' value='5' />
+            <property name='value' value='#{TermDatesAuditDefaultviewView.executeSearch.parameters.executeSearch.searchCriteria.instCode}' />
+            <property name='width' value='input20' />
+          </control>
+          <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+            <property name='disabled' value='true' />
+            <property name='id' value='institutionNameInputText' />
+            <property name='readonly' value='true' />
+            <property name='style' value='margin-left:20px;' />
+            <property name='value' value='#{TermDatesAuditDefaultviewView.executeSearch.result.searchCriteriaValidation.matchedInstitutionName}' />
+            <property name='width' value='input40' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='id' value='courseCodePropertyLine' />
+          <property name='label' value='Course Code' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+            <property name='id' value='courseCodeInputText' />
+            <property name='maxlength' value='4' />
+            <property name='value' value='#{TermDatesAuditDefaultviewView.executeSearch.parameters.executeSearch.searchCriteria.crseCode}' />
+            <property name='width' value='input20' />
+          </control>
+          <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+            <property name='disabled' value='true' />
+            <property name='id' value='courseNameInputText' />
+            <property name='readonly' value='true' />
+            <property name='style' value='margin-left:20px;' />
+            <property name='value' value='#{TermDatesAuditDefaultviewView.executeSearch.result.searchCriteriaValidation.matchedCourseName}' />
+            <property name='width' value='input40' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='id' value='userIdPropertyLine' />
+          <property name='label' value='User ID' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+            <property name='id' value='userIdInputText' />
+            <property name='maxlength' value='15' />
+            <property name='value' value='#{TermDatesAuditDefaultviewView.executeSearch.parameters.executeSearch.searchCriteria.username}' />
+            <property name='width' value='input20' />
+          </control>
+          <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+            <property name='disabled' value='true' />
+            <property name='id' value='employeeNameInputText' />
+            <property name='readonly' value='true' />
+            <property name='style' value='margin-left:20px;' />
+            <property name='value' value='#{TermDatesAuditDefaultviewView.executeSearch.result.searchCriteriaValidation.matchedEmployeeName}' />
+            <property name='width' value='input40' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='id' value='dateFromPropertyLine' />
+          <property name='label' value='Date From' />
+          <control component-type='com.webmethods.caf.faces.input.DateInput' renderer-type='com.webmethods.caf.faces.input.DateInput'>
+            <property name='id' value='dateFromInput' />
+            <property name='showTime' value='false' />
+            <property name='showTimezone' value='false' />
+            <property name='value' value='#{TermDatesAuditDefaultviewView.executeSearch.parameters.executeSearch.searchCriteria.dateFrom}' />
+            <property name='valuePattern' value='dd/MM/yyyy' />
+            <property name='width' value='input6' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='id' value='dateToPropertyLine' />
+          <property name='label' value='Date To' />
+          <control component-type='com.webmethods.caf.faces.input.DateInput' renderer-type='com.webmethods.caf.faces.input.DateInput'>
+            <property name='id' value='dateToInput' />
+            <property name='showTime' value='false' />
+            <property name='showTimezone' value='false' />
+            <property name='value' value='#{TermDatesAuditDefaultviewView.executeSearch.parameters.executeSearch.searchCriteria.dateTo}' />
+            <property name='valuePattern' value='dd/MM/yyyy' />
+            <property name='width' value='input6' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='id' value='searchButtonsPropertyLine' />
+          <property name='style' value='margin-top:10px;margin-bottom:5px;' />
+          <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+            <property name='action' value='#{TermDatesAuditDefaultviewView.executeSearchButton_action}' signature='java.lang.String action()' />
+            <property name='id' value='executeSearchButton' />
+            <property name='refresh' value='searchForm, resultsForm' />
+            <property name='value' value='Search' />
+            <property name='width' value='button10' />
+          </control>
+          <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+            <property name='action' value='#{TermDatesAuditDefaultviewView.clearSearchButton_action}' signature='java.lang.String action()' />
+            <property name='id' value='clearSearchButton' />
+            <property name='onclick' value='var dateFrom = CAF.model(&apos;#{activePageBean.clientIds[&apos;dateFromInput&apos;]}&apos;);&#13;&#10;dateFrom.setValue(null);&#13;&#10;&#13;&#10;var dateTo = CAF.model(&apos;#{activePageBean.clientIds[&apos;dateToInput&apos;]}&apos;);&#13;&#10;dateTo.setValue(null);' />
+            <property name='refresh' value='searchForm, resultsForm' />
+            <property name='style' value='margin-left:10px;' />
+            <property name='value' value='Clear' />
+            <property name='width' value='button10' />
+          </control>
+          <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+            <property name='id' value='button' />
+            <property name='rendered' value='false' />
+            <property name='style' value='margin-left:10px;' />
+            <property name='value' value='PUBLISH BUTTON !!!' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='id' value='searchValidationMsgPropertyLine' />
+          <property name='style' value='margin-bottom:5px;' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+            <property name='id' value='htmlOutputText' />
+            <property name='style' value='color: red' />
+            <property name='value' value='#{TermDatesAuditDefaultviewView.executeSearch.result.searchCriteriaValidation.searchCriteriaValidationMsg}' />
+          </control>
+        </control>
+      </control>
+    </control>
+  </control>
+  <control component-type='com.webmethods.caf.faces.command.CommandForm' renderer-type='com.webmethods.caf.faces.Form'>
+    <property name='defaultFocus' value='_first' />
+    <property name='id' value='resultsForm' />
+    <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+      <property name='id' value='resultsBlockPanel' />
+      <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+        <property name='id' value='resultsPropertyGroup' />
+        <property name='label' value='Term Dates Audit - Results' />
+        <control component-type='com.webmethods.caf.faces.list.Tabs' renderer-type='com.webmethods.caf.faces.list.Tabs'>
+          <property name='id' value='resultsTabs' />
+          <property name='rows' value='0' />
+          <property name='selected' value='#{row[0] == TermDatesAuditDefaultviewView.displayedView}' />
+          <property name='value' value='#{TermDatesAuditDefaultviewView.views}' />
+          <property name='var' value='row' />
+          <control component-type='com.webmethods.caf.faces.command.async.Link' renderer-type='com.webmethods.caf.faces.command.async.Link'>
+            <property name='id' value='link' />
+            <property name='value' value='#{row[1]}' />
+            <control component-type='com.webmethods.caf.faces.component.script.CustomClientScript' renderer-type='com.webmethods.caf.faces.render.html.script.CustomClientScriptRenderer'>
+              <property name='code' value='if ( typeof selectedViewParameter == &quot;undefined&quot; ) {&#13;&#10;&#9;var selectedViewParameter;&#13;&#10;}&#13;&#10;&#13;&#10;CAF.model(&quot;#{activePageBean.clientIds[&apos;selectedViewHiddenInput&apos;]}&quot;).setValue(selectedViewParameter);&#13;&#10;' />
+              <property name='event' value='onclick' />
+              <property name='id' value='customClientScript' />
+              <control component-type='com.webmethods.caf.faces.component.script.ScriptParameter' renderer-type='com.webmethods.caf.faces.render.html.script.ScriptParameterRenderer'>
+                <property name='name' value='selectedViewParameter' />
+                <property name='value' value='#{row[0]}' />
+                <property name='valueType' value='string' />
+              </control>
+            </control>
+          </control>
+        </control>
+        <control component-type='javax.faces.HtmlInputHidden' renderer-type='com.webmethods.caf.faces.Hidden'>
+          <property name='id' value='selectedViewHiddenInput' />
+          <property name='value' value='#{TermDatesAuditDefaultviewView.displayedView}' />
+        </control>
+        <control component-type='com.webmethods.caf.faces.logic.ImportTemplate' renderer-type=''>
+          <property name='id' value='importTemplateInstitute' />
+          <property name='value' value='#{TermDatesAuditDefaultviewView.displayedView}' />
+        </control>
+      </control>
+    </control>
+  </control>
+</view>

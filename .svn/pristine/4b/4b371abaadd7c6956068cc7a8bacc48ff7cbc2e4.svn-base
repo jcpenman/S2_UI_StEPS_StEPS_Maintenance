@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions xmlns:tns="http://WMSTEPSIS/STEPS_UI_Maintenance/HEIContactDetails/WSD/deleteInstContactEmail" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" name="deleteInstContactEmail" targetNamespace="http://WMSTEPSIS/STEPS_UI_Maintenance/HEIContactDetails/WSD/deleteInstContactEmail">
+  <wsdl:types>
+    <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/STEPS_UI_Maintenance/HEIContactDetails/WSD/deleteInstContactEmail" targetNamespace="http://WMSTEPSIS/STEPS_UI_Maintenance/HEIContactDetails/WSD/deleteInstContactEmail">
+          <xsd:complexType name="deleteInstContactEmail">
+            <xsd:sequence>
+              <xsd:element name="instContactEmails" nillable="true" type="tns:InstContactEmails"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="InstContactEmails">
+            <xsd:sequence>
+              <xsd:element name="INST_CODE_ID" nillable="true" type="xsd:string"/>
+              <xsd:element name="INST_CODE" nillable="true" type="xsd:string"/>
+              <xsd:element name="EMAIL_ADDRESS" nillable="true" type="xsd:string"/>
+              <xsd:element name="FEE_REPORT" nillable="true" type="xsd:string"/>
+              <xsd:element name="STATUS_REPORT" nillable="true" type="xsd:string"/>
+              <xsd:element name="LAST_UPDATED_BY" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="deleteInstContactEmailResponse">
+            <xsd:sequence>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        			<xsd:element name="deleteInstContactEmail" type="tns:deleteInstContactEmail"/>
+			<xsd:element name="deleteInstContactEmailResponse" type="tns:deleteInstContactEmailResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="deleteInstContactEmail_PortType_deleteInstContactEmail">
+    <wsdl:part name="parameters" element="tns:deleteInstContactEmail">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="deleteInstContactEmail_PortType_deleteInstContactEmailResponse">
+    <wsdl:part name="parameters" element="tns:deleteInstContactEmailResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="deleteInstContactEmail_PortType">
+    <wsdl:operation name="deleteInstContactEmail">
+      <wsdl:input message="tns:deleteInstContactEmail_PortType_deleteInstContactEmail">
+    </wsdl:input>
+      <wsdl:output message="tns:deleteInstContactEmail_PortType_deleteInstContactEmailResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_UI_Maintenance_HEIContactDetails_WSD_deleteInstContactEmail_Binder" type="tns:deleteInstContactEmail_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="deleteInstContactEmail">
+      <soap:operation soapAction="STEPS_UI_Maintenance_HEIContactDetails_WSD_deleteInstContactEmail_Binder_deleteInstContactEmail" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="deleteInstContactEmail">
+    <wsdl:port name="STEPS_UI_Maintenance_HEIContactDetails_WSD_deleteInstContactEmail_Port" binding="tns:STEPS_UI_Maintenance_HEIContactDetails_WSD_deleteInstContactEmail_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/STEPS_UI_Maintenance.HEIContactDetails.WSD:deleteInstContactEmail"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

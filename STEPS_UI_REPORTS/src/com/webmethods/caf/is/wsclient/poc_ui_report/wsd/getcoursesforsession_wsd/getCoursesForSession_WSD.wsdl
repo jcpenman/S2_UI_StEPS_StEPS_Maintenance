@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions xmlns:tns="http://WMSTEPSIS/POC_UI_REPORT/WSD/getCoursesForSession_WSD" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" name="getCoursesForSession_WSD" targetNamespace="http://WMSTEPSIS/POC_UI_REPORT/WSD/getCoursesForSession_WSD">
+  <wsdl:types>
+    <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/POC_UI_REPORT/WSD/getCoursesForSession_WSD" xmlns:SOAP_ENC="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" targetNamespace="http://WMSTEPSIS/POC_UI_REPORT/WSD/getCoursesForSession_WSD">
+          
+          <xsd:complexType name="getCoursesForSession">
+            <xsd:sequence>
+              <xsd:element name="stud_session_id_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="pipelineOption" nillable="true" type="xsd:string" minOccurs="0"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="getCoursesForSessionResponse">
+            <xsd:sequence>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="ERROR_TEXT" nillable="true" type="xsd:string"/>
+              <xsd:element name="course" nillable="true" type="tns:course"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="course">
+            <xsd:sequence>
+              <xsd:element name="stud_crse_year_id" nillable="true" type="xsd:string"/>
+              <xsd:element name="inst_name" nillable="true" type="xsd:string"/>
+              <xsd:element name="crse_name" nillable="true" type="xsd:string"/>
+              <xsd:element name="crse_year_id" nillable="true" type="xsd:string"/>
+              <xsd:element name="crse_year_no" nillable="true" type="xsd:string"/>
+              <xsd:element name="application_status" nillable="true" type="xsd:string"/>
+              <xsd:element name="withdraw_date" nillable="true" type="xsd:string"/>
+              <xsd:element name="declaration_date" nillable="true" type="xsd:string"/>
+              <xsd:element name="date_applic_received" nillable="true" type="xsd:string"/>
+              <xsd:element name="period_start" nillable="true" type="xsd:string"/>
+              <xsd:element name="period_end" nillable="true" type="xsd:string"/>
+              <xsd:element name="termDates" nillable="true" type="tns:ArrayOftermDates"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="termDates">
+            <xsd:sequence>
+              <xsd:element name="term_start" nillable="true" type="xsd:string"/>
+              <xsd:element name="term_end" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="ArrayOftermDates">
+<xsd:sequence>
+			<xsd:element name="ArrayOftermDatesItem" type="tns:termDates" maxOccurs="unbounded"/>
+		</xsd:sequence>
+
+          </xsd:complexType>
+        			<xsd:element name="getCoursesForSession" type="tns:getCoursesForSession"/>
+			<xsd:element name="getCoursesForSessionResponse" type="tns:getCoursesForSessionResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="getCoursesForSession_WSD_PortType_getCoursesForSession">
+    <wsdl:part name="parameters" element="tns:getCoursesForSession">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="getCoursesForSession_WSD_PortType_getCoursesForSessionResponse">
+    <wsdl:part name="parameters" element="tns:getCoursesForSessionResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="getCoursesForSession_WSD_PortType">
+    <wsdl:operation name="getCoursesForSession">
+      <wsdl:input message="tns:getCoursesForSession_WSD_PortType_getCoursesForSession">
+    </wsdl:input>
+      <wsdl:output message="tns:getCoursesForSession_WSD_PortType_getCoursesForSessionResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="POC_UI_REPORT_WSD_getCoursesForSession_WSD_Binder" type="tns:getCoursesForSession_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="getCoursesForSession">
+      <soap:operation soapAction="POC_UI_REPORT_WSD_getCoursesForSession_WSD_Binder_getCoursesForSession" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="getCoursesForSession_WSD">
+    <wsdl:port name="POC_UI_REPORT_WSD_getCoursesForSession_WSD_Port" binding="tns:POC_UI_REPORT_WSD_getCoursesForSession_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/POC_UI_REPORT.WSD:getCoursesForSession_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

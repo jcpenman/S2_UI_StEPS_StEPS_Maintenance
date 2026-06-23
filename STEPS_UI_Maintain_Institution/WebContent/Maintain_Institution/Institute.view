@@ -1,0 +1,713 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<view>
+  <property name='pageManagedBean' value='Maintain_InstitutionInstituteView' />
+  <property name='preferencesBean' value='Maintain_Institution' />
+  <design-time-attribute name='portlet' value='Maintain_Institution' />
+  <control component-type='com.webmethods.caf.faces.output.ErrorMessages' renderer-type='com.webmethods.caf.faces.output.ErrorMessages'>
+    <property name='id' value='messages' />
+  </control>
+  <control component-type='com.webmethods.caf.faces.command.CommandForm' renderer-type='com.webmethods.caf.faces.Form'>
+    <property name='defaultFocus' value='_first' />
+    <property name='id' value='instituteForm' />
+    <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+      <property name='id' value='instituteDetails' />
+      <property name='label' value='Institution Details' />
+      <facet name='label'>
+        <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+          <property name='id' value='script' />
+          <property name='rendered' value='#{Maintain_InstitutionInstituteView.transaction.isValid==false}' />
+          <property name='value' value='if(CAF.model(&quot;#{activePageBean.clientIds[&apos;validationBlockPanel&apos;]}&quot;)!=null) {&#13;&#10;&#9;CAF.model(&quot;#{activePageBean.clientIds[&apos;validationBlockPanel&apos;]}&quot;).refresh();&#13;&#10;} &#13;&#10;&#13;&#10;if(CAF.model(&quot;#{activePageBean.clientIds[&apos;validationModal&apos;]}&quot;)!=null) {&#13;&#10;&#9;CAF.model(&quot;#{activePageBean.clientIds[&apos;validationModal&apos;]}&quot;).show();&#13;&#10;} &#13;&#10;' />
+        </control>
+      </facet>
+      <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertySubGroup'>
+        <property name='disabled' value='#{Maintain_InstitutionInstituteView.courseLocked eq &quot;N&quot; || Maintain_InstitutionInstituteView.courseLockedByAnother eq &quot;Y&quot; || Maintain_InstitutionInstituteView.maintain_Institution.currentInst.currentInstCode==null || Maintain_InstitutionInstituteView.maintain_Institution.currentInst.currentInstCode== &apos;&apos;}' />
+        <property name='id' value='propertySubGroup3' />
+        <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+          <property name='id' value='currentInstPanel' />
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='id' value='propertyLine73' />
+            <property name='label' value='Institution Name' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='disabled' value='#{(!securityRoles[&quot;STEPSTermDatesEditAll&quot;]) &amp;&amp; (!securityRoles[&quot;STEPSTermDatesUnrestricted&quot;])}' />
+              <property name='id' value='htmlInputText23' />
+              <property name='maxlength' value='50' />
+              <property name='value' value='#{Maintain_InstitutionInstituteView.currentInst.currentInstName}' />
+              <property name='width' value='input40' />
+            </control>
+          </control>
+        </control>
+      </control>
+      <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+        <property name='id' value='blockPanel1' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+          <property name='id' value='staticRow1' />
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='id' value='staticCell2' />
+            <property name='width' value='50%' />
+            <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertySubGroup'>
+              <property name='disabled' value='#{Maintain_InstitutionInstituteView.courseLocked eq &quot;N&quot; || Maintain_InstitutionInstituteView.courseLockedByAnother eq &quot;Y&quot; || Maintain_InstitutionInstituteView.maintain_Institution.currentInst.currentInstCode==null || Maintain_InstitutionInstituteView.maintain_Institution.currentInst.currentInstCode== &apos;&apos;}' />
+              <property name='id' value='propertySubGroup' />
+              <property name='label' value='Contact Details' />
+              <property name='style' value='min-height:210px' />
+              <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                <property name='id' value='propertyLine9' />
+                <property name='label' value='Post Code' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+                  <property name='disabled' value='#{(!securityRoles[&quot;STEPSTermDatesEditAll&quot;]) &amp;&amp; (!securityRoles[&quot;STEPSTermDatesUnrestricted&quot;])}' />
+                  <property name='id' value='htmlInputText4' />
+                  <property name='maxlength' value='8' />
+                  <property name='value' value='#{Maintain_InstitutionInstituteView.currentInstDetails.postCode}' />
+                  <property name='width' value='input8' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                <property name='id' value='propertyLine10' />
+                <property name='label' value='Property ID' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+                  <property name='disabled' value='#{(!securityRoles[&quot;STEPSTermDatesEditAll&quot;]) &amp;&amp; (!securityRoles[&quot;STEPSTermDatesUnrestricted&quot;])}' />
+                  <property name='id' value='htmlInputText5' />
+                  <property name='maxlength' value='32' />
+                  <property name='value' value='#{Maintain_InstitutionInstituteView.currentInstDetails.propertyID}' />
+                  <property name='width' value='input30' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                <property name='id' value='propertyLine11' />
+                <property name='label' value='Address' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+                  <property name='disabled' value='#{(!securityRoles[&quot;STEPSTermDatesEditAll&quot;]) &amp;&amp; (!securityRoles[&quot;STEPSTermDatesUnrestricted&quot;])}' />
+                  <property name='id' value='htmlInputText6' />
+                  <property name='maxlength' value='65' />
+                  <property name='value' value='#{Maintain_InstitutionInstituteView.currentInstDetails.addressOne}' />
+                  <property name='width' value='input30' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                <property name='id' value='propertyLine12' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+                  <property name='disabled' value='#{(!securityRoles[&quot;STEPSTermDatesEditAll&quot;]) &amp;&amp; (!securityRoles[&quot;STEPSTermDatesUnrestricted&quot;])}' />
+                  <property name='id' value='htmlInputText7' />
+                  <property name='maxlength' value='65' />
+                  <property name='value' value='#{Maintain_InstitutionInstituteView.currentInstDetails.addressTwo}' />
+                  <property name='width' value='input30' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                <property name='id' value='propertyLine13' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+                  <property name='disabled' value='#{(!securityRoles[&quot;STEPSTermDatesEditAll&quot;]) &amp;&amp; (!securityRoles[&quot;STEPSTermDatesUnrestricted&quot;])}' />
+                  <property name='id' value='htmlInputText8' />
+                  <property name='maxlength' value='32' />
+                  <property name='value' value='#{Maintain_InstitutionInstituteView.currentInstDetails.addressThree}' />
+                  <property name='width' value='input30' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                <property name='id' value='propertyLine14' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+                  <property name='disabled' value='#{(!securityRoles[&quot;STEPSTermDatesEditAll&quot;]) &amp;&amp; (!securityRoles[&quot;STEPSTermDatesUnrestricted&quot;])}' />
+                  <property name='id' value='htmlInputText9' />
+                  <property name='maxlength' value='32' />
+                  <property name='value' value='#{Maintain_InstitutionInstituteView.currentInstDetails.addressFour}' />
+                  <property name='width' value='input30' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                <property name='id' value='propertyLine15' />
+                <property name='label' value='Telephone Number' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+                  <property name='disabled' value='#{(!securityRoles[&quot;STEPSTermDatesEditAll&quot;]) &amp;&amp; (!securityRoles[&quot;STEPSTermDatesUnrestricted&quot;])}' />
+                  <property name='id' value='htmlInputText10' />
+                  <property name='maxlength' value='15' />
+                  <property name='value' value='#{Maintain_InstitutionInstituteView.currentInstDetails.telephone}' />
+                  <property name='width' value='input30' />
+                </control>
+              </control>
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='id' value='staticCell3' />
+            <property name='width' value='50%' />
+            <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertySubGroup'>
+              <property name='disabled' value='#{Maintain_InstitutionInstituteView.courseLocked eq &quot;N&quot; || Maintain_InstitutionInstituteView.courseLockedByAnother eq &quot;Y&quot; || Maintain_InstitutionInstituteView.maintain_Institution.currentInst.currentInstCode==null || Maintain_InstitutionInstituteView.maintain_Institution.currentInst.currentInstCode== &apos;&apos;}' />
+              <property name='id' value='propertySubGroup1' />
+              <property name='label' value='Institution Details' />
+              <property name='propertyGroupOverflow' value='true' />
+              <property name='style' value='min-height:210px' />
+              <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                <property name='id' value='propertyLine161' />
+                <property name='label' value='Type' />
+                <control component-type='com.webmethods.caf.faces.SelectOneMenu' renderer-type='com.webmethods.caf.faces.Menu'>
+                  <property name='disabled' value='#{(!securityRoles[&quot;STEPSTermDatesEditAll&quot;]) &amp;&amp; (!securityRoles[&quot;STEPSTermDatesUnrestricted&quot;])}' />
+                  <property name='disabledClass' value='disabled' />
+                  <property name='enabledClass' value='enabled' />
+                  <property name='id' value='htmlSelectOneMenu' />
+                  <property name='value' value='#{Maintain_InstitutionInstituteView.currentInstDetails.instType}' />
+                  <property name='width' value='input30' />
+                  <control component-type='javax.faces.SelectItem' renderer-type=''>
+                    <property name='id' value='nullSelectItem' />
+                    <property name='itemLabel' value='Please Select' />
+                  </control>
+                  <control component-type='javax.faces.SelectItems' renderer-type=''>
+                    <property name='id' value='InstType' />
+                    <property name='value' value='#{Maintain_InstitutionInstituteView.instTypeProvider}' />
+                  </control>
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                <property name='id' value='propertyLine17' />
+                <property name='label' value='Payment Method' />
+                <property name='rendered' value='false' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+                  <property name='disabled' value='#{(!securityRoles[&quot;STEPSTermDatesFinEditAll&quot;])}' />
+                  <property name='id' value='htmlInputText12' />
+                  <property name='value' value='#{Maintain_InstitutionInstituteView.currentInstDetails.paymentMethod}' />
+                  <property name='width' value='input30' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                <property name='id' value='propertyLine171' />
+                <property name='label' value='Payment Method' />
+                <control component-type='com.webmethods.caf.faces.SelectOneMenu' renderer-type='com.webmethods.caf.faces.Menu'>
+                  <property name='disabled' value='#{(!securityRoles[&quot;STEPSTermDatesFinEditAll&quot;])}' />
+                  <property name='disabledClass' value='disabled' />
+                  <property name='enabledClass' value='enabled' />
+                  <property name='id' value='htmlSelectOneMenu1' />
+                  <property name='value' value='#{Maintain_InstitutionInstituteView.currentInstDetails.paymentMethod}' />
+                  <property name='width' value='input30' />
+                  <control component-type='javax.faces.SelectItem' renderer-type=''>
+                    <property name='id' value='selectItem' />
+                    <property name='itemLabel' value='BACS' />
+                    <property name='itemValue' value='B' />
+                    <property name='value' value='Bacs' />
+                  </control>
+                  <control component-type='javax.faces.SelectItem' renderer-type=''>
+                    <property name='id' value='selectItem1' />
+                    <property name='itemLabel' value='CHEQUE' />
+                    <property name='itemValue' value='C' />
+                    <property name='value' value='Cheque' />
+                  </control>
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                <property name='id' value='propertyLine18' />
+                <property name='label' value='Location' />
+                <property name='rendered' value='false' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+                  <property name='disabled' value='#{(!securityRoles[&quot;STEPSTermDatesEditAll&quot;]) &amp;&amp; (!securityRoles[&quot;STEPSTermDatesUnrestricted&quot;])}' />
+                  <property name='id' value='htmlInputText13' />
+                  <property name='value' value='#{Maintain_InstitutionInstituteView.currentInstDetails.instLocation}' />
+                  <property name='width' value='input30' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                <property name='id' value='propertyLine1711' />
+                <property name='label' value='Location' />
+                <control component-type='com.webmethods.caf.faces.SelectOneMenu' renderer-type='com.webmethods.caf.faces.Menu'>
+                  <property name='disabled' value='#{(!securityRoles[&quot;STEPSTermDatesEditAll&quot;]) &amp;&amp; (!securityRoles[&quot;STEPSTermDatesUnrestricted&quot;])}' />
+                  <property name='disabledClass' value='disabled' />
+                  <property name='enabledClass' value='enabled' />
+                  <property name='id' value='htmlSelectOneMenu11' />
+                  <property name='value' value='#{Maintain_InstitutionInstituteView.currentInstDetails.instLocation}' />
+                  <property name='width' value='input30' />
+                  <control component-type='javax.faces.SelectItem' renderer-type=''>
+                    <property name='id' value='nullSelectitem' />
+                    <property name='itemLabel' value='Please Select' />
+                  </control>
+                  <control component-type='javax.faces.SelectItems' renderer-type=''>
+                    <property name='id' value='selectItems' />
+                    <property name='value' value='#{Maintain_InstitutionInstituteView.instLocationProvider}' />
+                  </control>
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                <property name='id' value='propertyLine19' />
+                <property name='label' value='PAMS' />
+                <control component-type='javax.faces.HtmlSelectBooleanCheckbox' renderer-type='com.webmethods.caf.faces.Checkbox'>
+                  <property name='disabled' value='#{(!securityRoles[&quot;STEPSTermDatesEditAll&quot;]) &amp;&amp; (!securityRoles[&quot;STEPSTermDatesUnrestricted&quot;])}' />
+                  <property name='id' value='htmlSelectBooleanCheckbox' />
+                  <property name='value' value='#{Maintain_InstitutionInstituteView.currentInstDetails.pams}' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                <property name='id' value='propertyLine20' />
+                <property name='label' value='Non-Publicly Funded' />
+                <control component-type='javax.faces.HtmlSelectBooleanCheckbox' renderer-type='com.webmethods.caf.faces.Checkbox'>
+                  <property name='disabled' value='#{(!securityRoles[&quot;STEPSTermDatesEditAll&quot;]) &amp;&amp; (!securityRoles[&quot;STEPSTermDatesUnrestricted&quot;])}' />
+                  <property name='id' value='htmlSelectBooleanCheckbox1' />
+                  <property name='value' value='#{Maintain_InstitutionInstituteView.currentInstDetails.nonPublicFunded}' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                <property name='id' value='propertyLine202' />
+                <property name='label' value='Include on DSA only HEI list' />
+                <control component-type='javax.faces.HtmlSelectBooleanCheckbox' renderer-type='com.webmethods.caf.faces.Checkbox'>
+                  <property name='disabled' value='#{(!securityRoles[&quot;STEPSTermDatesEditAll&quot;]) &amp;&amp; (!securityRoles[&quot;STEPSTermDatesUnrestricted&quot;])}' />
+                  <property name='id' value='htmlSelectBooleanCheckbox12' />
+                  <property name='value' value='#{Maintain_InstitutionInstituteView.currentInstDetails.dsaOnly}' />
+                </control>
+              </control>
+            </control>
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+          <property name='id' value='commandButtonsStaticRow' />
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='id' value='staticCell4' />
+            <property name='style' value='min-width:200px' />
+            <property name='width' value='10%' />
+            <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+              <property name='action' value='#{Maintain_InstitutionInstituteView.showAddInstitute_action}' signature='java.lang.String action()' />
+              <property name='disabled' value='#{(!securityRoles[&quot;STEPSTermDatesEditAll&quot;])}' />
+              <property name='id' value='showAddInstitute' />
+              <property name='refresh' value='instituteForm:addInstFieldsBlockPanel' />
+              <property name='toggle' value='instituteForm:addInstituteModalDialog' />
+              <property name='value' value='Add New Institution' />
+              <property name='width' value='button14' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <design-time-attribute name='rolledUp' value='false' />
+            <property name='id' value='staticCell6' />
+            <property name='width' value='10%' />
+            <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+              <property name='action' value='#{Maintain_InstitutionInstituteView.InstUpdateButton_action}' signature='java.lang.String action()' />
+              <property name='disabled' value='#{((!securityRoles[&quot;STEPSTermDatesEditAll&quot;]) &amp;&amp; (!securityRoles[&quot;STEPSTermDatesUnrestricted&quot;]) &amp;&amp; (!securityRoles[&quot;STEPSTermDatesFinEditAll&quot;])) || Maintain_InstitutionInstituteView.courseLocked eq &quot;N&quot; || Maintain_InstitutionInstituteView.courseLockedByAnother eq &quot;Y&quot; || Maintain_InstitutionInstituteView.maintain_Institution.currentInst.currentInstCode==null || Maintain_InstitutionInstituteView.maintain_Institution.currentInst.currentInstCode== &apos;&apos;}' />
+              <property name='id' value='InstUpdateButton' />
+              <property name='refresh' value='successConfirmationPropertyGroup, searchInstitutionForm:currentInstPanel,instituteDetails,addInstScriptBlockPanel' />
+              <property name='value' value='Update Institution' />
+              <property name='width' value='button14' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='id' value='staticCell7' />
+            <property name='width' value='80%' />
+          </control>
+        </control>
+      </control>
+      <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+        <property name='id' value='lockBlockPanel' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+          <property name='id' value='lockStaticRow' />
+          <property name='width' value='100%' />
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='id' value='lockPlaceholderStaticCell' />
+            <property name='width' value='25%' />
+            <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+              <property name='id' value='lockPlaceholderBlockPanel' />
+              <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                <property name='id' value='placeholderPropertyLine' />
+              </control>
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='align' value='left' />
+            <property name='id' value='courseLockMsgStaticCell' />
+            <property name='width' value='50%' />
+            <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+              <property name='id' value='courseLockMsgBlockPanel' />
+              <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                <property name='id' value='courseLockMsgPropertyLine' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                  <property name='id' value='courseLockMsgText' />
+                  <property name='style' value='color: purple; font-size: 12px;font-weight:bold;' />
+                  <property name='value' value='#{Maintain_InstitutionInstituteView.courseLockMessage}' />
+                </control>
+              </control>
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='align' value='right' />
+            <property name='id' value='lockButtonsStaticCell' />
+            <property name='width' value='25%' />
+            <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+              <property name='action' value='#{Maintain_InstitutionInstituteView.lockButton_action}' signature='java.lang.String action()' />
+              <property name='disabled' value='#{(!securityRoles[&quot;STEPSTermDatesEditAll&quot;]) &amp;&amp; (!securityRoles[&quot;STEPSTermDatesUnrestricted&quot;]) &amp;&amp; (!securityRoles[&quot;STEPSTermDatesRestricted&quot;]) &amp;&amp; (!securityRoles[&quot;STEPSTermDatesFinEditAll&quot;])}' />
+              <property name='id' value='lockButton' />
+              <property name='refresh' value='instituteDetails' />
+              <property name='rendered' value='#{Maintain_InstitutionInstituteView.courseLocked eq &quot;N&quot; and Maintain_InstitutionInstituteView.currentInst.currentInstCode ne null and Maintain_InstitutionInstituteView.currentInst.currentInstCode ne &apos;&apos;}' />
+              <property name='toggle' value='_none' />
+              <property name='value' value='Lock Institution' />
+              <property name='width' value='button14' />
+              <control component-type='javax.faces.Parameter' renderer-type=''>
+                <property name='name' value='lockCrseId' />
+              </control>
+              <control component-type='javax.faces.Parameter' renderer-type=''>
+                <property name='name' value='queryChange' />
+                <property name='value' value='N' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+              <property name='action' value='#{Maintain_InstitutionInstituteView.unLockButton_action}' signature='java.lang.String action()' />
+              <property name='id' value='unLockButton' />
+              <property name='refresh' value='instituteDetails' />
+              <property name='rendered' value='#{(securityRoles[&quot;STEPSTermDatesEditAll&quot;] &amp;&amp; Maintain_InstitutionInstituteView.courseLockedByAnother eq &quot;Y&quot;) || (Maintain_InstitutionInstituteView.courseLocked eq &quot;Y&quot; and Maintain_InstitutionInstituteView.currentInst.currentInstCode ne null and Maintain_InstitutionInstituteView.courseLockedByAnother eq &quot;N&quot;)}' />
+              <property name='toggle' value='_none' />
+              <property name='value' value='Unlock Institution' />
+              <property name='width' value='button14' />
+              <control component-type='javax.faces.Parameter' renderer-type=''>
+                <property name='name' value='lockCrseId' />
+              </control>
+              <control component-type='javax.faces.Parameter' renderer-type=''>
+                <property name='name' value='queryChange' />
+                <property name='value' value='N' />
+              </control>
+            </control>
+          </control>
+        </control>
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.ModalDialog' renderer-type='com.webmethods.caf.faces.panel.ModalDialog'>
+      <design-time-attribute name='rolledUp' value='false' />
+      <property name='id' value='addInstituteModalDialog' />
+      <property name='progressFlashOnComplete' value='false' />
+      <property name='width' value='65%' />
+      <facet name='title'>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+          <property name='id' value='htmlOutputText' />
+          <property name='raw' value='true' />
+          <property name='value' value='Add New Institution' />
+        </control>
+      </facet>
+      <facet name='submit'>
+        <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+          <property name='action' value='#{Maintain_InstitutionInstituteView.saveNewInst_action}' signature='java.lang.String action()' />
+          <property name='id' value='saveNewInst' />
+          <property name='refresh' value='successConfirmationPropertyGroup, instituteForm:addInstBlockPanel,searchInstitutionForm:currentInstPanel,instituteDetails' />
+          <property name='style' value='margin-right:10px' />
+          <property name='toggle' value='_none' />
+          <property name='value' value='Save' />
+          <property name='width' value='button8' />
+        </control>
+      </facet>
+      <facet name='cancel'>
+        <control component-type='com.webmethods.caf.faces.toggle.OneWayToggleButton' renderer-type='com.webmethods.caf.faces.toggle.OneWayToggleButton'>
+          <property name='for' value='instituteForm:addInstituteModalDialog' />
+          <property name='id' value='oneWayToggleButton' />
+          <property name='value' value='Cancel' />
+          <property name='width' value='button8' />
+        </control>
+      </facet>
+      <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+        <property name='id' value='addInstBlockPanel' />
+        <facet name='label'>
+          <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+            <property name='id' value='addInstScriptBlockPanel' />
+            <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+              <property name='id' value='addInstSuccess' />
+              <property name='rendered' value='#{Maintain_InstitutionInstituteView.transaction.isValid==true &amp;&amp; Maintain_InstitutionInstituteView.transaction.isTransactionSuccessful==true}' />
+              <property name='value' value='if(CAF.model(&quot;#{activePageBean.clientIds[&apos;instituteDetails&apos;]}&quot;) != null) {&#13;&#10;&#9;CAF.model(&quot;#{activePageBean.clientIds[&apos;instituteDetails&apos;]}&quot;).refresh();&#13;&#10;}&#13;&#10;&#13;&#10;if(CAF.model(&quot;#{activePageBean.clientIds[&apos;addInstituteModalDialog&apos;]}&quot;) != null) {&#13;&#10;&#9;CAF.model(&quot;#{activePageBean.clientIds[&apos;addInstituteModalDialog&apos;]}&quot;).hide();&#13;&#10;}&#13;&#10;&#13;&#10;if(CAF.model(&quot;#{activePageBean.clientIds[&apos;successConfirmationDialog&apos;]}&quot;)!=null) {&#13;&#10;&#9;CAF.model(&quot;#{activePageBean.clientIds[&apos;successConfirmationDialog&apos;]}&quot;).show();&#13;&#10;}&#9;' />
+            </control>
+            <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+              <property name='id' value='addInstError' />
+              <property name='rendered' value='#{Maintain_InstitutionInstituteView.transaction.isValid==false || Maintain_InstitutionInstituteView.transaction.isTransactionSuccessful==false}' />
+              <property name='value' value='if(CAF.model(&quot;#{activePageBean.clientIds[&apos;validationBlockPanel&apos;]}&quot;)!=null) {&#13;&#10;&#9;CAF.model(&quot;#{activePageBean.clientIds[&apos;validationBlockPanel&apos;]}&quot;).refresh();&#13;&#10;} &#13;&#10;&#13;&#10;if(CAF.model(&quot;#{activePageBean.clientIds[&apos;validationModal&apos;]}&quot;)!=null) {&#13;&#10;&#9;CAF.model(&quot;#{activePageBean.clientIds[&apos;validationModal&apos;]}&quot;).show();&#13;&#10;} &#13;&#10;' />
+            </control>
+          </control>
+        </facet>
+        <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+          <property name='id' value='addInstFieldsBlockPanel' />
+          <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+            <property name='id' value='blockPanel5' />
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine7231' />
+              <property name='label' value='Institution Code' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+                <property name='id' value='htmlInputText2231' />
+                <property name='maxlength' value='5' />
+                <property name='value' value='#{Maintain_InstitutionInstituteView.newInstDetails.currentInstCode}' />
+                <property name='width' value='input8' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine8221' />
+              <property name='label' value='HEI Institution Code' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+                <property name='id' value='htmlInputText3121' />
+                <property name='maxlength' value='4' />
+                <property name='value' value='#{Maintain_InstitutionInstituteView.newInstDetails.currentHEIInstCode}' />
+                <property name='width' value='input8' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine731' />
+              <property name='label' value='Institution Name' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+                <property name='id' value='htmlInputText231' />
+                <property name='maxlength' value='50' />
+                <property name='value' value='#{Maintain_InstitutionInstituteView.newInstDetails.currentInstName}' />
+                <property name='width' value='input40' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='id' value='staticRow11' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell21' />
+                <property name='width' value='50%' />
+                <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertySubGroup'>
+                  <property name='id' value='propertySubGroup2' />
+                  <property name='label' value='Contact Details' />
+                  <property name='style' value='min-height:210px' />
+                  <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                    <property name='id' value='propertyLine91' />
+                    <property name='label' value='Post Code' />
+                    <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+                      <property name='id' value='htmlInputText41' />
+                      <property name='maxlength' value='8' />
+                      <property name='value' value='#{Maintain_InstitutionInstituteView.newInstDetails.postCode}' />
+                      <property name='width' value='input8' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                    <property name='id' value='propertyLine101' />
+                    <property name='label' value='Property ID' />
+                    <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+                      <property name='id' value='htmlInputText51' />
+                      <property name='maxlength' value='32' />
+                      <property name='value' value='#{Maintain_InstitutionInstituteView.newInstDetails.propertyID}' />
+                      <property name='width' value='input30' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                    <property name='id' value='propertyLine111' />
+                    <property name='label' value='Address' />
+                    <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+                      <property name='id' value='htmlInputText61' />
+                      <property name='maxlength' value='65' />
+                      <property name='value' value='#{Maintain_InstitutionInstituteView.newInstDetails.addressOne}' />
+                      <property name='width' value='input30' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                    <property name='id' value='propertyLine121' />
+                    <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+                      <property name='id' value='htmlInputText71' />
+                      <property name='maxlength' value='65' />
+                      <property name='value' value='#{Maintain_InstitutionInstituteView.newInstDetails.addressTwo}' />
+                      <property name='width' value='input30' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                    <property name='id' value='propertyLine131' />
+                    <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+                      <property name='id' value='htmlInputText81' />
+                      <property name='maxlength' value='32' />
+                      <property name='value' value='#{Maintain_InstitutionInstituteView.newInstDetails.addressThree}' />
+                      <property name='width' value='input30' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                    <property name='id' value='propertyLine141' />
+                    <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+                      <property name='id' value='htmlInputText91' />
+                      <property name='maxlength' value='32' />
+                      <property name='value' value='#{Maintain_InstitutionInstituteView.newInstDetails.addressFour}' />
+                      <property name='width' value='input30' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                    <property name='id' value='propertyLine151' />
+                    <property name='label' value='Telephone Number' />
+                    <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+                      <property name='id' value='htmlInputText101' />
+                      <property name='maxlength' value='15' />
+                      <property name='value' value='#{Maintain_InstitutionInstituteView.newInstDetails.telephone}' />
+                      <property name='width' value='input30' />
+                    </control>
+                  </control>
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell31' />
+                <property name='width' value='50%' />
+                <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertySubGroup'>
+                  <property name='id' value='propertySubGroup11' />
+                  <property name='label' value='Institution Details' />
+                  <property name='style' value='min-height:210px' />
+                  <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                    <property name='id' value='propertyLine1612' />
+                    <property name='label' value='Type' />
+                    <control component-type='com.webmethods.caf.faces.SelectOneMenu' renderer-type='com.webmethods.caf.faces.Menu'>
+                      <property name='disabledClass' value='disabled' />
+                      <property name='enabledClass' value='enabled' />
+                      <property name='id' value='htmlSelectOneMenu2' />
+                      <property name='value' value='#{Maintain_InstitutionInstituteView.newInstDetails.instType}' />
+                      <property name='width' value='input30' />
+                      <control component-type='javax.faces.SelectItem' renderer-type=''>
+                        <property name='id' value='nullSelectItem1' />
+                        <property name='itemLabel' value='Please Select' />
+                      </control>
+                      <control component-type='javax.faces.SelectItems' renderer-type=''>
+                        <property name='id' value='InstType1' />
+                        <property name='value' value='#{Maintain_InstitutionInstituteView.instTypeProvider}' />
+                      </control>
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                    <property name='id' value='propertyLine1713' />
+                    <property name='label' value='Payment Method' />
+                    <control component-type='com.webmethods.caf.faces.SelectOneMenu' renderer-type='com.webmethods.caf.faces.Menu'>
+                      <property name='disabledClass' value='disabled' />
+                      <property name='enabledClass' value='enabled' />
+                      <property name='id' value='htmlSelectOneMenu12' />
+                      <property name='value' value='#{Maintain_InstitutionInstituteView.newInstDetails.paymentMethod}' />
+                      <property name='width' value='input30' />
+                      <control component-type='javax.faces.SelectItem' renderer-type=''>
+                        <property name='id' value='selectItem9' />
+                        <property name='itemLabel' value='BACS' />
+                        <property name='itemValue' value='B' />
+                        <property name='value' value='Bacs' />
+                      </control>
+                      <control component-type='javax.faces.SelectItem' renderer-type=''>
+                        <property name='id' value='selectItem12' />
+                        <property name='itemLabel' value='CHEQUE' />
+                        <property name='itemValue' value='C' />
+                        <property name='value' value='Cheque' />
+                      </control>
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                    <property name='id' value='propertyLine17111' />
+                    <property name='label' value='Location' />
+                    <control component-type='com.webmethods.caf.faces.SelectOneMenu' renderer-type='com.webmethods.caf.faces.Menu'>
+                      <property name='disabledClass' value='disabled' />
+                      <property name='enabledClass' value='enabled' />
+                      <property name='id' value='htmlSelectOneMenu111' />
+                      <property name='value' value='#{Maintain_InstitutionInstituteView.newInstDetails.instLocation}' />
+                      <property name='width' value='input30' />
+                      <control component-type='javax.faces.SelectItem' renderer-type=''>
+                        <property name='id' value='selectItem211' />
+                        <property name='itemLabel' value='Please Select' />
+                      </control>
+                      <control component-type='javax.faces.SelectItems' renderer-type=''>
+                        <property name='id' value='selectItems1' />
+                        <property name='value' value='#{Maintain_InstitutionInstituteView.instLocationProvider}' />
+                      </control>
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                    <property name='id' value='propertyLine191' />
+                    <property name='label' value='PAMS' />
+                    <control component-type='javax.faces.HtmlSelectBooleanCheckbox' renderer-type='com.webmethods.caf.faces.Checkbox'>
+                      <property name='id' value='htmlSelectBooleanCheckbox2' />
+                      <property name='value' value='#{Maintain_InstitutionInstituteView.newInstDetails.pams}' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                    <property name='id' value='propertyLine201' />
+                    <property name='label' value='Non-Publicly Funded' />
+                    <control component-type='javax.faces.HtmlSelectBooleanCheckbox' renderer-type='com.webmethods.caf.faces.Checkbox'>
+                      <property name='id' value='htmlSelectBooleanCheckbox11' />
+                      <property name='value' value='#{Maintain_InstitutionInstituteView.newInstDetails.nonPublicFunded}' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                    <property name='id' value='propertyLine2011' />
+                    <property name='label' value='Include on DSA only HEI list' />
+                    <control component-type='javax.faces.HtmlSelectBooleanCheckbox' renderer-type='com.webmethods.caf.faces.Checkbox'>
+                      <property name='id' value='htmlSelectBooleanCheckbox111' />
+                      <property name='value' value='#{Maintain_InstitutionInstituteView.newInstDetails.dsaOnly}' />
+                    </control>
+                  </control>
+                </control>
+              </control>
+            </control>
+          </control>
+        </control>
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.ModalDialog' renderer-type='com.webmethods.caf.faces.panel.ModalDialog'>
+      <property name='id' value='validationModal' />
+      <facet name='title'>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+          <property name='id' value='htmlOutputText1' />
+          <property name='raw' value='true' />
+          <property name='value' value='Validation Messages' />
+        </control>
+      </facet>
+      <facet name='submit'>
+        <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+          <property name='action' value='#{Maintain_InstitutionInstituteView.validationMsgConfirmBtn_action}' signature='java.lang.String action()' />
+          <property name='id' value='validationMsgConfirmBtn' />
+          <property name='refresh' value='_none' />
+          <property name='toggle' value='instituteForm:validationModal' />
+          <property name='value' value='OK' />
+          <property name='width' value='button8' />
+        </control>
+      </facet>
+      <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+        <property name='id' value='validationBlockPanel' />
+        <control component-type='com.webmethods.caf.faces.table.AsyncTable' renderer-type='com.webmethods.caf.faces.table.AsyncTable'>
+          <property name='footerClass' value='portlet-section-footer' />
+          <property name='headerClass' value='portlet-section-subheader' />
+          <property name='id' value='asyncTable' />
+          <property name='rowClasses' value='portlet-section-body,portlet-section-alternate' />
+          <property name='rows' value='10' />
+          <property name='selectedRowClass' value='portlet-section-selected' />
+          <property name='value' value='#{Maintain_InstitutionInstituteView.validationMessagesProvider}' />
+          <property name='var' value='validationMessage' />
+          <property name='width' value='100%' />
+          <facet name='footer'>
+            <control component-type='com.webmethods.caf.faces.table.PrevNext' renderer-type='com.webmethods.caf.faces.table.PrevNext'>
+              <property name='id' value='prevNext' />
+              <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+                <property name='id' value='blockPanel' />
+                <property name='style' value='text-align:center;' />
+                <control component-type='com.webmethods.caf.faces.table.DataTotal' renderer-type='com.webmethods.caf.faces.table.DataTotal'>
+                  <property name='id' value='dataTotal' />
+                </control>
+              </control>
+            </control>
+          </facet>
+          <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+            <property name='id' value='htmlTableColumn' />
+            <property name='label' value='Validation Message' />
+            <property name='sort' value='#{validationMessage}' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='id' value='htmlOutputText2' />
+              <property name='raw' value='true' />
+              <property name='value' value='#{validationMessage}' />
+            </control>
+          </control>
+        </control>
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.ModalDialog' renderer-type='com.webmethods.caf.faces.panel.ModalDialog'>
+      <property name='id' value='successConfirmationDialog' />
+      <property name='width' value='30%' />
+      <facet name='title'>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+          <property name='id' value='htmlOutputText5' />
+          <property name='raw' value='true' />
+          <property name='value' value='Success' />
+        </control>
+      </facet>
+      <facet name='cancel'>
+        <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+          <property name='action' value='#{Maintain_InstitutionInstituteView.successfulUpdateConfirmBtn_action}' signature='java.lang.String action()' />
+          <property name='id' value='successfulUpdateConfirmBtn' />
+          <property name='refresh' value='_none' />
+          <property name='toggle' value='instituteForm:successConfirmationDialog' />
+          <property name='value' value='OK' />
+          <property name='width' value='button8' />
+        </control>
+      </facet>
+      <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+        <property name='id' value='successConfirmationPropertyGroup' />
+        <control component-type='com.webmethods.caf.faces.output.FormattedText' renderer-type='com.webmethods.caf.faces.output.FormattedText'>
+          <property name='id' value='confirmSuccessSpacerText1' />
+          <property name='value' value='&#13;&#10;' />
+        </control>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+          <property name='id' value='htmlOutputText2' />
+          <property name='raw' value='true' />
+          <property name='value' value='#{Maintain_InstitutionInstituteView.transaction.successMessage}' />
+        </control>
+        <control component-type='com.webmethods.caf.faces.output.FormattedText' renderer-type='com.webmethods.caf.faces.output.FormattedText'>
+          <property name='id' value='confirmSuccessSpacerText2' />
+          <property name='value' value='&#13;&#10;' />
+        </control>
+      </control>
+    </control>
+  </control>
+</view>

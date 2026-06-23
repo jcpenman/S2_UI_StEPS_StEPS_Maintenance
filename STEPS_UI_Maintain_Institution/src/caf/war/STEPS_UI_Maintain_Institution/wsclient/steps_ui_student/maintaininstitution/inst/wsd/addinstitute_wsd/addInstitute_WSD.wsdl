@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions name="addInstitute_WSD" targetNamespace="http://saas204/STEPS_UI_Student.MaintainInstitution.Inst.Flow" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:soapjms="http://www.w3.org/2010/soapjms/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://saas204/STEPS_UI_Student.MaintainInstitution.Inst.Flow" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://saas204/STEPS_UI_Student.MaintainInstitution.Inst.Flow" xmlns:tns="http://saas204/STEPS_UI_Student.MaintainInstitution.Inst.Flow" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+          <xsd:element name="addInstitute" type="tns:addInstitute"/>
+          <xsd:element name="addInstituteResponse" type="tns:addInstituteResponse"/>
+          <xsd:complexType name="addInstitute">
+            <xsd:sequence>
+              <xsd:element name="instDetails" nillable="true" type="tns:InstDetails"/>
+              <xsd:element name="user_in" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="InstDetails">
+            <xsd:sequence>
+              <xsd:element name="InstCode" nillable="true" type="xsd:string"/>
+              <xsd:element name="HeiInstCode" nillable="true" type="xsd:string"/>
+              <xsd:element name="InstName" nillable="true" type="xsd:string"/>
+              <xsd:element name="PostCode" nillable="true" type="xsd:string"/>
+              <xsd:element name="PropertyID" nillable="true" type="xsd:string"/>
+              <xsd:element name="Addr_L1" nillable="true" type="xsd:string"/>
+              <xsd:element name="Addr_L2" nillable="true" type="xsd:string"/>
+              <xsd:element name="Addr_L3" nillable="true" type="xsd:string"/>
+              <xsd:element name="Addr_L4" nillable="true" type="xsd:string"/>
+              <xsd:element name="Tele_No" nillable="true" type="xsd:string"/>
+              <xsd:element name="Inst_Type_Id" nillable="true" type="xsd:string"/>
+              <xsd:element name="Pay_method" nillable="true" type="xsd:string"/>
+              <xsd:element name="Location_Ind" nillable="true" type="xsd:string"/>
+              <xsd:element name="Pams" nillable="true" type="xsd:string"/>
+              <xsd:element name="Non_Public_Fund" nillable="true" type="xsd:string"/>
+              <xsd:element name="DSA_Only" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="addInstituteResponse">
+            <xsd:sequence>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="addInstitute_WSD_PortType_addInstituteResponse">
+    <wsdl:part name="parameters" element="tns:addInstituteResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="addInstitute_WSD_PortType_addInstitute">
+    <wsdl:part name="parameters" element="tns:addInstitute">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="addInstitute_WSD_PortType">
+    <wsdl:operation name="addInstitute">
+      <wsdl:input message="tns:addInstitute_WSD_PortType_addInstitute">
+    </wsdl:input>
+      <wsdl:output message="tns:addInstitute_WSD_PortType_addInstituteResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_UI_Student_MaintainInstitution_Inst_Flow_addInstitute_WSD_Binder" type="tns:addInstitute_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="addInstitute">
+      <soap:operation soapAction="STEPS_UI_Student_MaintainInstitution_Inst_Flow_addInstitute_WSD_Binder_addInstitute" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="STEPS_UI_Student.MaintainInstitution.Inst.WSD.addInstitute_WSD">
+    <wsdl:port name="STEPS_UI_Student_MaintainInstitution_Inst_Flow_addInstitute_WSD_Port" binding="tns:STEPS_UI_Student_MaintainInstitution_Inst_Flow_addInstitute_WSD_Binder">
+      <soap:address location="http://s5957v:5555/ws/STEPS_UI_Student.MaintainInstitution.Inst.WSD:addInstitute_WSD/STEPS_UI_Student_MaintainInstitution_Inst_Flow_addInstitute_WSD_Port"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

@@ -1,0 +1,1191 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<view>
+  <property name='disableDynamicMessageUpdate' value='true' />
+  <property name='pageManagedBean' value='Oapsla_reportdefaultviewview' />
+  <property name='preferencesBean' value='Oapsla_report' />
+  <design-time-attribute name='portlet' value='OAPSLA_Report' />
+  <control component-type='com.webmethods.caf.faces.output.ErrorMessages' renderer-type='com.webmethods.caf.faces.output.ErrorMessages'>
+    <property name='rendered' value='false' />
+  </control>
+  <control component-type='javax.faces.HtmlForm' renderer-type='javax.faces.Form'>
+    <property name='defaultFocus' value='_first' />
+    <property name='id' value='oapslaForm' />
+    <property name='onclick' value=' ' />
+    <property name='ondblclick' value=' ' />
+    <property name='onkeydown' value=' ' />
+    <property name='onkeypress' value=' ' />
+    <property name='onkeyup' value=' ' />
+    <property name='onmousedown' value=' ' />
+    <property name='onmousemove' value=' ' />
+    <property name='onmouseout' value=' ' />
+    <property name='onmouseover' value=' ' />
+    <property name='onmouseup' value=' ' />
+    <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+      <property name='id' value='blockPanel1' />
+      <property name='rendered' value='#{!Oapsla_reportdefaultviewview.mis_reportingdefaultviewview.showReportPanel}' />
+      <property name='style' value='padding:10px;' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='staticRow' />
+        <property name='style' value='font-weight:bold;' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText' />
+            <property name='value' value='Session: ' />
+          </control>
+          <control component-type='javax.faces.HtmlSelectOneMenu' renderer-type='javax.faces.Menu'>
+            <property name='disabledClass' value='disabled' />
+            <property name='enabledClass' value='enabled' />
+            <property name='id' value='htmlSelectOneMenu' />
+            <property name='value' value='#{Oapsla_reportdefaultviewview.reportSession}' />
+            <property name='width' value='input20' />
+            <control component-type='javax.faces.SelectItems' renderer-type=''>
+              <property name='id' value='selectItems' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.mis_reportingdefaultviewview.sessionCodesProvider}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+            <property name='action' value='#{Oapsla_reportdefaultviewview.generateReportAction}' />
+            <property name='id' value='button' />
+            <property name='onblur' value=' ' />
+            <property name='onclick' value=' ' />
+            <property name='ondblclick' value=' ' />
+            <property name='onfocus' value=' ' />
+            <property name='onkeydown' value=' ' />
+            <property name='onkeypress' value=' ' />
+            <property name='onkeyup' value=' ' />
+            <property name='onmousedown' value=' ' />
+            <property name='onmousemove' value=' ' />
+            <property name='onmouseout' value=' ' />
+            <property name='onmouseover' value=' ' />
+            <property name='onmouseup' value=' ' />
+            <property name='value' value='GENERATE REPORT' />
+          </control>
+        </control>
+      </control>
+    </control>
+    <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+      <property name='id' value='blockPanel' />
+      <property name='rendered' value='#{Oapsla_reportdefaultviewview.mis_reportingdefaultviewview.showReportPanel}' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='staticRow7' />
+        <property name='width' value='100%' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='align' value='right' />
+          <property name='id' value='staticCell7' />
+          <property name='width' value='100%' />
+          <control component-type='com.webmethods.caf.faces.export.ExportTableButton' renderer-type=''>
+            <property name='exportCharacterEncoding' value='UTF-8' />
+            <property name='exportFileName' value='Outstanding_Applications_Passed_Service_Level_Agreement_Report.csv' />
+            <property name='exportProvider' value='#{Oapsla_reportdefaultviewview.exportProvider}' />
+            <property name='exportShowEncodingDialog' value='false' />
+            <property name='id' value='exportTableButton' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='staticRow4' />
+        <property name='style' value='padding-top:15px;padding-bottom: 15px;font-weight:bold;' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell4' />
+          <property name='style' value='font-weight:bold;' />
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom' />
+            <property name='name' value='table' />
+            <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+              <property name='id' value='custom1' />
+              <property name='name' value='tr' />
+              <property name='style' value='width:100%; text-align: center;' />
+              <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                <property name='id' value='custom3' />
+                <property name='name' value='td' />
+                <property name='style' value='width:25%; text-align: left;' />
+                <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+                  <property name='id' value='staticRow1' />
+                  <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                    <property name='id' value='staticCell1' />
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                      <property name='id' value='voyagekeyshipmentinfo_lbl_cargoref1' />
+                      <property name='style' value='padding-right: 5px;font-weight: bold;' />
+                      <property name='value' value='Session:' />
+                    </control>
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                      <property name='id' value='htmlOutputText32' />
+                      <property name='style' value='font-weight: bold;' />
+                      <property name='value' value='#{Oapsla_reportdefaultviewview.reportSession}' />
+                    </control>
+                  </control>
+                </control>
+                <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+                  <property name='id' value='staticRow2' />
+                  <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                    <property name='id' value='staticCell2' />
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                      <property name='id' value='htmlOutputText102' />
+                      <property name='style' value='padding-right: 5px;font-weight: bold;' />
+                      <property name='value' value='Scheme Type: ' />
+                    </control>
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                      <property name='id' value='htmlOutputText103' />
+                      <property name='style' value='font-weight: bold;' />
+                      <property name='value' value='All' />
+                    </control>
+                  </control>
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                <property name='id' value='custom2' />
+                <property name='name' value='td' />
+                <property name='style' value='width:5%; ' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText1' />
+                  <property name='style' value='font-weight: bold;' />
+                  <property name='value' value='12-15 days' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                <property name='id' value='custom4' />
+                <property name='name' value='td' />
+                <property name='style' value='width:5%; ' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText2' />
+                  <property name='style' value='font-weight: bold;' />
+                  <property name='value' value='16-20 days' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                <property name='id' value='custom5' />
+                <property name='name' value='td' />
+                <property name='style' value='width:5%; ' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText3' />
+                  <property name='style' value='font-weight: bold;' />
+                  <property name='value' value='21-25 days' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                <property name='id' value='custom6' />
+                <property name='name' value='td' />
+                <property name='style' value='width:5%; ' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText4' />
+                  <property name='style' value='font-weight: bold;' />
+                  <property name='value' value='26-30 days' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                <property name='id' value='custom7' />
+                <property name='name' value='td' />
+                <property name='style' value='width:5%; ' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText5' />
+                  <property name='style' value='font-weight: bold;' />
+                  <property name='value' value='31-35 days' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                <property name='id' value='custom8' />
+                <property name='name' value='td' />
+                <property name='style' value='width:5%; ' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText6' />
+                  <property name='style' value='font-weight: bold;' />
+                  <property name='value' value='36-40 days' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                <property name='id' value='custom9' />
+                <property name='name' value='td' />
+                <property name='style' value='width:5%; ' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText7' />
+                  <property name='style' value='font-weight: bold;' />
+                  <property name='value' value='41-45 days' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                <property name='id' value='custom10' />
+                <property name='name' value='td' />
+                <property name='style' value='width:5%; ' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText8' />
+                  <property name='style' value='font-weight: bold;' />
+                  <property name='value' value='46-50 days' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                <property name='id' value='custom11' />
+                <property name='name' value='td' />
+                <property name='style' value='width:5%; ' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText9' />
+                  <property name='style' value='font-weight: bold;' />
+                  <property name='value' value='51-55 days' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                <property name='id' value='custom12' />
+                <property name='name' value='td' />
+                <property name='style' value='width:5%; ' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText10' />
+                  <property name='style' value='font-weight: bold;' />
+                  <property name='value' value='56-60 days' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                <property name='id' value='custom13' />
+                <property name='name' value='td' />
+                <property name='style' value='width:5%; ' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText11' />
+                  <property name='style' value='font-weight: bold;' />
+                  <property name='value' value='61-65 days' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                <property name='id' value='custom14' />
+                <property name='name' value='td' />
+                <property name='style' value='width:5%; ' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText12' />
+                  <property name='style' value='font-weight: bold;' />
+                  <property name='value' value='66-100 days' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                <property name='id' value='custom15' />
+                <property name='name' value='td' />
+                <property name='style' value='width:5%; ' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText13' />
+                  <property name='style' value='font-weight: bold; white-space: pre-wrap;' />
+                  <property name='value' value='over 100 days' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                <property name='id' value='custom16' />
+                <property name='name' value='td' />
+                <property name='style' value='width:5%; ' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText14' />
+                  <property name='style' value='font-weight: bold; white-space: pre-wrap;' />
+                  <property name='value' value='Avg time over 20 days' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                <property name='id' value='custom17' />
+                <property name='name' value='td' />
+                <property name='style' value='width:5%; ' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText15' />
+                  <property name='style' value='font-weight: bold;' />
+                  <property name='value' value='Total' />
+                </control>
+              </control>
+            </control>
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='staticRow5' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell5' />
+          <property name='style' value='font-weight: bold;' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText104' />
+            <property name='value' value='Applications' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+        <property name='id' value='custom18' />
+        <property name='name' value='table' />
+        <property name='style' value='width:100%; ' />
+        <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+          <property name='id' value='custom19' />
+          <property name='name' value='tr' />
+          <property name='style' value='width:100%; text-align: center;' />
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom20' />
+            <property name='name' value='td' />
+            <property name='style' value='width:25%; text-align: left;' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText16' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='Application in workqueue' />
+            </control>
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText33' />
+              <property name='styleClass' value='userdata' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom21' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText17' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.totalReport.days_12_15}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom22' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%;' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText18' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.totalReport.days_16_20}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom23' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%;' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText19' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.totalReport.days_21_25}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom24' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText20' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.totalReport.days_26_30}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom25' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText21' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.totalReport.days_31_35}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom26' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText22' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.totalReport.days_36_40}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom27' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText23' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.totalReport.days_41_45}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom28' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText24' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.totalReport.days_46_50}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom29' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText25' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.totalReport.days_51_55}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom30' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText26' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.totalReport.days_56_60}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom31' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText27' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.totalReport.days_61_65}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom32' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText28' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.totalReport.days_66_100}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom33' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText29' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.totalReport.days_100_over}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom34' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText30' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.totalReport.avg_over_20_days}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom35' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText31' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.totalReport.total}' />
+            </control>
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='staticRow6' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell6' />
+          <property name='style' value='font-weight: bold;' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText105' />
+            <property name='value' value='Scheme Types' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+        <property name='id' value='custom36' />
+        <property name='name' value='table' />
+        <property name='style' value='width:100%; ' />
+        <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+          <property name='id' value='custom37' />
+          <property name='name' value='tr' />
+          <property name='style' value='width:100%; text-align: center;' />
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom38' />
+            <property name='name' value='td' />
+            <property name='style' value='width:25%; text-align: left;' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText34' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='UG Application in workqueue' />
+            </control>
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText35' />
+              <property name='styleClass' value='userdata' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom39' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText36' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.UGReport.days_12_15}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom40' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%;' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText37' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.UGReport.days_16_20}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom41' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%;' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText38' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.UGReport.days_21_25}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom42' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText39' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.UGReport.days_26_30}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom43' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText40' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.UGReport.days_31_35}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom44' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText41' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.UGReport.days_36_40}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom45' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText42' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.UGReport.days_41_45}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom46' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText43' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.UGReport.days_46_50}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom47' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText44' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.UGReport.days_51_55}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom48' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText45' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.UGReport.days_56_60}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom49' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText46' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.UGReport.days_61_65}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom50' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText47' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.UGReport.days_66_100}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom51' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText48' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.UGReport.days_100_over}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom52' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText49' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.UGReport.avg_over_20_days}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom53' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText50' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.UGReport.total}' />
+            </control>
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+        <property name='id' value='custom54' />
+        <property name='name' value='table' />
+        <property name='style' value='width:100%; ' />
+        <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+          <property name='id' value='custom55' />
+          <property name='name' value='tr' />
+          <property name='style' value='width:100%; text-align: center;' />
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom56' />
+            <property name='name' value='td' />
+            <property name='style' value='width:25%; text-align: left;' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText51' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='PG Application in workqueue' />
+            </control>
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText52' />
+              <property name='styleClass' value='userdata' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom57' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText53' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.PGReport.days_12_15}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom58' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%;' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText54' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.PGReport.days_16_20}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom59' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%;' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText55' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.PGReport.days_21_25}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom60' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText56' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.PGReport.days_26_30}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom61' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText57' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.PGReport.days_31_35}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom62' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText58' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.PGReport.days_36_40}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom63' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText59' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.PGReport.days_41_45}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom64' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText60' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.PGReport.days_46_50}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom65' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText61' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.PGReport.days_51_55}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom66' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText62' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.PGReport.days_56_60}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom67' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText63' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.PGReport.days_61_65}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom68' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText64' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.PGReport.days_66_100}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom69' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText65' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.PGReport.days_100_over}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom70' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText66' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.PGReport.avg_over_20_days}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom71' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText67' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.PGReport.total}' />
+            </control>
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+        <property name='id' value='custom72' />
+        <property name='name' value='table' />
+        <property name='style' value='width:100%; ' />
+        <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+          <property name='id' value='custom73' />
+          <property name='name' value='tr' />
+          <property name='style' value='width:100%; text-align: center;' />
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom74' />
+            <property name='name' value='td' />
+            <property name='style' value='width:25%; text-align: left;' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText68' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='NMSB Application in workqueue' />
+            </control>
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText69' />
+              <property name='styleClass' value='userdata' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom75' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText70' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.NMSBReport.days_12_15}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom76' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%;' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText71' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.NMSBReport.days_16_20}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom77' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%;' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText72' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.NMSBReport.days_21_25}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom78' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText73' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.NMSBReport.days_26_30}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom79' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText74' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.NMSBReport.days_31_35}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom80' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText75' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.NMSBReport.days_36_40}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom81' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText76' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.NMSBReport.days_41_45}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom82' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText77' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.NMSBReport.days_46_50}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom83' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText78' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.NMSBReport.days_51_55}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom84' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText79' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.NMSBReport.days_56_60}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom85' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText80' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.NMSBReport.days_61_65}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom86' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText81' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.NMSBReport.days_66_100}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom87' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText82' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.NMSBReport.days_100_over}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom88' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText83' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.NMSBReport.avg_over_20_days}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom89' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText84' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.NMSBReport.total}' />
+            </control>
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+        <property name='id' value='custom90' />
+        <property name='name' value='table' />
+        <property name='style' value='width:100%; padding-top:15px;padding-bottom: 15px;' />
+        <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+          <property name='id' value='custom91' />
+          <property name='name' value='tr' />
+          <property name='style' value='width:100%; text-align: center;border: solid;' />
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom92' />
+            <property name='name' value='td' />
+            <property name='style' value='width:25%; text-align: left;' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText85' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='Total' />
+            </control>
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText86' />
+              <property name='styleClass' value='userdata' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom93' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText87' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.totalReport.days_12_15}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom94' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%;' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText88' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.totalReport.days_16_20}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom95' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%;' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText89' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.totalReport.days_21_25}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom96' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText90' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.totalReport.days_26_30}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom97' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText91' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.totalReport.days_31_35}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom98' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText92' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.totalReport.days_36_40}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom99' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText93' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.totalReport.days_41_45}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom100' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText94' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.totalReport.days_46_50}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom101' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText95' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.totalReport.days_51_55}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom102' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText96' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.totalReport.days_56_60}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom103' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText97' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.totalReport.days_61_65}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom104' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText98' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.totalReport.days_66_100}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom105' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText99' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.totalReport.days_100_over}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom106' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText100' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.totalReport.avg_over_20_days}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom107' />
+            <property name='name' value='td' />
+            <property name='style' value='width:5%; ' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText101' />
+              <property name='styleClass' value='userdata' />
+              <property name='value' value='#{Oapsla_reportdefaultviewview.totalReport.total}' />
+            </control>
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='staticRow3' />
+        <property name='style' value='padding-top:15px;padding-bottom: 15px;' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell3' />
+        </control>
+      </control>
+    </control>
+  </control>
+</view>

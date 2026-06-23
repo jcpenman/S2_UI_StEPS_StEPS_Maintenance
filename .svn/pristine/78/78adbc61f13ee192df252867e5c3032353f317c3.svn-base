@@ -1,0 +1,8 @@
+com.webmethods.caf
+com.webmethods.caf.contact_details
+com.webmethods.caf.is.wsclient.steps_ui_common.wsd.sharedmessaging.createerrortag_wsd
+com.webmethods.caf.is.wsclient.steps_ui_maintenance.heicontactdetails.wsd.addinstcontactemailwsd
+com.webmethods.caf.is.wsclient.steps_ui_maintenance.heicontactdetails.wsd.deleteinstcontactemail
+com.webmethods.caf.is.wsclient.steps_ui_maintenance.heicontactdetails.wsd.getinstcondets_wsd
+com.webmethods.caf.is.wsclient.steps_ui_maintenance.heicontactdetails.wsd.updateinstcontactdetailswsd
+com.webmethods.caf.is.wsclient.steps_ui_maintenance.heicontactdetails.wsd.updateinstcontactemailwsd

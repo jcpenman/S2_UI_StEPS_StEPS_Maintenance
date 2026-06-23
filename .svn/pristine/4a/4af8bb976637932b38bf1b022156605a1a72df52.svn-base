@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions xmlns:tns="http://WMSTEPSIS/STEPS_UI_Maintenance/ED8/WSD/ED8GetConfigDataWSD" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" name="ED8GetConfigDataWSD" targetNamespace="http://WMSTEPSIS/STEPS_UI_Maintenance/ED8/WSD/ED8GetConfigDataWSD">
+  <wsdl:types>
+    <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/STEPS_UI_Maintenance/ED8/WSD/ED8GetConfigDataWSD" targetNamespace="http://WMSTEPSIS/STEPS_UI_Maintenance/ED8/WSD/ED8GetConfigDataWSD">
+          <xsd:complexType name="getED8_ConfigData">
+            <xsd:sequence>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="getED8_ConfigDataResponse">
+            <xsd:sequence>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="ed8_server_file_path" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        			<xsd:element name="getED8_ConfigData" type="tns:getED8_ConfigData"/>
+			<xsd:element name="getED8_ConfigDataResponse" type="tns:getED8_ConfigDataResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="ED8GetConfigDataWSD_PortType_getED8_ConfigData">
+    <wsdl:part name="parameters" element="tns:getED8_ConfigData">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="ED8GetConfigDataWSD_PortType_getED8_ConfigDataResponse">
+    <wsdl:part name="parameters" element="tns:getED8_ConfigDataResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="ED8GetConfigDataWSD_PortType">
+    <wsdl:operation name="getED8_ConfigData">
+      <wsdl:input message="tns:ED8GetConfigDataWSD_PortType_getED8_ConfigData">
+    </wsdl:input>
+      <wsdl:output message="tns:ED8GetConfigDataWSD_PortType_getED8_ConfigDataResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_UI_Maintenance_ED8_WSD_ED8GetConfigDataWSD_Binder" type="tns:ED8GetConfigDataWSD_PortType">
+    <soap12:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="getED8_ConfigData">
+      <soap12:operation soapAction="STEPS_UI_Maintenance_ED8_WSD_ED8GetConfigDataWSD_Binder_getED8_ConfigData" style="document"/>
+      <wsdl:input>
+        <soap12:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="ED8GetConfigDataWSD">
+    <wsdl:port name="STEPS_UI_Maintenance_ED8_WSD_ED8GetConfigDataWSD_Port" binding="tns:STEPS_UI_Maintenance_ED8_WSD_ED8GetConfigDataWSD_Binder">
+      <soap12:address location="http://WMSTEPSIS:5555/ws/STEPS_UI_Maintenance.ED8.WSD:ED8GetConfigDataWSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

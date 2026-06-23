@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsclients>
+<webservice authenticationMethod="1" isConnectionURL="http://192.168.186.204:5555/ws/STEPS_UI_Maintenance.TermDatesAudit.WSD:executeSearch_WSD?WSDL" isService="STEPS_UI_Maintenance.TermDatesAudit.WSD:executeSearch_WSD" name="executeSearch_WSD" package="caf.war.STEPS_UI_TermDatesAudit.wsclient.steps_ui_maintenance.termdatesaudit.wsd.executesearch_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/caf/war/STEPS_UI_TermDatesAudit/wsclient/steps_ui_maintenance/termdatesaudit/wsd/executesearch_wsd/executeSearch_WSD.wsdl" wsdlURL="http://192.168.186.204:5555/ws/STEPS_UI_Maintenance.TermDatesAudit.WSD:executeSearch_WSD?WSDL">
+<wsproxy className="caf.war.STEPS_UI_TermDatesAudit.wsclient.steps_ui_maintenance.termdatesaudit.wsd.executesearch_wsd.IexecuteSearch_WSD_PortType">
+<wsclient annotated="false" managedBean="ExecuteSearch" operation="executeSearch"/>
+</wsproxy>
+<generatedfile>caf\war\STEPS_UI_TermDatesAudit\wsclient\steps_ui_maintenance\termdatesaudit\wsd\executesearch_wsd\IexecuteSearch_WSD_PortType.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_TermDatesAudit\wsclient\steps_ui_maintenance\termdatesaudit\wsd\executesearch_wsd\executeSearch_WSDHelper.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_TermDatesAudit\wsclient\steps_ui_maintenance\termdatesaudit\wsd\executesearch_wsd\SearchCriteria.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_TermDatesAudit\wsclient\steps_ui_maintenance\termdatesaudit\wsd\executesearch_wsd\executeSearchResponse.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_TermDatesAudit\wsclient\steps_ui_maintenance\termdatesaudit\wsd\executesearch_wsd\SearchResultSet.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_TermDatesAudit\wsclient\steps_ui_maintenance\termdatesaudit\wsd\executesearch_wsd\SearchCriteriaValidation.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_TermDatesAudit\wsclient\steps_ui_maintenance\termdatesaudit\wsd\executesearch_wsd\SearchResult.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_TermDatesAudit\wsclient\steps_ui_maintenance\termdatesaudit\wsd\executesearch_wsd\executeSearch.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_TermDatesAudit\wsclient\steps_ui_maintenance\termdatesaudit\wsd\executesearch_wsd\executeSearch_WSD.map</generatedfile>
+</webservice>
+</wsclients>

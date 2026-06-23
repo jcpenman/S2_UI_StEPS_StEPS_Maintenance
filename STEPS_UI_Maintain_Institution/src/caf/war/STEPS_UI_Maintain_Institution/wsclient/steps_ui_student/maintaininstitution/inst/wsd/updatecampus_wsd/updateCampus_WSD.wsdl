@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions name="updateCampus_WSD" targetNamespace="http://saas204/STEPS_UI_Student.MaintainInstitution.Inst.Flow" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:soapjms="http://www.w3.org/2010/soapjms/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://saas204/STEPS_UI_Student.MaintainInstitution.Inst.Flow" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://saas204/STEPS_UI_Student.MaintainInstitution.Inst.Flow" xmlns:tns="http://saas204/STEPS_UI_Student.MaintainInstitution.Inst.Flow" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+          <xsd:element name="updateCampus" type="tns:updateCampus"/>
+          <xsd:element name="updateCampusResponse" type="tns:updateCampusResponse"/>
+          <xsd:complexType name="updateCampus">
+            <xsd:sequence>
+              <xsd:element name="instCode_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="campusCode_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="campusName_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="house_no_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="address_l1_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="address_l2_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="address_l3_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="address_l4_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="pay_method_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="bankName_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="bankPostcode_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="bankHouseName_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="bankAddr1_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="bankAddr2_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="bankAddr3_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="bankAddr4_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="bankSortCode_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="bankAccNo_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="user_id_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="post_code_in" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="updateCampusResponse">
+            <xsd:sequence>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="updateCampus_WSD_PortType_updateCampus">
+    <wsdl:part name="parameters" element="tns:updateCampus">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="updateCampus_WSD_PortType_updateCampusResponse">
+    <wsdl:part name="parameters" element="tns:updateCampusResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="updateCampus_WSD_PortType">
+    <wsdl:operation name="updateCampus">
+      <wsdl:input message="tns:updateCampus_WSD_PortType_updateCampus">
+    </wsdl:input>
+      <wsdl:output message="tns:updateCampus_WSD_PortType_updateCampusResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_UI_Student_MaintainInstitution_Inst_Flow_updateCampus_WSD_Binder" type="tns:updateCampus_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="updateCampus">
+      <soap:operation soapAction="STEPS_UI_Student_MaintainInstitution_Inst_Flow_updateCampus_WSD_Binder_updateCampus" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="STEPS_UI_Student.MaintainInstitution.Inst.WSD.updateCampus_WSD">
+    <wsdl:port name="STEPS_UI_Student_MaintainInstitution_Inst_Flow_updateCampus_WSD_Port" binding="tns:STEPS_UI_Student_MaintainInstitution_Inst_Flow_updateCampus_WSD_Binder">
+      <soap:address location="http://saas204:5555/ws/STEPS_UI_Student.MaintainInstitution.Inst.WSD:updateCampus_WSD/STEPS_UI_Student_MaintainInstitution_Inst_Flow_updateCampus_WSD_Port"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

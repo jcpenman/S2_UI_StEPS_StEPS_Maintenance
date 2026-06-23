@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions name="insertCrseTermChanges_WSD" targetNamespace="http://192.168.186.204/STEPS_UI_Student.MaintainInstitution.Course.WSD:insertCrseTermChanges_WSD" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:soapjms="http://www.w3.org/2010/soapjms/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://192.168.186.204/STEPS_UI_Student.MaintainInstitution.Course.WSD:insertCrseTermChanges_WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://192.168.186.204/STEPS_UI_Student.MaintainInstitution.Course.WSD:insertCrseTermChanges_WSD" xmlns:tns="http://192.168.186.204/STEPS_UI_Student.MaintainInstitution.Course.WSD:insertCrseTermChanges_WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+          <xsd:element name="insertCrseTermChanges" type="tns:insertCrseTermChanges"/>
+          <xsd:element name="insertCrseTermChangesResponse" type="tns:insertCrseTermChangesResponse"/>
+          <xsd:complexType name="insertCrseTermChanges">
+            <xsd:sequence>
+              <xsd:element maxOccurs="unbounded" name="crseTermChanges" nillable="true" type="tns:CrseTermChange"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="CrseTermChange">
+            <xsd:sequence>
+              <xsd:element name="heiCrseCode" nillable="true" type="xsd:string"/>
+              <xsd:element name="academicYear" nillable="true" type="xsd:string"/>
+              <xsd:element name="term" nillable="true" type="xsd:string"/>
+              <xsd:element name="newTermStart" nillable="true" type="xsd:string"/>
+              <xsd:element name="newTermEnd" nillable="true" type="xsd:string"/>
+              <xsd:element name="newFees" nillable="true" type="xsd:string"/>
+              <xsd:element name="oldTermStart" nillable="true" type="xsd:string"/>
+              <xsd:element name="oldTermEnd" nillable="true" type="xsd:string"/>
+              <xsd:element name="oldFees" nillable="true" type="xsd:string"/>
+              <xsd:element name="changeType" nillable="true" type="xsd:string"/>
+              <xsd:element name="createdDate" nillable="true" type="xsd:string"/>
+              <xsd:element name="createdBy" nillable="true" type="xsd:string"/>
+              <xsd:element name="status" nillable="true" type="xsd:string"/>
+              <xsd:element name="statusBy" nillable="true" type="xsd:string"/>
+              <xsd:element name="sessionCode" nillable="true" type="xsd:string"/>
+              <xsd:element name="heiInstCode" nillable="true" type="xsd:string"/>
+              <xsd:element name="crseTermChangeId" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="insertCrseTermChangesResponse">
+            <xsd:sequence>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="insertCrseTermChanges_WSD_PortType_insertCrseTermChanges">
+    <wsdl:part name="parameters" element="tns:insertCrseTermChanges">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="insertCrseTermChanges_WSD_PortType_insertCrseTermChangesResponse">
+    <wsdl:part name="parameters" element="tns:insertCrseTermChangesResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="insertCrseTermChanges_WSD_PortType">
+    <wsdl:operation name="insertCrseTermChanges">
+      <wsdl:input message="tns:insertCrseTermChanges_WSD_PortType_insertCrseTermChanges">
+    </wsdl:input>
+      <wsdl:output message="tns:insertCrseTermChanges_WSD_PortType_insertCrseTermChangesResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_UI_Student_MaintainInstitution_Course_WSD_insertCrseTermChanges_WSD_Binder" type="tns:insertCrseTermChanges_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="insertCrseTermChanges">
+      <soap:operation soapAction="STEPS_UI_Student_MaintainInstitution_Course_WSD_insertCrseTermChanges_WSD_Binder_insertCrseTermChanges" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="STEPS_UI_Student.MaintainInstitution.Course.WSD.insertCrseTermChanges_WSD">
+    <wsdl:port name="STEPS_UI_Student_MaintainInstitution_Course_WSD_insertCrseTermChanges_WSD_Port" binding="tns:STEPS_UI_Student_MaintainInstitution_Course_WSD_insertCrseTermChanges_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:insertCrseTermChanges_WSD/STEPS_UI_Student_MaintainInstitution_Course_WSD_insertCrseTermChanges_WSD_Port"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

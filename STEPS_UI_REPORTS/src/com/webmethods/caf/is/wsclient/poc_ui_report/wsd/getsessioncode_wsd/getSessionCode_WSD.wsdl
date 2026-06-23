@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions xmlns:tns="http://WMSTEPSIS/POC_UI_REPORT/WSD/getSessionCode_WSD" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" name="getSessionCode_WSD" targetNamespace="http://WMSTEPSIS/POC_UI_REPORT/WSD/getSessionCode_WSD">
+  <wsdl:types>
+    <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/POC_UI_REPORT/WSD/getSessionCode_WSD" xmlns:SOAP_ENC="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" targetNamespace="http://WMSTEPSIS/POC_UI_REPORT/WSD/getSessionCode_WSD">
+          
+          <xsd:complexType name="getSessionCode">
+            <xsd:sequence>
+              <xsd:element name="stud_ref_no_in" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="getSessionCodeResponse">
+            <xsd:sequence>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="ERROR_TEXT" nillable="true" type="xsd:string"/>
+              <xsd:element name="session" nillable="true" type="tns:sessions"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="sessions">
+            <xsd:sequence>
+              <xsd:element name="session" nillable="true" type="tns:ArrayOfsession"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="session">
+            <xsd:sequence>
+              <xsd:element name="stud_session_id" nillable="true" type="xsd:string"/>
+              <xsd:element name="session_code" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="ArrayOfsession">
+<xsd:sequence>
+			<xsd:element name="ArrayOfsessionItem" type="tns:session" maxOccurs="unbounded"/>
+		</xsd:sequence>
+
+          </xsd:complexType>
+        			<xsd:element name="getSessionCode" type="tns:getSessionCode"/>
+			<xsd:element name="getSessionCodeResponse" type="tns:getSessionCodeResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="getSessionCode_WSD_PortType_getSessionCodeResponse">
+    <wsdl:part name="parameters" element="tns:getSessionCodeResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="getSessionCode_WSD_PortType_getSessionCode">
+    <wsdl:part name="parameters" element="tns:getSessionCode">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="getSessionCode_WSD_PortType">
+    <wsdl:operation name="getSessionCode">
+      <wsdl:input message="tns:getSessionCode_WSD_PortType_getSessionCode">
+    </wsdl:input>
+      <wsdl:output message="tns:getSessionCode_WSD_PortType_getSessionCodeResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="POC_UI_REPORT_WSD_getSessionCode_WSD_Binder" type="tns:getSessionCode_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="getSessionCode">
+      <soap:operation soapAction="POC_UI_REPORT_WSD_getSessionCode_WSD_Binder_getSessionCode" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="getSessionCode_WSD">
+    <wsdl:port name="POC_UI_REPORT_WSD_getSessionCode_WSD_Port" binding="tns:POC_UI_REPORT_WSD_getSessionCode_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/POC_UI_REPORT.WSD:getSessionCode_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

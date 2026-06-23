@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<wm-portlet-app version="1.0">
+	<wm-portlet>
+		<portlet-name>NMSBPaymentDatesUI</portlet-name>
+		<category>STEPS_UI_NMSBPaymentDates</category>
+	</wm-portlet></wm-portlet-app>
+

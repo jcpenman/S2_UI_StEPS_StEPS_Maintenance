@@ -1,0 +1,7 @@
+com.webmethods.caf
+com.webmethods.caf.is.wsclient.steps_ui_common.wsd.sharedmessaging.createerrortag_wsd
+com.webmethods.caf.is.wsclient.steps_ui_maintenance.qualityassurance.wsd.getqauser_wsd
+com.webmethods.caf.is.wsclient.steps_ui_maintenance.qualityassurance.wsd.getqausers_wsd
+com.webmethods.caf.is.wsclient.steps_ui_maintenance.qualityassurance.wsd.setqauser_wsd
+com.webmethods.caf.is.wsclient.steps_ui_maintenance.qualityassurance.wsd.validateqauser_wsd
+com.webmethods.caf.maintainqa

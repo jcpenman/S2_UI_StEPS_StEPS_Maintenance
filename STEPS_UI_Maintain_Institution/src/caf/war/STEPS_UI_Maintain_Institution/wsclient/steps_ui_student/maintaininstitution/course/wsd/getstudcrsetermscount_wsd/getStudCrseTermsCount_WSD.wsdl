@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions name="getStudCrseTermsCount_WSD" targetNamespace="http://192.168.186.204/STEPS_UI_Student.MaintainInstitution.Course.WSD:getStudCrseTermsCount_WSD" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:soapjms="http://www.w3.org/2010/soapjms/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://192.168.186.204/STEPS_UI_Student.MaintainInstitution.Course.WSD:getStudCrseTermsCount_WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://192.168.186.204/STEPS_UI_Student.MaintainInstitution.Course.WSD:getStudCrseTermsCount_WSD" xmlns:tns="http://192.168.186.204/STEPS_UI_Student.MaintainInstitution.Course.WSD:getStudCrseTermsCount_WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+          <xsd:element name="getStudCrseTermsCount" type="tns:getStudCrseTermsCount"/>
+          <xsd:element name="getStudCrseTermsCountResponse" type="tns:getStudCrseTermsCountResponse"/>
+          <xsd:complexType name="getStudCrseTermsCount">
+            <xsd:sequence>
+              <xsd:element name="instCode_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="crseCode_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="sessionCode_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="crseYearNo_in" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="getStudCrseTermsCountResponse">
+            <xsd:sequence>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="studCrseTermsCount" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="getStudCrseTermsCount_WSD_PortType_getStudCrseTermsCountResponse">
+    <wsdl:part name="parameters" element="tns:getStudCrseTermsCountResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="getStudCrseTermsCount_WSD_PortType_getStudCrseTermsCount">
+    <wsdl:part name="parameters" element="tns:getStudCrseTermsCount">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="getStudCrseTermsCount_WSD_PortType">
+    <wsdl:operation name="getStudCrseTermsCount">
+      <wsdl:input message="tns:getStudCrseTermsCount_WSD_PortType_getStudCrseTermsCount">
+    </wsdl:input>
+      <wsdl:output message="tns:getStudCrseTermsCount_WSD_PortType_getStudCrseTermsCountResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_UI_Student_MaintainInstitution_Course_WSD_getStudCrseTermsCount_WSD_Binder" type="tns:getStudCrseTermsCount_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="getStudCrseTermsCount">
+      <soap:operation soapAction="STEPS_UI_Student_MaintainInstitution_Course_WSD_getStudCrseTermsCount_WSD_Binder_getStudCrseTermsCount" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="STEPS_UI_Student.MaintainInstitution.Course.WSD.getStudCrseTermsCount_WSD">
+    <wsdl:port name="STEPS_UI_Student_MaintainInstitution_Course_WSD_getStudCrseTermsCount_WSD_Port" binding="tns:STEPS_UI_Student_MaintainInstitution_Course_WSD_getStudCrseTermsCount_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:getStudCrseTermsCount_WSD/STEPS_UI_Student_MaintainInstitution_Course_WSD_getStudCrseTermsCount_WSD_Port"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

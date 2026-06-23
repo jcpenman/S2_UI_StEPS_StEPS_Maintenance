@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions xmlns:tns="http://WMSTEPSIS/StEPS_UI_Report/WSD/getMIReport1_WSD" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" name="getMIReport1_WSD" targetNamespace="http://WMSTEPSIS/StEPS_UI_Report/WSD/getMIReport1_WSD">
+  <wsdl:types>
+    <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/StEPS_UI_Report/WSD/getMIReport1_WSD" xmlns:SOAP_ENC="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" targetNamespace="http://WMSTEPSIS/StEPS_UI_Report/WSD/getMIReport1_WSD">
+          
+          <xsd:complexType name="getMIReport1">
+            <xsd:sequence>
+              <xsd:element name="sessionCode" nillable="true" type="xsd:string"/>
+              <xsd:element name="schemeType" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="getMIReport1Response">
+            <xsd:sequence>
+              <xsd:element name="All" nillable="true" type="tns:ArrayOfReport1"/>
+              <xsd:element name="Applications" nillable="true" type="tns:ArrayOfReport1"/>
+              <xsd:element name="SchemeTypes" nillable="true" type="tns:ArrayOfReport1"/>
+              <xsd:element name="Header" nillable="true" type="tns:Report1"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="Report1">
+            <xsd:sequence>
+              <xsd:element name="Status" nillable="true" type="xsd:string"/>
+              <xsd:element name="Apr" nillable="true" type="xsd:string"/>
+              <xsd:element name="May" nillable="true" type="xsd:string"/>
+              <xsd:element name="Jun" nillable="true" type="xsd:string"/>
+              <xsd:element name="Qtr1" nillable="true" type="xsd:string"/>
+              <xsd:element name="Jul" nillable="true" type="xsd:string"/>
+              <xsd:element name="Aug" nillable="true" type="xsd:string"/>
+              <xsd:element name="Sep" nillable="true" type="xsd:string"/>
+              <xsd:element name="Qtr2" nillable="true" type="xsd:string"/>
+              <xsd:element name="Oct" nillable="true" type="xsd:string"/>
+              <xsd:element name="Nov" nillable="true" type="xsd:string"/>
+              <xsd:element name="Dec" nillable="true" type="xsd:string"/>
+              <xsd:element name="Qtr3" nillable="true" type="xsd:string"/>
+              <xsd:element name="Jan2" nillable="true" type="xsd:string"/>
+              <xsd:element name="Feb2" nillable="true" type="xsd:string"/>
+              <xsd:element name="Mar2" nillable="true" type="xsd:string"/>
+              <xsd:element name="Qtr4" nillable="true" type="xsd:string"/>
+              <xsd:element name="Apr2" nillable="true" type="xsd:string"/>
+              <xsd:element name="May2" nillable="true" type="xsd:string"/>
+              <xsd:element name="Jun2" nillable="true" type="xsd:string"/>
+              <xsd:element name="Qtr5" nillable="true" type="xsd:string"/>
+              <xsd:element name="Total" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="ArrayOfReport1">
+<xsd:sequence>
+			<xsd:element name="ArrayOfReport1Item" type="tns:Report1" maxOccurs="unbounded"/>
+		</xsd:sequence>
+
+          </xsd:complexType>
+        			<xsd:element name="getMIReport1" type="tns:getMIReport1"/>
+			<xsd:element name="getMIReport1Response" type="tns:getMIReport1Response"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="getMIReport1_WSD_PortType_getMIReport1">
+    <wsdl:part name="parameters" element="tns:getMIReport1">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="getMIReport1_WSD_PortType_getMIReport1Response">
+    <wsdl:part name="parameters" element="tns:getMIReport1Response">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="getMIReport1_WSD_PortType">
+    <wsdl:operation name="getMIReport1">
+      <wsdl:input message="tns:getMIReport1_WSD_PortType_getMIReport1">
+    </wsdl:input>
+      <wsdl:output message="tns:getMIReport1_WSD_PortType_getMIReport1Response">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="StEPS_UI_Report_WSD_getMIReport1_WSD_Binder" type="tns:getMIReport1_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="getMIReport1">
+      <soap:operation soapAction="StEPS_UI_Report_WSD_getMIReport1_WSD_Binder_getMIReport1" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="getMIReport1_WSD">
+    <wsdl:port name="StEPS_UI_Report_WSD_getMIReport1_WSD_Port" binding="tns:StEPS_UI_Report_WSD_getMIReport1_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/StEPS_UI_Report.WSD:getMIReport1_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

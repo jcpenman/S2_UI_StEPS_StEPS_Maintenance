@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsclients>
+<webservice isConnectionURL="http://192.168.186.57:5555" isService="STEPS_UI_Common.WSD.SharedMessaging:createErrorTag_WSD" name="createErrorTag_WSD" package="com.webmethods.caf.is.wsclient.steps_ui_common.wsd.sharedmessaging.createerrortag_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_ui_common/wsd/sharedmessaging/createerrortag_wsd/createErrorTag_WSD.wsdl" wsdlURL="http://WMSTEPSIS:5555/ws/STEPS_UI_Common.WSD.SharedMessaging:createErrorTag_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_ui_common.wsd.sharedmessaging.createerrortag_wsd.IcreateErrorTag_WSD_PortType">
+<wsclient managedBean="CreateErrorTag" operation="createErrorTag"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://192.168.186.57:5555" isService="STEPS_UI_Maintenance.Nominee.WSD:checkDuplicateNominee_WSD" name="checkDuplicateNominee_WSD" package="com.webmethods.caf.is.wsclient.steps_ui_maintenance.nominee.wsd.checkduplicatenominee_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_ui_maintenance/nominee/wsd/checkduplicatenominee_wsd/checkDuplicateNominee_WSD.wsdl" wsdlURL="http://WMSTEPSIS:5555/ws/STEPS_UI_Maintenance.Nominee.WSD:checkDuplicateNominee_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_ui_maintenance.nominee.wsd.checkduplicatenominee_wsd.IcheckDuplicateNominee_WSD_PortType">
+<wsclient managedBean="CheckDuplicateNominee" operation="checkDuplicateNominee"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://192.168.186.57:5555" isService="STEPS_UI_Student.Shared.WSD:firstLineAddressWrapper_WSD" name="firstLineAddressWrapper_WSD" package="com.webmethods.caf.is.wsclient.steps_ui_student.shared.wsd.firstlineaddresswrapper_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_ui_student/shared/wsd/firstlineaddresswrapper_wsd/firstLineAddressWrapper_WSD.wsdl" wsdlURL="http://WMSTEPSIS:5555/ws/STEPS_UI_Student.Shared.WSD:firstLineAddressWrapper_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_ui_student.shared.wsd.firstlineaddresswrapper_wsd.IfirstLineAddressWrapper_WSD_PortType">
+<wsclient managedBean="FirstLineAddressWrapper" operation="firstLineAddressWrapper"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://192.168.186.57:5555" isService="STEPS_UI_Student.Shared.WSD:addressLookupWrapper_WSD" name="addressLookupWrapper_WSD" package="com.webmethods.caf.is.wsclient.steps_ui_student.shared.wsd.addresslookupwrapper_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_ui_student/shared/wsd/addresslookupwrapper_wsd/addressLookupWrapper_WSD.wsdl" wsdlURL="http://WMSTEPSIS:5555/ws/STEPS_UI_Student.Shared.WSD:addressLookupWrapper_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_ui_student.shared.wsd.addresslookupwrapper_wsd.IaddressLookupWrapper_WSD_PortType">
+<wsclient managedBean="AddressLookupWrapper" operation="addressLookupWrapper"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://192.168.186.57:5555" isService="STEPS_UI_Maintenance.Nominee.WSD:getNomineeMenuInfo_WSD" name="getNomineeMenuInfo_WSD" package="com.webmethods.caf.is.wsclient.steps_ui_maintenance.nominee.wsd.getnomineemenuinfo_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_ui_maintenance/nominee/wsd/getnomineemenuinfo_wsd/getNomineeMenuInfo_WSD.wsdl" wsdlURL="http://WMSTEPSIS:5555/ws/STEPS_UI_Maintenance.Nominee.WSD:getNomineeMenuInfo_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_ui_maintenance.nominee.wsd.getnomineemenuinfo_wsd.IgetNomineeMenuInfo_WSD_PortType">
+<wsclient managedBean="GetNomineeMenuInfo" operation="getNomineeMenuInfo"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://192.168.186.57:5555" isService="STEPS_UI_Maintenance.Nominee.WSD:searchNominee_WSD" name="searchNominee_WSD" package="com.webmethods.caf.is.wsclient.steps_ui_maintenance.nominee.wsd.searchnominee_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_ui_maintenance/nominee/wsd/searchnominee_wsd/searchNominee_WSD.wsdl" wsdlURL="http://WMSTEPSIS:5555/ws/STEPS_UI_Maintenance.Nominee.WSD:searchNominee_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_ui_maintenance.nominee.wsd.searchnominee_wsd.IsearchNominee_WSD_PortType">
+<wsclient managedBean="SearchNominee" operation="searchNominee"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://192.168.186.57:5555" isService="STEPS_UI_Maintenance.Nominee.WSD:getNominee_WSD" name="getNominee_WSD" package="com.webmethods.caf.is.wsclient.steps_ui_maintenance.nominee.wsd.getnominee_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_ui_maintenance/nominee/wsd/getnominee_wsd/getNominee_WSD.wsdl" wsdlURL="http://WMSTEPSIS:5555/ws/STEPS_UI_Maintenance.Nominee.WSD:getNominee_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_ui_maintenance.nominee.wsd.getnominee_wsd.IgetNominee_WSD_PortType">
+<wsclient managedBean="GetNominee" operation="getNominee"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://192.168.186.57:5555" isService="STEPS_UI_Maintenance.Nominee.WSD:setNominee_WSD" name="setNominee_WSD" package="com.webmethods.caf.is.wsclient.steps_ui_maintenance.nominee.wsd.setnominee_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_ui_maintenance/nominee/wsd/setnominee_wsd/setNominee_WSD.wsdl" wsdlURL="http://WMSTEPSIS:5555/ws/STEPS_UI_Maintenance.Nominee.WSD:setNominee_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_ui_maintenance.nominee.wsd.setnominee_wsd.IsetNominee_WSD_PortType">
+<wsclient managedBean="SetNominee" operation="setNominee"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://192.168.186.57:5555" isService="STEPS_UI_Maintenance.Nominee.WSD:validateNominee_WSD" name="validateNominee_WSD" package="com.webmethods.caf.is.wsclient.steps_ui_maintenance.nominee.wsd.validatenominee_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_ui_maintenance/nominee/wsd/validatenominee_wsd/validateNominee_WSD.wsdl" wsdlURL="http://WMSTEPSIS:5555/ws/STEPS_UI_Maintenance.Nominee.WSD:validateNominee_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_ui_maintenance.nominee.wsd.validatenominee_wsd.IvalidateNominee_WSD_PortType">
+<wsclient managedBean="ValidateNominee" operation="validateNominee"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://192.168.186.57:5555" isService="STEPS_UI_Maintenance.Nominee.WSD:insertNominee_WSD" name="insertNominee_WSD" package="com.webmethods.caf.is.wsclient.steps_ui_maintenance.nominee.wsd.insertnominee_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_ui_maintenance/nominee/wsd/insertnominee_wsd/insertNominee_WSD.wsdl" wsdlURL="http://WMSTEPSIS:5555/ws/STEPS_UI_Maintenance.Nominee.WSD:insertNominee_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_ui_maintenance.nominee.wsd.insertnominee_wsd.IinsertNominee_WSD_PortType">
+<wsclient managedBean="InsertNominee" operation="insertNominee"/>
+</wsproxy>
+</webservice>
+</wsclients>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsclients>
+<webservice isConnectionURL="http://192.168.186.57:5555" isService="STEPS_UI_Common.WSD.SharedMessaging:createErrorTag_WSD" name="createErrorTag_WSD" package="com.webmethods.caf.is.wsclient.steps_ui_common.wsd.sharedmessaging.createerrortag_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_ui_common/wsd/sharedmessaging/createerrortag_wsd/createErrorTag_WSD.wsdl" wsdlURL="http://WMSTEPSIS:5555/ws/STEPS_UI_Common.WSD.SharedMessaging:createErrorTag_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_ui_common.wsd.sharedmessaging.createerrortag_wsd.IcreateErrorTag_WSD_PortType">
+<wsclient managedBean="CreateErrorTag" operation="createErrorTag"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://192.168.186.57:5555" isService="STEPS_UI_Maintenance.QualityAssurance.WSD:getQAUser_WSD" name="getQAUser_WSD" package="com.webmethods.caf.is.wsclient.steps_ui_maintenance.qualityassurance.wsd.getqauser_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_ui_maintenance/qualityassurance/wsd/getqauser_wsd/getQAUser_WSD.wsdl" wsdlURL="http://WMSTEPSIS:5555/ws/STEPS_UI_Maintenance.QualityAssurance.WSD:getQAUser_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_ui_maintenance.qualityassurance.wsd.getqauser_wsd.IgetQAUser_WSD_PortType">
+<wsclient managedBean="GetQAUser" operation="getQAUser"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://192.168.186.57:5555" isService="STEPS_UI_Maintenance.QualityAssurance.WSD:getQAUsers_WSD" name="getQAUsers_WSD" package="com.webmethods.caf.is.wsclient.steps_ui_maintenance.qualityassurance.wsd.getqausers_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_ui_maintenance/qualityassurance/wsd/getqausers_wsd/getQAUsers_WSD.wsdl" wsdlURL="http://WMSTEPSIS:5555/ws/STEPS_UI_Maintenance.QualityAssurance.WSD:getQAUsers_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_ui_maintenance.qualityassurance.wsd.getqausers_wsd.IgetQAUsers_WSD_PortType">
+<wsclient managedBean="GetQAUsers" operation="getQAUsers"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://192.168.186.57:5555" isService="STEPS_UI_Maintenance.QualityAssurance.WSD:getAllQaUsers_WSD" name="getAllQaUsers_WSD" package="com.webmethods.caf.is.wsclient.steps_ui_maintenance.qualityassurance.wsd.getallqausers_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_ui_maintenance/qualityassurance/wsd/getallqausers_wsd/getAllQaUsers_WSD.wsdl" wsdlURL="http://WMSTEPSIS:5555/ws/STEPS_UI_Maintenance.QualityAssurance.WSD:getAllQaUsers_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_ui_maintenance.qualityassurance.wsd.getallqausers_wsd.IgetAllQaUsers_WSD_PortType">
+<wsclient managedBean="GetQAUsers2" operation="getQAUsers"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://192.168.186.57:5555" isService="STEPS_UI_Maintenance.QualityAssurance.WSD:validateQAUser_WSD" name="validateQAUser_WSD" package="com.webmethods.caf.is.wsclient.steps_ui_maintenance.qualityassurance.wsd.validateqauser_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_ui_maintenance/qualityassurance/wsd/validateqauser_wsd/validateQAUser_WSD.wsdl" wsdlURL="http://WMSTEPSIS:5555/ws/STEPS_UI_Maintenance.QualityAssurance.WSD:validateQAUser_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_ui_maintenance.qualityassurance.wsd.validateqauser_wsd.IvalidateQAUser_WSD_PortType">
+<wsclient managedBean="ValidateQAUser" operation="validateQAUser"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://192.168.186.57:5555" isService="STEPS_UI_Maintenance.QualityAssurance.WSD:setQAUser_WSD" name="setQAUser_WSD" package="com.webmethods.caf.is.wsclient.steps_ui_maintenance.qualityassurance.wsd.setqauser_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_ui_maintenance/qualityassurance/wsd/setqauser_wsd/setQAUser_WSD.wsdl" wsdlURL="http://WMSTEPSIS:5555/ws/STEPS_UI_Maintenance.QualityAssurance.WSD:setQAUser_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_ui_maintenance.qualityassurance.wsd.setqauser_wsd.IsetQAUser_WSD_PortType">
+<wsclient managedBean="SetQAUser" operation="setQAUser"/>
+</wsproxy>
+</webservice>
+</wsclients>

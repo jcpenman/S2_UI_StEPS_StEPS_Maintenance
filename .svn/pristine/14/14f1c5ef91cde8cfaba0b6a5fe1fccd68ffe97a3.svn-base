@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions name="validateNMSBPaymentDate_WSD" targetNamespace="http://WMSTEPSIS/STEPS_UI_NMSBPaymentDates/WSD/validateNMSBPaymentDate_WSD" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:tns="http://WMSTEPSIS/STEPS_UI_NMSBPaymentDates/WSD/validateNMSBPaymentDate_WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://WMSTEPSIS/STEPS_UI_NMSBPaymentDates/WSD/validateNMSBPaymentDate_WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/STEPS_UI_NMSBPaymentDates/WSD/validateNMSBPaymentDate_WSD" xmlns:SOAP_ENC="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+          
+          <xsd:complexType name="validateNMSBPaymentDate">
+            <xsd:sequence>
+              <xsd:element name="payment_date" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="validateNMSBPaymentDateResponse">
+            <xsd:sequence>
+              <xsd:element name="isValid" nillable="true" type="xsd:boolean"/>
+              <xsd:element name="validationMessages" nillable="true" type="tns:ArrayOfstring"/>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="ArrayOfstring">
+<xsd:sequence>
+			<xsd:element name="ArrayOfstringItem" type="xsd:string" maxOccurs="unbounded"/>
+		</xsd:sequence>
+
+          </xsd:complexType>
+        			<xsd:element name="validateNMSBPaymentDate" type="tns:validateNMSBPaymentDate"/>
+			<xsd:element name="validateNMSBPaymentDateResponse" type="tns:validateNMSBPaymentDateResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="validateNMSBPaymentDate_WSD_PortType_validateNMSBPaymentDate">
+    <wsdl:part name="parameters" element="tns:validateNMSBPaymentDate">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="validateNMSBPaymentDate_WSD_PortType_validateNMSBPaymentDateResponse">
+    <wsdl:part name="parameters" element="tns:validateNMSBPaymentDateResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="validateNMSBPaymentDate_WSD_PortType">
+    <wsdl:operation name="validateNMSBPaymentDate">
+      <wsdl:input message="tns:validateNMSBPaymentDate_WSD_PortType_validateNMSBPaymentDate">
+    </wsdl:input>
+      <wsdl:output message="tns:validateNMSBPaymentDate_WSD_PortType_validateNMSBPaymentDateResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_UI_NMSBPaymentDates_WSD_validateNMSBPaymentDate_WSD_Binder" type="tns:validateNMSBPaymentDate_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="validateNMSBPaymentDate">
+      <soap:operation soapAction="STEPS_UI_NMSBPaymentDates_WSD_validateNMSBPaymentDate_WSD_Binder_validateNMSBPaymentDate" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="validateNMSBPaymentDate_WSD">
+    <wsdl:port name="STEPS_UI_NMSBPaymentDates_WSD_validateNMSBPaymentDate_WSD_Port" binding="tns:STEPS_UI_NMSBPaymentDates_WSD_validateNMSBPaymentDate_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/STEPS_UI_NMSBPaymentDates.WSD:validateNMSBPaymentDate_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

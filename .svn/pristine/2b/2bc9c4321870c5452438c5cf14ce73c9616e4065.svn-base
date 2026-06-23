@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsclients>
+<webservice isConnectionURL="http://192.168.186.57:5555" isService="STEPS_UI_Common.WSD.SharedMessaging:createErrorTag_WSD" name="createErrorTag_WSD" package="com.webmethods.caf.is.wsclient.steps_ui_common.wsd.sharedmessaging.createerrortag_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_ui_common/wsd/sharedmessaging/createerrortag_wsd/createErrorTag_WSD.wsdl" wsdlURL="http://WMSTEPSIS:5555/ws/STEPS_UI_Common.WSD.SharedMessaging:createErrorTag_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_ui_common.wsd.sharedmessaging.createerrortag_wsd.IcreateErrorTag_WSD_PortType">
+<wsclient managedBean="CreateErrorTag" operation="createErrorTag"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://192.168.186.57:5555" isService="STEPS_UI_Maintenance.HEIContactDetails.WSD:addInstContactEmailWSD" name="addInstContactEmailWSD" package="com.webmethods.caf.is.wsclient.steps_ui_maintenance.heicontactdetails.wsd.addinstcontactemailwsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_ui_maintenance/heicontactdetails/wsd/addinstcontactemailwsd/addInstContactEmailWSD.wsdl" wsdlURL="http://WMSTEPSIS:5555/ws/STEPS_UI_Maintenance.HEIContactDetails.WSD:addInstContactEmailWSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_ui_maintenance.heicontactdetails.wsd.addinstcontactemailwsd.IaddInstContactEmailWSD_PortType">
+<wsclient managedBean="AddInstContactEmail" operation="addInstContactEmail"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://192.168.186.57:5555" isService="STEPS_UI_Maintenance.HEIContactDetails.WSD:getInstConDets_WSD" name="getInstConDets_WSD" package="com.webmethods.caf.is.wsclient.steps_ui_maintenance.heicontactdetails.wsd.getinstcondets_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_ui_maintenance/heicontactdetails/wsd/getinstcondets_wsd/getInstConDets_WSD.wsdl" wsdlURL="http://WMSTEPSIS:5555/ws/STEPS_UI_Maintenance.HEIContactDetails.WSD:getInstConDets_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_ui_maintenance.heicontactdetails.wsd.getinstcondets_wsd.IgetInstConDets_WSD_PortType">
+<wsclient managedBean="GetInstContactDetails" operation="getInstContactDetails"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://192.168.186.57:5555" isService="STEPS_UI_Maintenance.HEIContactDetails.WSD:updateInstContactDetailsWSD" name="updateInstContactDetailsWSD" package="com.webmethods.caf.is.wsclient.steps_ui_maintenance.heicontactdetails.wsd.updateinstcontactdetailswsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_ui_maintenance/heicontactdetails/wsd/updateinstcontactdetailswsd/updateInstContactDetailsWSD.wsdl" wsdlURL="http://WMSTEPSIS:5555/ws/STEPS_UI_Maintenance.HEIContactDetails.WSD:updateInstContactDetailsWSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_ui_maintenance.heicontactdetails.wsd.updateinstcontactdetailswsd.ISTEPS_UI_MaintenanceHEIContactDetailsWSD_updateInstContactDetailsWSD_PortType">
+<wsclient managedBean="UpdateInstContactDetails" operation="updateInstContactDetails"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://192.168.186.57:5555" isService="STEPS_UI_Maintenance.HEIContactDetails.WSD:updateInstContactEmailWSD" name="updateInstContactEmailWSD" package="com.webmethods.caf.is.wsclient.steps_ui_maintenance.heicontactdetails.wsd.updateinstcontactemailwsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_ui_maintenance/heicontactdetails/wsd/updateinstcontactemailwsd/updateInstContactEmailWSD.wsdl" wsdlURL="http://WMSTEPSIS:5555/ws/STEPS_UI_Maintenance.HEIContactDetails.WSD:updateInstContactEmailWSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_ui_maintenance.heicontactdetails.wsd.updateinstcontactemailwsd.IupdateInstContactEmailWSD_PortType">
+<wsclient managedBean="UpdateInstContactEmail" operation="updateInstContactEmail"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://192.168.186.57:5555" isService="STEPS_UI_Maintenance.HEIContactDetails.WSD:deleteInstContactEmail" name="deleteInstContactEmail" package="com.webmethods.caf.is.wsclient.steps_ui_maintenance.heicontactdetails.wsd.deleteinstcontactemail" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_ui_maintenance/heicontactdetails/wsd/deleteinstcontactemail/deleteInstContactEmail.wsdl" wsdlURL="http://WMSTEPSIS:5555/ws/STEPS_UI_Maintenance.HEIContactDetails.WSD:deleteInstContactEmail?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_ui_maintenance.heicontactdetails.wsd.deleteinstcontactemail.IdeleteInstContactEmail_PortType">
+<wsclient managedBean="DeleteInstContactEmail" operation="deleteInstContactEmail"/>
+</wsproxy>
+</webservice>
+</wsclients>

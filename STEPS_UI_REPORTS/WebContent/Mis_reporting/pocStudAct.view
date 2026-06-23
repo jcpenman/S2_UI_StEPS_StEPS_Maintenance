@@ -1,0 +1,203 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<view>
+  <property name='appNavBean' value='[appNavBean=[appNavBean=Steps_ui_reportsAppNav]]' />
+  <property name='pageManagedBean' value='Mis_reportingpocStudActView' />
+  <control component-type='com.webmethods.caf.faces.output.ErrorMessages' renderer-type='com.webmethods.caf.faces.output.ErrorMessages'>
+  </control>
+  <control component-type='javax.faces.HtmlForm' renderer-type='javax.faces.Form'>
+    <property name='defaultFocus' value='_first' />
+    <property name='id' value='defaultForm' />
+    <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+      <property name='id' value='studFundingBlockPanel' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='staticRow' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell' />
+          <control component-type='javax.faces.HtmlOutputLabel' renderer-type='javax.faces.Label'>
+            <property name='id' value='htmlOutputLabel' />
+            <property name='separator' value=':' />
+            <property name='value' value='Enter Student Reference Number' />
+          </control>
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='studentRefInput' />
+            <property name='value' value='#{Mis_reportingpocStudActView.studRefNo}' />
+            <property name='width' value='input20' />
+          </control>
+          <control component-type='javax.faces.HtmlCommandButton' renderer-type='javax.faces.Button'>
+            <property name='action' value='#{Mis_reportingpocStudActView.generateReportAction}' />
+            <property name='id' value='htmlCommandButton' />
+            <property name='value' value='Generate Report' />
+          </control>
+        </control>
+      </control>
+    </control>
+    <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+      <property name='id' value='reportBlockPanel' />
+      <property name='rendered' value='#{Mis_reportingpocStudActView.studRefNo != &quot;&quot;}' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='staticRow1' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell1' />
+        </control>
+      </control>
+      <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+        <property name='id' value='createPdfBlockPanel' />
+        <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+          <property name='action' value='#{Mis_reportingpocStudActView.createPdfReportAction}' />
+          <property name='id' value='htmlCommandButton1' />
+          <property name='refresh' value='defaultForm:createPdfBlockPanel' />
+          <property name='rendered' value='#{Mis_reportingpocStudActView.createdReport == true}' />
+          <property name='toggle' value='_none' />
+          <property name='value' value='Create PDF Report' />
+        </control>
+        <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+          <property name='id' value='createPdfScript' />
+          <property name='rendered' value='#{Mis_reportingpocStudActView.createdPdfReport == &apos;true&apos;}' />
+          <property name='value' value='// Get path and file name&#13;&#10;try{&#13;&#10;&#9;var fileName = CAF.model(&quot;#{activePageBean.clientIds[&apos;fileNameHidden&apos;]}&quot;).getValue();&#13;&#10;&#9;var pathName = CAF.model(&quot;#{activePageBean.clientIds[&apos;reportPathHidden&apos;]}&quot;).getValue();&#13;&#10;&#9;&#13;&#10;&#9;// If file exists display PDF&#13;&#10;&#9;if (fileName.length &gt; 0 ) {&#13;&#10;&#9;&#9;&#9;// File name is returned still formatted with URL encoding.  Convert file name from URL encoding&#13;&#10;&#9;&#9;&#9;var newFileName = unescape(fileName);&#9;&#9;&#9;&#9;&#13;&#10;&#9;&#9;&#9;// Open new window with PDF file&#13;&#10;&#9;&#9;&#9;window.open(pathName + newFileName + &quot;.pdf&quot;);&#13;&#10;&#9;} else {&#13;&#10;&#9;&#9;alert(&quot;No file name has been specified. Unable to open PDF&quot;);&#13;&#10;&#9;} &#9;&#13;&#10;&#9;&#9;&#9;&#13;&#10;} catch (e) {&#13;&#10;&#9;alert(&quot;Error has occurred generating PDF report. Error: &quot; + e.message);&#13;&#10;}&#13;&#10;&#13;&#10;&#13;&#10;&#13;&#10;' />
+        </control>
+        <control component-type='javax.faces.HtmlInputHidden' renderer-type='javax.faces.Hidden'>
+          <property name='id' value='reportPathHidden' />
+          <property name='value' value='#{Mis_reportingpocStudActView.stdDetsPathName}' />
+        </control>
+        <control component-type='javax.faces.HtmlInputHidden' renderer-type='javax.faces.Hidden'>
+          <property name='id' value='fileNameHidden' />
+          <property name='value' value='#{Mis_reportingpocStudActView.stdDetsFileName}' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+        <property name='id' value='reportTable' />
+        <property name='name' value='table' />
+        <property name='style' value='width: 298px; ' />
+        <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+          <property name='id' value='tableHeader' />
+          <property name='name' value='thead' />
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='headerRow' />
+            <property name='name' value='tr' />
+            <property name='style' value='border: 1px solid black;' />
+            <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+              <property name='id' value='headerColumn2' />
+              <property name='name' value='td' />
+              <property name='style' value='ont-weight: bold; font-size: larger; text-align: left; width: 150px; span: 2;' />
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlOutputText1' />
+                <property name='style' value='font-size: 16; font-weight: bold; width: 275px;' />
+                <property name='value' value='#{Mis_reportingpocStudActView.reportHeader}' />
+              </control>
+              <control component-type='javax.faces.Parameter' renderer-type=''>
+                <property name='name' value='colspan' />
+                <property name='value' value='&quot;2&quot;' />
+              </control>
+            </control>
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+          <property name='id' value='tableBody' />
+          <property name='name' value='tbody' />
+          <property name='style' value='border: 1px solid black;' />
+          <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+            <property name='id' value='studDetails' />
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='id' value='detailsCell' />
+              <control component-type='com.webmethods.caf.faces.list.DataList' renderer-type='com.webmethods.caf.faces.list.Raw'>
+                <property name='id' value='deatilsIterator' />
+                <property name='rows' value='10' />
+                <property name='value' value='#{Mis_reportingpocStudActView.studentDetails.reportValues}' />
+                <property name='var' value='reportValue' />
+                <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                  <property name='id' value='customRowDetails' />
+                  <property name='name' value='tr' />
+                  <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                    <property name='id' value='detailsLabel' />
+                    <property name='name' value='td' />
+                    <property name='style' value='width: 230px' />
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                      <property name='id' value='detailsLabelText' />
+                      <property name='style' value='font-weight: bold; font-size: larger; text-align: left; width: 150px' />
+                      <property name='value' value='#{reportValue.label}' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                    <property name='id' value='detailsValue' />
+                    <property name='name' value='td' />
+                    <property name='style' value='width: 300px; ' />
+                    <control component-type='com.webmethods.caf.faces.output.FormattedText' renderer-type='com.webmethods.caf.faces.output.FormattedText'>
+                      <property name='dir' value='ltr' />
+                      <property name='id' value='detailsValueText' />
+                      <property name='style' value='width: 250px' />
+                      <property name='truncate' value='150' />
+                      <property name='value' value='#{reportValue.value}' />
+                    </control>
+                  </control>
+                </control>
+              </control>
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+            <property name='id' value='SessionHeader' />
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='id' value='sessionHeaderCell' />
+              <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                <property name='id' value='sessionBodyRow' />
+                <property name='name' value='tr' />
+                <property name='style' value='border: 1px solid black;' />
+                <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                  <property name='id' value='sessionHeaderColumn' />
+                  <property name='name' value='td' />
+                  <property name='style' value='width: 256px; ' />
+                  <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                    <property name='id' value='sessionText6' />
+                    <property name='style' value='font-size: 16;font-weight: bold; width: 252px' />
+                    <property name='value' value='#{Mis_reportingpocStudActView.sessionHeader}' />
+                  </control>
+                </control>
+              </control>
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+            <property name='id' value='studSession' />
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='id' value='sessionCell' />
+              <control component-type='com.webmethods.caf.faces.list.DataList' renderer-type='com.webmethods.caf.faces.list.Raw'>
+                <property name='id' value='sessionIterator' />
+                <property name='rows' value='200' />
+                <property name='value' value='#{Mis_reportingpocStudActView.studentsSessionDetails.reportValues}' />
+                <property name='var' value='reportValue' />
+                <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                  <property name='id' value='customRowSession' />
+                  <property name='name' value='tr' />
+                  <property name='style' value='border: 1px solid black;' />
+                  <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                    <property name='id' value='sessionLabel' />
+                    <property name='name' value='td' />
+                    <property name='style' value='width: 230px; veritcal-align:top;' />
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                      <property name='id' value='sessionLabelText' />
+                      <property name='style' value='font-weight: bold; font-size: 12px; text-align: left; width: 150px' />
+                      <property name='value' value='#{reportValue.label}' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                    <property name='id' value='sessionValue' />
+                    <property name='name' value='td' />
+                    <property name='style' value='width: 300px' />
+                    <control component-type='com.webmethods.caf.faces.output.FormattedText' renderer-type='com.webmethods.caf.faces.output.FormattedText'>
+                      <property name='id' value='sessionValueText' />
+                      <property name='style' value='width: 250px' />
+                      <property name='truncate' value='150' />
+                      <property name='value' value='#{reportValue.value}' />
+                    </control>
+                  </control>
+                </control>
+              </control>
+            </control>
+          </control>
+        </control>
+        <control component-type='javax.faces.Parameter' renderer-type=''>
+          <property name='name' value='border' />
+          <property name='value' value='&quot;1&quot;' />
+        </control>
+      </control>
+    </control>
+  </control>
+</view>

@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<view>
+  <property name='pageManagedBean' value='Mis_reportingdefaultviewview' />
+  <property name='preferencesBean' value='Mis_reporting' />
+  <design-time-attribute name='portlet' value='MIS_Reporting' />
+  <control component-type='com.webmethods.caf.faces.output.ErrorMessages' renderer-type='com.webmethods.caf.faces.output.ErrorMessages'>
+    <property name='id' value='msgDefault' />
+    <property name='rendered' value='false' />
+  </control>
+  <control component-type='javax.faces.HtmlForm' renderer-type='javax.faces.Form'>
+    <property name='defaultFocus' value='_first' />
+    <property name='id' value='defaultForm' />
+    <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+      <property name='id' value='blockPanel2' />
+      <property name='style' value='font-size:30px; text:bold; ' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='staticRow1' />
+        <property name='width' value='100%' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='align' value='center' />
+          <property name='id' value='staticCell1' />
+          <property name='width' value='100%' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText1' />
+            <property name='value' value='SAAS MIS Reportings' />
+          </control>
+        </control>
+      </control>
+    </control>
+    <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+      <property name='id' value='blockPanel' />
+      <property name='rendered' value='#{Mis_reportingdefaultviewview.showReportHeader}' />
+      <property name='style' value='font-size:20px; text:bold;text-align: left; padding:10px;' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='staticRow' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText2' />
+            <property name='value' value='Report:' />
+          </control>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText' />
+            <property name='style' value='font-size:20px; text:bold;' />
+            <property name='value' value='#{Mis_reportingdefaultviewview.reportHeader}' />
+          </control>
+        </control>
+      </control>
+    </control>
+    <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+      <property name='id' value='blockPanel1' />
+      <control component-type='com.webmethods.caf.faces.logic.ImportTemplate' renderer-type=''>
+        <property name='id' value='importTemplate' />
+        <property name='value' value='#{Mis_reportingdefaultviewview.currentView}' />
+      </control>
+    </control>
+    <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+      <property name='id' value='blockPanel3' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='staticRow2' />
+        <property name='rendered' value='#{Mis_reportingdefaultviewview.showReportFooter}' />
+        <property name='style' value='font-size:20px; text:bold;padding-top: 10;' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='align' value='left' />
+          <property name='id' value='staticCell2' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText4' />
+            <property name='value' value='Report Run on:' />
+          </control>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText3' />
+            <property name='style' value='font-size:20px; text:bold;' />
+            <property name='value' value='#{Mis_reportingdefaultviewview.reportFooter}' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='staticRow3' />
+        <property name='rendered' value='#{Mis_reportingdefaultviewview.showReportFooterBack}' />
+        <property name='width' value='100%' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='align' value='right' />
+          <property name='id' value='staticCell3' />
+          <property name='width' value='100%' />
+          <control component-type='javax.faces.HtmlCommandButton' renderer-type='javax.faces.Button'>
+            <property name='action' value='#{Mis_reportingdefaultviewview.backResetAction}' />
+            <property name='id' value='htmlCommandButton' />
+            <property name='value' value='BACK' />
+          </control>
+        </control>
+      </control>
+    </control>
+  </control>
+</view>

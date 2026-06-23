@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions name="getMaxTermDatesSession_WSD" targetNamespace="http://192.168.186.204/STEPS_UI_Student.MaintainInstitution.Course.WSD:getMaxTermDatesSession_WSD" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:soapjms="http://www.w3.org/2010/soapjms/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://192.168.186.204/STEPS_UI_Student.MaintainInstitution.Course.WSD:getMaxTermDatesSession_WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://192.168.186.204/STEPS_UI_Student.MaintainInstitution.Course.WSD:getMaxTermDatesSession_WSD" xmlns:tns="http://192.168.186.204/STEPS_UI_Student.MaintainInstitution.Course.WSD:getMaxTermDatesSession_WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+          <xsd:element name="getMaxTermDatesSession" type="tns:getMaxTermDatesSession"/>
+          <xsd:element name="getMaxTermDatesSessionResponse" type="tns:getMaxTermDatesSessionResponse"/>
+          <xsd:complexType name="getMaxTermDatesSession">
+            <xsd:sequence>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="getMaxTermDatesSessionResponse">
+            <xsd:sequence>
+              <xsd:element name="maxTermDatesSession" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="getMaxTermDatesSession_WSD_PortType_getMaxTermDatesSessionResponse">
+    <wsdl:part name="parameters" element="tns:getMaxTermDatesSessionResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="getMaxTermDatesSession_WSD_PortType_getMaxTermDatesSession">
+    <wsdl:part name="parameters" element="tns:getMaxTermDatesSession">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="getMaxTermDatesSession_WSD_PortType">
+    <wsdl:operation name="getMaxTermDatesSession">
+      <wsdl:input message="tns:getMaxTermDatesSession_WSD_PortType_getMaxTermDatesSession">
+    </wsdl:input>
+      <wsdl:output message="tns:getMaxTermDatesSession_WSD_PortType_getMaxTermDatesSessionResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_UI_Student_MaintainInstitution_Course_WSD_getMaxTermDatesSession_WSD_Binder" type="tns:getMaxTermDatesSession_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="getMaxTermDatesSession">
+      <soap:operation soapAction="STEPS_UI_Student_MaintainInstitution_Course_WSD_getMaxTermDatesSession_WSD_Binder_getMaxTermDatesSession" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="STEPS_UI_Student.MaintainInstitution.Course.WSD.getMaxTermDatesSession_WSD">
+    <wsdl:port name="STEPS_UI_Student_MaintainInstitution_Course_WSD_getMaxTermDatesSession_WSD_Port" binding="tns:STEPS_UI_Student_MaintainInstitution_Course_WSD_getMaxTermDatesSession_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:getMaxTermDatesSession_WSD/STEPS_UI_Student_MaintainInstitution_Course_WSD_getMaxTermDatesSession_WSD_Port"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

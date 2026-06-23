@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions name="searchCourseList_WSD" targetNamespace="http://saas204/STEPS_UI_Student.MaintainInstitution.Course.Flow" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:soapjms="http://www.w3.org/2010/soapjms/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://saas204/STEPS_UI_Student.MaintainInstitution.Course.Flow" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://saas204/STEPS_UI_Student.MaintainInstitution.Course.Flow" xmlns:tns="http://saas204/STEPS_UI_Student.MaintainInstitution.Course.Flow" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+          <xsd:element name="searchCourseList" type="tns:searchCourseList"/>
+          <xsd:element name="searchCourseListResponse" type="tns:searchCourseListResponse"/>
+          <xsd:complexType name="searchCourseList">
+            <xsd:sequence>
+              <xsd:element name="instCode_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="crseCode_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="crseName_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="slcCode_in" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="searchCourseListResponse">
+            <xsd:sequence>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element maxOccurs="unbounded" name="searchCourseList" nillable="true" type="tns:course"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="course">
+            <xsd:sequence>
+              <xsd:element name="crse_code" nillable="true" type="xsd:string"/>
+              <xsd:element name="crse_name" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="searchCourseList_WSD_PortType_searchCourseList">
+    <wsdl:part name="parameters" element="tns:searchCourseList">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="searchCourseList_WSD_PortType_searchCourseListResponse">
+    <wsdl:part name="parameters" element="tns:searchCourseListResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="searchCourseList_WSD_PortType">
+    <wsdl:operation name="searchCourseList">
+      <wsdl:input message="tns:searchCourseList_WSD_PortType_searchCourseList">
+    </wsdl:input>
+      <wsdl:output message="tns:searchCourseList_WSD_PortType_searchCourseListResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_UI_Student_MaintainInstitution_Course_Flow_searchCourseList_WSD_Binder" type="tns:searchCourseList_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="searchCourseList">
+      <soap:operation soapAction="STEPS_UI_Student_MaintainInstitution_Course_Flow_searchCourseList_WSD_Binder_searchCourseList" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="STEPS_UI_Student.MaintainInstitution.Course.WSD.searchCourseList_WSD">
+    <wsdl:port name="STEPS_UI_Student_MaintainInstitution_Course_Flow_searchCourseList_WSD_Port" binding="tns:STEPS_UI_Student_MaintainInstitution_Course_Flow_searchCourseList_WSD_Binder">
+      <soap:address location="http://saas204:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:searchCourseList_WSD/STEPS_UI_Student_MaintainInstitution_Course_Flow_searchCourseList_WSD_Port"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

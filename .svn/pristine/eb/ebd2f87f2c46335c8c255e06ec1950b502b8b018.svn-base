@@ -1,0 +1,129 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<view>
+  <property name='pageManagedBean' value='MisReportsDefaultviewView' />
+  <property name='preferencesBean' value='MisReports' />
+  <design-time-attribute name='portlet' value='misReports' />
+  <control component-type='com.webmethods.caf.faces.output.ErrorMessages' renderer-type='com.webmethods.caf.faces.output.ErrorMessages'>
+    <property name='id' value='msgMISReports' />
+    <property name='rendered' value='false' />
+  </control>
+  <control component-type='javax.faces.HtmlForm' renderer-type='javax.faces.Form'>
+    <property name='defaultFocus' value='_first' />
+    <property name='id' value='defaultForm' />
+    <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+      <property name='id' value='staticRow' />
+      <property name='style' value='width:100%' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='staticCell' />
+        <property name='style' value='padding:20px;&#13;&#10;width:5%' />
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='staticCell1' />
+        <property name='style' value='padding:20px;&#13;&#10;width:95%' />
+        <control component-type='com.webmethods.caf.faces.table.AsyncTable' renderer-type='com.webmethods.caf.faces.table.AsyncTable'>
+          <property name='footerClass' value='portlet-section-footer' />
+          <property name='headerClass' value='portlet-section-subheader' />
+          <property name='id' value='asyncTable' />
+          <property name='rowClasses' value='portlet-section-body,portlet-section-alternate' />
+          <property name='rows' value='20' />
+          <property name='selectedRowClass' value='portlet-section-selected' />
+          <property name='style' value='font-weight:bold;' />
+          <property name='value' value='#{MisReportsDefaultviewView.reportContentProvider}' />
+          <property name='var' value='reportContent' />
+          <property name='width' value='100%' />
+          <facet name='header'>
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText5' />
+            </control>
+          </facet>
+          <facet name='footer'>
+            <control component-type='com.webmethods.caf.faces.table.PrevNext' renderer-type='com.webmethods.caf.faces.table.PrevNext'>
+              <property name='id' value='prevNext' />
+              <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+                <property name='id' value='blockPanel' />
+                <property name='style' value='text-align:center;' />
+                <control component-type='com.webmethods.caf.faces.table.DataTotal' renderer-type='com.webmethods.caf.faces.table.DataTotal'>
+                  <property name='id' value='dataTotal' />
+                </control>
+              </control>
+            </control>
+          </facet>
+          <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+            <property name='align' value='left' />
+            <property name='id' value='htmlTableColumn' />
+            <property name='label' value='Num' />
+            <facet name='header'>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='escape' value='false' />
+                <property name='id' value='htmlOutputText1' />
+                <property name='style' value='font-size: 15px;font-weight: 500px;' />
+                <property name='value' value='No.' />
+              </control>
+            </facet>
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <converter converter-id='javax.faces.Integer'>
+              </converter>
+              <property name='id' value='htmlOutputText' />
+              <property name='style' value='font-weight: bold;' />
+              <property name='value' value='#{reportContent.num}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+            <property name='id' value='htmlTableColumn1' />
+            <property name='label' value='Value' />
+            <property name='rendered' value='false' />
+            <property name='sort' value='#{reportContent.value}' />
+            <facet name='header'>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlOutputText3' />
+                <property name='value' value='Value' />
+              </control>
+            </facet>
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText2' />
+              <property name='value' value='#{reportContent.value}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+            <property name='align' value='left' />
+            <property name='id' value='htmlTableColumn2' />
+            <property name='label' value='Display Name' />
+            <facet name='header'>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='escape' value='false' />
+                <property name='id' value='htmlOutputText4' />
+                <property name='style' value='font-size: 15px;font-weight: 500px;' />
+                <property name='value' value='Report Name' />
+              </control>
+            </facet>
+            <control component-type='javax.faces.HtmlCommandLink' renderer-type='javax.faces.Link'>
+              <property name='action' value='#{MisReportsDefaultviewView.goToAction}' />
+              <property name='id' value='htmlCommandLink' />
+              <property name='onblur' value=' ' />
+              <property name='onclick' value=' ' />
+              <property name='ondblclick' value=' ' />
+              <property name='onfocus' value=' ' />
+              <property name='onkeydown' value=' ' />
+              <property name='onkeypress' value=' ' />
+              <property name='onkeyup' value=' ' />
+              <property name='onmousedown' value=' ' />
+              <property name='onmousemove' value=' ' />
+              <property name='onmouseout' value=' ' />
+              <property name='onmouseover' value=' ' />
+              <property name='onmouseup' value=' ' />
+              <property name='style' value='font-weight: bold;' />
+              <property name='value' value='#{reportContent.displayName}' />
+              <control component-type='javax.faces.Parameter' renderer-type=''>
+                <property name='name' value='stringValue' />
+                <property name='value' value='#{reportContent.value}' />
+              </control>
+            </control>
+          </control>
+        </control>
+      </control>
+    </control>
+    <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+      <property name='id' value='blockPanel' />
+    </control>
+  </control>
+</view>

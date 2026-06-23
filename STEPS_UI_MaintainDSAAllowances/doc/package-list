@@ -1,0 +1,14 @@
+com.webmethods.caf
+com.webmethods.caf.is.wsclient.steps_ui_common.wsd.sharedmessaging.createerrortag_wsd
+com.webmethods.caf.is.wsclient.steps_ui_maintenance.dsaallowances.wsd.getdsaallowances_wsd
+com.webmethods.caf.is.wsclient.steps_ui_maintenance.dsaallowances.wsd.getsatschemes_wsd
+com.webmethods.caf.is.wsclient.steps_ui_maintenance.dsaallowances.wsd.getstudratessessions_wsd
+com.webmethods.caf.is.wsclient.steps_ui_maintenance.dsaallowances.wsd.insothlmt_wsd
+com.webmethods.caf.is.wsclient.steps_ui_maintenance.dsaallowances.wsd.instrvlmt_wsd
+com.webmethods.caf.is.wsclient.steps_ui_maintenance.dsaallowances.wsd.instudratesess_wsd
+com.webmethods.caf.is.wsclient.steps_ui_maintenance.dsaallowances.wsd.issesstobeadded_wsd
+com.webmethods.caf.is.wsclient.steps_ui_maintenance.dsaallowances.wsd.setothermaximums_wsd
+com.webmethods.caf.is.wsclient.steps_ui_maintenance.dsaallowances.wsd.settravelmaximum_wsd
+com.webmethods.caf.is.wsclient.steps_ui_maintenance.dsaallowances.wsd.valothmax_wsd
+com.webmethods.caf.is.wsclient.steps_ui_maintenance.dsaallowances.wsd.valtrvmax_wsd
+com.webmethods.caf.maintaindsaallowances

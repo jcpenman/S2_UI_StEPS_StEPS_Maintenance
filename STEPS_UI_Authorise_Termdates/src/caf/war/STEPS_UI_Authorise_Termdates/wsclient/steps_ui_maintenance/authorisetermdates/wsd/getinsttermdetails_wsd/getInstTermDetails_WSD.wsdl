@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions name="getInstTermDetails_WSD" targetNamespace="http://saas204/STEPS_UI_Maintenance.AuthoriseTermDates.Flow" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:soapjms="http://www.w3.org/2010/soapjms/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://saas204/STEPS_UI_Maintenance.AuthoriseTermDates.Flow" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://saas204/STEPS_UI_Maintenance.AuthoriseTermDates.Flow" xmlns:tns="http://saas204/STEPS_UI_Maintenance.AuthoriseTermDates.Flow" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+          <xsd:element name="getInstTermDetails" type="tns:getInstTermDetails"/>
+          <xsd:element name="getInstTermDetailsResponse" type="tns:getInstTermDetailsResponse"/>
+          <xsd:complexType name="getInstTermDetails">
+            <xsd:sequence>
+              <xsd:element name="INST_CODE_IN" nillable="true" type="xsd:string"/>
+              <xsd:element name="SESSION_CODE_IN" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="getInstTermDetailsResponse">
+            <xsd:sequence>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element maxOccurs="unbounded" name="instTermDetailsList" nillable="true" type="tns:InstTermDetails"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="InstTermDetails">
+            <xsd:sequence>
+              <xsd:element name="ROWNUM" nillable="true" type="xsd:string"/>
+              <xsd:element name="INST_CODE" nillable="true" type="xsd:string"/>
+              <xsd:element name="SESSION_CODE" nillable="true" type="xsd:string"/>
+              <xsd:element name="TERM_NO" nillable="true" type="xsd:string"/>
+              <xsd:element name="NEW_START_DATE" nillable="true" type="xsd:string"/>
+              <xsd:element name="NEW_END_DATE" nillable="true" type="xsd:string"/>
+              <xsd:element name="NEW_DAYS" nillable="true" type="xsd:string"/>
+              <xsd:element name="OLD_START_DATE" nillable="true" type="xsd:string"/>
+              <xsd:element name="OLD_END_DATE" nillable="true" type="xsd:string"/>
+              <xsd:element name="OLD_DAYS" nillable="true" type="xsd:string"/>
+              <xsd:element name="CHANGE_TYPE" nillable="true" type="xsd:string"/>
+              <xsd:element name="DELETE_FLAG" nillable="true" type="xsd:string"/>
+              <xsd:element name="ADD_FLAG" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="getInstTermDetails_WSD_PortType_getInstTermDetailsResponse">
+    <wsdl:part name="parameters" element="tns:getInstTermDetailsResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="getInstTermDetails_WSD_PortType_getInstTermDetails">
+    <wsdl:part name="parameters" element="tns:getInstTermDetails">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="getInstTermDetails_WSD_PortType">
+    <wsdl:operation name="getInstTermDetails">
+      <wsdl:input message="tns:getInstTermDetails_WSD_PortType_getInstTermDetails">
+    </wsdl:input>
+      <wsdl:output message="tns:getInstTermDetails_WSD_PortType_getInstTermDetailsResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_UI_Maintenance_AuthoriseTermDates_Flow_getInstTermDetails_WSD_Binder" type="tns:getInstTermDetails_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="getInstTermDetails">
+      <soap:operation soapAction="STEPS_UI_Maintenance_AuthoriseTermDates_Flow_getInstTermDetails_WSD_Binder_getInstTermDetails" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="STEPS_UI_Maintenance.AuthoriseTermDates.WSD.getInstTermDetails_WSD">
+    <wsdl:port name="STEPS_UI_Maintenance_AuthoriseTermDates_Flow_getInstTermDetails_WSD_Port" binding="tns:STEPS_UI_Maintenance_AuthoriseTermDates_Flow_getInstTermDetails_WSD_Binder">
+      <soap:address location="http://saas204:5555/ws/STEPS_UI_Maintenance.AuthoriseTermDates.WSD:getInstTermDetails_WSD/STEPS_UI_Maintenance_AuthoriseTermDates_Flow_getInstTermDetails_WSD_Port"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

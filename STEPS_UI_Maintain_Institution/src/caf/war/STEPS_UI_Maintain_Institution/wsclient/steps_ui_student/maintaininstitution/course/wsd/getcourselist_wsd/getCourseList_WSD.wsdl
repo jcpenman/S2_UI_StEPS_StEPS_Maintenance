@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions name="getCourseList_WSD" targetNamespace="http://saas204/STEPS_UI_Student.MaintainInstitution.Course.Flow" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:soapjms="http://www.w3.org/2010/soapjms/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://saas204/STEPS_UI_Student.MaintainInstitution.Course.Flow" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://saas204/STEPS_UI_Student.MaintainInstitution.Course.Flow" xmlns:tns="http://saas204/STEPS_UI_Student.MaintainInstitution.Course.Flow" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+          <xsd:element name="getCourseList" type="tns:getCourseList"/>
+          <xsd:element name="getCourseListResponse" type="tns:getCourseListResponse"/>
+          <xsd:complexType name="getCourseList">
+            <xsd:sequence>
+              <xsd:element name="instCode_in" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="getCourseListResponse">
+            <xsd:sequence>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element maxOccurs="unbounded" name="crseList" nillable="true" type="tns:course"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="course">
+            <xsd:sequence>
+              <xsd:element name="crse_code" nillable="true" type="xsd:string"/>
+              <xsd:element name="crse_name" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="getCourseList_WSD_PortType_getCourseListResponse">
+    <wsdl:part name="parameters" element="tns:getCourseListResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="getCourseList_WSD_PortType_getCourseList">
+    <wsdl:part name="parameters" element="tns:getCourseList">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="getCourseList_WSD_PortType">
+    <wsdl:operation name="getCourseList">
+      <wsdl:input message="tns:getCourseList_WSD_PortType_getCourseList">
+    </wsdl:input>
+      <wsdl:output message="tns:getCourseList_WSD_PortType_getCourseListResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_UI_Student_MaintainInstitution_Course_Flow_getCourseList_WSD_Binder" type="tns:getCourseList_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="getCourseList">
+      <soap:operation soapAction="STEPS_UI_Student_MaintainInstitution_Course_Flow_getCourseList_WSD_Binder_getCourseList" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="STEPS_UI_Student.MaintainInstitution.Course.WSD.getCourseList_WSD">
+    <wsdl:port name="STEPS_UI_Student_MaintainInstitution_Course_Flow_getCourseList_WSD_Port" binding="tns:STEPS_UI_Student_MaintainInstitution_Course_Flow_getCourseList_WSD_Binder">
+      <soap:address location="http://saas204:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:getCourseList_WSD/STEPS_UI_Student_MaintainInstitution_Course_Flow_getCourseList_WSD_Port"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

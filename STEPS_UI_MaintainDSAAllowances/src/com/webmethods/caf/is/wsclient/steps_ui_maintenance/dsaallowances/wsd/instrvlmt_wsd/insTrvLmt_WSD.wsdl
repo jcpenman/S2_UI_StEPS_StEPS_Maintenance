@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions xmlns:tns="http://WMSTEPSIS/STEPS_UI_Maintenance/DSAAllowances/WSD/insTrvLmt_WSD" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" name="insTrvLmt_WSD" targetNamespace="http://WMSTEPSIS/STEPS_UI_Maintenance/DSAAllowances/WSD/insTrvLmt_WSD">
+  <wsdl:types>
+    <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/STEPS_UI_Maintenance/DSAAllowances/WSD/insTrvLmt_WSD" targetNamespace="http://WMSTEPSIS/STEPS_UI_Maintenance/DSAAllowances/WSD/insTrvLmt_WSD">
+          <xsd:complexType name="insertTravelLimitRecord">
+            <xsd:sequence>
+              <xsd:element name="scheme_type_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="session_code_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="employee_in" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="insertTravelLimitRecordResponse">
+            <xsd:sequence>
+              <xsd:element name="stud_rate_id_out" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        			<xsd:element name="insertTravelLimitRecord" type="tns:insertTravelLimitRecord"/>
+			<xsd:element name="insertTravelLimitRecordResponse" type="tns:insertTravelLimitRecordResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="insTrvLmt_WSD_PortType_insertTravelLimitRecordResponse">
+    <wsdl:part name="parameters" element="tns:insertTravelLimitRecordResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="insTrvLmt_WSD_PortType_insertTravelLimitRecord">
+    <wsdl:part name="parameters" element="tns:insertTravelLimitRecord">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="insTrvLmt_WSD_PortType">
+    <wsdl:operation name="insertTravelLimitRecord">
+      <wsdl:input message="tns:insTrvLmt_WSD_PortType_insertTravelLimitRecord">
+    </wsdl:input>
+      <wsdl:output message="tns:insTrvLmt_WSD_PortType_insertTravelLimitRecordResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_UI_Maintenance_DSAAllowances_WSD_insTrvLmt_WSD_Binder" type="tns:insTrvLmt_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="insertTravelLimitRecord">
+      <soap:operation soapAction="STEPS_UI_Maintenance_DSAAllowances_WSD_insTrvLmt_WSD_Binder_insertTravelLimitRecord" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="insTrvLmt_WSD">
+    <wsdl:port name="STEPS_UI_Maintenance_DSAAllowances_WSD_insTrvLmt_WSD_Port" binding="tns:STEPS_UI_Maintenance_DSAAllowances_WSD_insTrvLmt_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/STEPS_UI_Maintenance.DSAAllowances.WSD:insTrvLmt_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

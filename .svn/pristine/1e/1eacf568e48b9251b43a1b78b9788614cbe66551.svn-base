@@ -1,0 +1,446 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<view>
+  <property name='pageManagedBean' value='Authorise_TermdateDefaultviewView' />
+  <property name='preferencesBean' value='Authorise_Termdate' />
+  <design-time-attribute name='portlet' value='Authorise_Termdate' />
+  <control component-type='com.webmethods.caf.faces.output.ErrorMessages' renderer-type='com.webmethods.caf.faces.output.ErrorMessages'>
+    <property name='id' value='messages' />
+  </control>
+  <control component-type='com.webmethods.caf.faces.command.CommandForm' renderer-type='com.webmethods.caf.faces.Form'>
+    <property name='defaultFocus' value='_first' />
+    <property name='id' value='defaultForm' />
+    <control component-type='com.webmethods.caf.faces.output.HorizontalRule' renderer-type='com.webmethods.caf.faces.output.HorizontalRule'>
+      <property name='id' value='horizontalRule' />
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+      <design-time-attribute name='rolledUp' value='false' />
+      <property name='id' value='searchPropertyGroup' />
+      <property name='label' value='Search Changes' />
+      <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+        <property name='dir' value='LTR' />
+        <property name='id' value='blockPanel3' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+          <property name='id' value='staticRow' />
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='align' value='left' />
+            <property name='id' value='staticCell' />
+            <property name='width' value='15%' />
+            <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertySubGroup'>
+              <property name='id' value='propertySubGroup' />
+              <property name='label' value='Status' />
+              <property name='propertyGroupOverflow' value='true' />
+              <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                <property name='id' value='propertyLine' />
+                <control component-type='javax.faces.HtmlSelectBooleanCheckbox' renderer-type='com.webmethods.caf.faces.Checkbox'>
+                  <property name='id' value='htmlSelectBooleanCheckbox' />
+                  <property name='label' value='Awaiting Authorisation' />
+                  <property name='selected' value='true' />
+                  <property name='useClientSideValidation' value='false' />
+                  <property name='value' value='#{Authorise_TermdateDefaultviewView.status.statusNew}' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                <property name='id' value='propertyLine1' />
+                <control component-type='javax.faces.HtmlSelectBooleanCheckbox' renderer-type='com.webmethods.caf.faces.Checkbox'>
+                  <property name='id' value='htmlSelectBooleanCheckbox1' />
+                  <property name='label' value='Authorised' />
+                  <property name='useClientSideValidation' value='false' />
+                  <property name='value' value='#{Authorise_TermdateDefaultviewView.status.statusAuthorised}' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                <property name='id' value='propertyLine3' />
+                <control component-type='javax.faces.HtmlSelectBooleanCheckbox' renderer-type='com.webmethods.caf.faces.Checkbox'>
+                  <property name='id' value='htmlSelectBooleanCheckbox2' />
+                  <property name='label' value='Rejected' />
+                  <property name='useClientSideValidation' value='false' />
+                  <property name='value' value='#{Authorise_TermdateDefaultviewView.status.statusRejected}' />
+                </control>
+              </control>
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='align' value='left' />
+            <property name='id' value='staticCell1' />
+            <property name='width' value='15%' />
+            <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertySubGroup'>
+              <property name='id' value='propertySubGroup1' />
+              <property name='label' value='Change Type' />
+              <property name='propertyGroupOverflow' value='true' />
+              <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                <property name='id' value='propertyLine4' />
+                <control component-type='javax.faces.HtmlSelectBooleanCheckbox' renderer-type='com.webmethods.caf.faces.Checkbox'>
+                  <property name='id' value='htmlSelectBooleanCheckbox6' />
+                  <property name='label' value='Insert' />
+                  <property name='selected' value='true' />
+                  <property name='value' value='#{Authorise_TermdateDefaultviewView.changeType.changeTypeInserted}' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                <property name='id' value='propertyLine11' />
+                <control component-type='javax.faces.HtmlSelectBooleanCheckbox' renderer-type='com.webmethods.caf.faces.Checkbox'>
+                  <property name='id' value='htmlSelectBooleanCheckbox11' />
+                  <property name='label' value='Delete' />
+                  <property name='selected' value='true' />
+                  <property name='value' value='#{Authorise_TermdateDefaultviewView.changeType.changeTypeDeleted}' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                <property name='id' value='propertyLine31' />
+                <control component-type='javax.faces.HtmlSelectBooleanCheckbox' renderer-type='com.webmethods.caf.faces.Checkbox'>
+                  <property name='id' value='htmlSelectBooleanCheckbox21' />
+                  <property name='label' value='Update' />
+                  <property name='selected' value='true' />
+                  <property name='value' value='#{Authorise_TermdateDefaultviewView.changeType.changeTypeUpdated}' />
+                </control>
+              </control>
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='id' value='staticCell2' />
+            <property name='width' value='15%' />
+            <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertySubGroup'>
+              <property name='id' value='propertySubGroup11' />
+              <property name='label' value='Change Group' />
+              <property name='propertyGroupOverflow' value='true' />
+              <control component-type='com.webmethods.caf.faces.toggle.ToggleRadio' renderer-type='com.webmethods.caf.faces.toggle.ToggleRadio'>
+                <property name='id' value='toggleRadio' />
+                <property name='immediate' value='' />
+                <property name='layout' value='pageDirection' />
+                <property name='rendered' value='false' />
+                <property name='useClientSideValidation' value='false' />
+                <property name='value' value='#{Authorise_TermdateDefaultviewView.changeGroupSelected}' />
+                <property name='width' value='input20' />
+                <control component-type='javax.faces.SelectItem' renderer-type=''>
+                  <property name='id' value='selectItem4' />
+                  <property name='itemLabel' value='Latest Batch Changes' />
+                  <property name='itemValue' value='latestchangesonly' />
+                  <property name='value' value='true' />
+                </control>
+                <control component-type='javax.faces.SelectItem' renderer-type=''>
+                  <property name='id' value='selectItem5' />
+                  <property name='itemLabel' value='All Batch Changes' />
+                  <property name='itemValue' value='allbatchchanges' />
+                </control>
+                <control component-type='javax.faces.SelectItem' renderer-type=''>
+                  <property name='id' value='selectItem3' />
+                  <property name='itemLabel' value='All Changes' />
+                  <property name='itemValue' value='allchanges' />
+                </control>
+                <control component-type='javax.faces.SelectItem' renderer-type=''>
+                  <property name='id' value='selectItem6' />
+                  <property name='itemLabel' value='User Changes' />
+                  <property name='itemValue' value='stepschangesonly' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.select.SelectOneRadio' renderer-type='com.webmethods.caf.faces.Radio'>
+                <property name='disabledClass' value='disabled' />
+                <property name='enabledClass' value='enabled' />
+                <property name='id' value='htmlSelectOneRadio' />
+                <property name='layout' value='pageDirection' />
+                <property name='onclick' value='var refreshSessionHidden = CAF.model(&quot;#{activePageBean.clientIds[&quot;refreshSessionHidden&quot;]}&quot;);&#13;&#10;&#13;&#10;&#13;&#10;refreshSessionHidden.raise();&#13;&#10;' />
+                <property name='value' value='#{Authorise_TermdateDefaultviewView.changeGroupSelected}' />
+                <property name='width' value='input20' />
+                <control component-type='javax.faces.SelectItem' renderer-type=''>
+                  <property name='id' value='selectItem7' />
+                  <property name='itemLabel' value='Latest Batch Changes' />
+                  <property name='itemValue' value='latestchangesonly' />
+                  <property name='value' value='true' />
+                </control>
+                <control component-type='javax.faces.SelectItem' renderer-type=''>
+                  <property name='id' value='selectItem8' />
+                  <property name='itemLabel' value='All Batch Changes' />
+                  <property name='itemValue' value='allbatchchanges' />
+                </control>
+                <control component-type='javax.faces.SelectItem' renderer-type=''>
+                  <property name='id' value='selectItem9' />
+                  <property name='itemLabel' value='All Changes' />
+                  <property name='itemValue' value='allchanges' />
+                </control>
+                <control component-type='javax.faces.SelectItem' renderer-type=''>
+                  <property name='id' value='selectItem10' />
+                  <property name='itemLabel' value='User Changes' />
+                  <property name='itemValue' value='stepschangesonly' />
+                </control>
+              </control>
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='id' value='staticCell21' />
+            <property name='width' value='55%' />
+            <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertySubGroup'>
+              <property name='id' value='instSearchPropertySubGroup' />
+              <property name='label' value='Institution' />
+              <property name='propertyGroupOverflow' value='true' />
+              <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+                <property name='id' value='blockPanel31' />
+                <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                  <property name='id' value='propertyLine12' />
+                  <property name='label' value='Institution Name' />
+                  <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+                    <property name='id' value='searchInstName' />
+                    <property name='value' value='#{Authorise_TermdateDefaultviewView.searchInstName}' />
+                    <property name='width' value='input40' />
+                  </control>
+                </control>
+                <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                  <property name='id' value='propertyLine5' />
+                  <property name='label' value='Institution Code' />
+                  <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+                    <property name='id' value='searchInstCode' />
+                    <property name='value' value='#{Authorise_TermdateDefaultviewView.searchInstCode}' />
+                    <property name='width' value='input40' />
+                  </control>
+                </control>
+                <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                  <property name='id' value='propertyLine6' />
+                  <property name='label' value='HEI Inst Code' />
+                  <property name='rendered' value='#{Authorise_TermdateDefaultviewView.viewHEIInstSearchResults==&quot;true&quot;}' />
+                  <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+                    <property name='id' value='searchHEIInstCode' />
+                    <property name='value' value='#{Authorise_TermdateDefaultviewView.searchHEIInstCode}' />
+                    <property name='width' value='input40' />
+                  </control>
+                </control>
+                <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                  <property name='id' value='propertyLine21' />
+                  <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+                    <property name='action' value='#{Authorise_TermdateDefaultviewView.SearchInstButton1_action}' signature='java.lang.String action()' />
+                    <property name='id' value='SearchInstButton1' />
+                    <property name='refresh' value='defaultForm:instSearchPropertySubGroup' />
+                    <property name='value' value='Search' />
+                    <control component-type='javax.faces.Parameter' renderer-type=''>
+                      <property name='name' value='queryChange' />
+                      <property name='value' value='N' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+                    <property name='action' value='#{Authorise_TermdateDefaultviewView.ClearInstButton_action}' signature='java.lang.String action()' />
+                    <property name='id' value='ClearInstButton' />
+                    <property name='refresh' value='defaultForm:instSearchPropertySubGroup' />
+                    <property name='value' value='Clear' />
+                    <control component-type='javax.faces.Parameter' renderer-type=''>
+                      <property name='name' value='queryChange' />
+                      <property name='value' value='N' />
+                    </control>
+                  </control>
+                </control>
+                <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+                  <property name='id' value='propertyGroup' />
+                  <property name='label' value='insert text here' />
+                  <property name='rendered' value='#{Authorise_TermdateDefaultviewView.viewInstSearchResults==&quot;true&quot;}' />
+                  <control component-type='com.webmethods.caf.faces.table.AsyncTable' renderer-type='com.webmethods.caf.faces.table.AsyncTable'>
+                    <property name='footerClass' value='portlet-section-footer' />
+                    <property name='headerClass' value='portlet-section-subheader' />
+                    <property name='id' value='asyncTable' />
+                    <property name='rowClasses' value='portlet-section-body,portlet-section-alternate' />
+                    <property name='rows' value='10' />
+                    <property name='selectedRowClass' value='portlet-section-selected' />
+                    <property name='value' value='#{Authorise_TermdateDefaultviewView.instListProvider}' />
+                    <property name='var' value='instList' />
+                    <property name='width' value='100%' />
+                    <facet name='header'>
+                      <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                        <property name='id' value='htmlOutputText' />
+                        <property name='raw' value='true' />
+                        <property name='value' value='Inst List Provider' />
+                      </control>
+                    </facet>
+                    <facet name='footer'>
+                      <control component-type='com.webmethods.caf.faces.table.PrevNext' renderer-type='com.webmethods.caf.faces.table.PrevNext'>
+                        <property name='id' value='prevNext' />
+                        <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+                          <property name='id' value='blockPanel' />
+                          <property name='style' value='text-align:center;' />
+                          <control component-type='com.webmethods.caf.faces.table.DataTotal' renderer-type='com.webmethods.caf.faces.table.DataTotal'>
+                            <property name='id' value='dataTotal' />
+                          </control>
+                        </control>
+                      </control>
+                    </facet>
+                    <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+                      <property name='id' value='htmlTableColumn' />
+                      <property name='label' value='Inst Code' />
+                      <property name='sort' value='#{instList.instCode}' />
+                      <facet name='header'>
+                        <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                          <property name='id' value='htmlOutputText1' />
+                          <property name='raw' value='true' />
+                          <property name='value' value='Inst Code' />
+                        </control>
+                      </facet>
+                      <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                        <property name='id' value='htmlOutputText2' />
+                        <property name='raw' value='true' />
+                        <property name='value' value='#{instList.instCode}' />
+                      </control>
+                    </control>
+                    <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+                      <property name='id' value='htmlTableColumn1' />
+                      <property name='label' value='Inst Name' />
+                      <property name='sort' value='#{instList.instName}' />
+                      <facet name='header'>
+                        <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                          <property name='id' value='htmlOutputText3' />
+                          <property name='raw' value='true' />
+                          <property name='value' value='Inst Name' />
+                        </control>
+                      </facet>
+                      <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                        <property name='id' value='htmlOutputText4' />
+                        <property name='raw' value='true' />
+                        <property name='value' value='#{instList.instName}' />
+                      </control>
+                    </control>
+                    <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+                      <property name='id' value='htmlTableColumn2' />
+                      <property name='label' value='Hei Inst Code' />
+                      <property name='sort' value='#{instList.heiInstCode}' />
+                      <facet name='header'>
+                        <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                          <property name='id' value='htmlOutputText5' />
+                          <property name='raw' value='true' />
+                          <property name='value' value='Hei Inst Code' />
+                        </control>
+                      </facet>
+                      <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                        <property name='id' value='htmlOutputText6' />
+                        <property name='raw' value='true' />
+                        <property name='value' value='#{instList.heiInstCode}' />
+                      </control>
+                    </control>
+                    <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+                      <property name='id' value='htmlTableColumn3' />
+                      <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+                        <property name='action' value='#{Authorise_TermdateDefaultviewView.viewInstButton_action}' signature='java.lang.String action()' />
+                        <property name='id' value='viewInstButton' />
+                        <property name='refresh' value='defaultForm:instSearchPropertySubGroup' />
+                        <property name='value' value='View' />
+                        <control component-type='javax.faces.Parameter' renderer-type=''>
+                          <property name='name' value='queryChange' />
+                          <property name='value' value='N' />
+                        </control>
+                      </control>
+                    </control>
+                  </control>
+                </control>
+              </control>
+            </control>
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='id' value='sessionPropertyLine' />
+          <property name='label' value='Session' />
+          <control component-type='com.webmethods.caf.faces.SelectOneMenu' renderer-type='com.webmethods.caf.faces.Menu'>
+            <property name='disabledClass' value='disabled' />
+            <property name='enabledClass' value='enabled' />
+            <property name='id' value='htmlSelectOneMenu' />
+            <property name='rendered' value='#{Authorise_TermdateDefaultviewView.changeGroupSelected ne &apos;stepschangesonly&apos;}' />
+            <property name='value' value='#{Authorise_TermdateDefaultviewView.currentSession}' />
+            <property name='width' value='input10' />
+            <control component-type='javax.faces.SelectItems' renderer-type=''>
+              <property name='id' value='selectItems' />
+              <property name='value' value='#{Authorise_TermdateDefaultviewView.sessionListProvider}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.SelectOneMenu' renderer-type='com.webmethods.caf.faces.Menu'>
+            <property name='disabledClass' value='disabled' />
+            <property name='enabledClass' value='enabled' />
+            <property name='id' value='htmlSelectOneMenu2' />
+            <property name='rendered' value='#{Authorise_TermdateDefaultviewView.changeGroupSelected eq &apos;stepschangesonly&apos;}' />
+            <property name='value' value='#{Authorise_TermdateDefaultviewView.currentSession}' />
+            <property name='width' value='input10' />
+            <control component-type='javax.faces.SelectItem' renderer-type=''>
+              <property name='id' value='selectItem71' />
+              <property name='itemValue' value='Show All' />
+              <property name='value' value='SHOW ALL' />
+            </control>
+            <control component-type='javax.faces.SelectItems' renderer-type=''>
+              <property name='id' value='selectItems11' />
+              <property name='value' value='#{Authorise_TermdateDefaultviewView.sessionListProvider}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.command.async.Hidden' renderer-type='com.webmethods.caf.faces.command.async.Hidden'>
+            <property name='action' value='#{Authorise_TermdateDefaultviewView.refreshSessionHidden_action}' signature='java.lang.String action()' />
+            <property name='id' value='refreshSessionHidden' />
+            <property name='refresh' value='defaultForm:sessionPropertyLine' />
+            <property name='toggle' value='_none ' />
+            <control component-type='javax.faces.Parameter' renderer-type=''>
+              <property name='name' value='queryChange' />
+              <property name='value' value='N' />
+            </control>
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+        <property name='id' value='propertyLine7' />
+        <property name='label' value='Maximum Search Results' />
+        <control component-type='com.webmethods.caf.faces.SelectOneMenu' renderer-type='com.webmethods.caf.faces.Menu'>
+          <property name='disabledClass' value='disabled' />
+          <property name='enabledClass' value='enabled' />
+          <property name='id' value='htmlSelectOneMenu1' />
+          <property name='label' value='Maximum Search Results' />
+          <property name='value' value='#{Authorise_TermdateDefaultviewView.maxSearchResults}' />
+          <property name='width' value='input10' />
+          <control component-type='javax.faces.SelectItem' renderer-type=''>
+            <property name='id' value='selectItem' />
+            <property name='itemValue' value='100' />
+          </control>
+          <control component-type='javax.faces.SelectItem' renderer-type=''>
+            <property name='id' value='selectItem1' />
+            <property name='itemValue' value='500' />
+          </control>
+          <control component-type='javax.faces.SelectItem' renderer-type=''>
+            <property name='id' value='selectItem2' />
+            <property name='itemValue' value='10000' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+        <property name='id' value='propertyLine2' />
+        <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+          <property name='action' value='#{Authorise_TermdateDefaultviewView.SearchButton_action}' signature='java.lang.String action()' />
+          <property name='id' value='SearchInstButton' />
+          <property name='refresh' value='FormWtihTab' />
+          <property name='value' value='Search' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.output.HorizontalRule' renderer-type='com.webmethods.caf.faces.output.HorizontalRule'>
+        <property name='id' value='horizontalRule1111' />
+      </control>
+    </control>
+  </control>
+  <control component-type='com.webmethods.caf.faces.command.CommandForm' renderer-type='com.webmethods.caf.faces.Form'>
+    <property name='defaultFocus' value='_first' />
+    <property name='id' value='FormWtihTab' />
+    <control component-type='com.webmethods.caf.faces.list.Tabs' renderer-type='com.webmethods.caf.faces.list.Tabs'>
+      <property name='id' value='tabs' />
+      <property name='rows' value='0' />
+      <property name='selected' value='#{row[0] == Authorise_TermdateDefaultviewView.displayedView}' />
+      <property name='value' value='#{Authorise_TermdateDefaultviewView.views}' />
+      <property name='var' value='row' />
+      <control component-type='com.webmethods.caf.faces.command.async.Link' renderer-type='com.webmethods.caf.faces.command.async.Link'>
+        <property name='id' value='link' />
+        <property name='value' value='#{row[1]}' />
+        <control component-type='com.webmethods.caf.faces.component.script.CustomClientScript' renderer-type='com.webmethods.caf.faces.render.html.script.CustomClientScriptRenderer'>
+          <property name='code' value='if ( typeof selectedViewParameter == &quot;undefined&quot; ) {&#13;&#10;&#9;var selectedViewParameter;&#13;&#10;}&#13;&#10;&#13;&#10;CAF.model(&quot;#{activePageBean.clientIds[&apos;selectedViewHiddenInput&apos;]}&quot;).setValue(selectedViewParameter);&#13;&#10;' />
+          <property name='event' value='onclick' />
+          <property name='id' value='customClientScript' />
+          <control component-type='com.webmethods.caf.faces.component.script.ScriptParameter' renderer-type='com.webmethods.caf.faces.render.html.script.ScriptParameterRenderer'>
+            <property name='name' value='selectedViewParameter' />
+            <property name='value' value='#{row[0]}' />
+            <property name='valueType' value='string' />
+          </control>
+        </control>
+      </control>
+    </control>
+    <control component-type='javax.faces.HtmlInputHidden' renderer-type='com.webmethods.caf.faces.Hidden'>
+      <property name='id' value='selectedViewHiddenInput' />
+      <property name='value' value='#{Authorise_TermdateDefaultviewView.displayedView}' />
+    </control>
+    <control component-type='com.webmethods.caf.faces.logic.ImportTemplate' renderer-type=''>
+      <property name='id' value='importTemplateInstitute' />
+      <property name='value' value='#{Authorise_TermdateDefaultviewView.displayedView}' />
+    </control>
+  </control>
+</view>

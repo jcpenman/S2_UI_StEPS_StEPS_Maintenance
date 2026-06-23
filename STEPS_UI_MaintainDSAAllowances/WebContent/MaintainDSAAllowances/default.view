@@ -1,0 +1,470 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<view>
+  <property name='pageManagedBean' value='MaintainDSAAllowancesDefaultviewView' />
+  <property name='preferencesBean' value='MaintainDSAAllowances' />
+  <design-time-attribute name='portlet' value='MaintainDSAAllowances' />
+  <design-time-attribute name='convertedFile' value='true' />
+  <control component-type='com.webmethods.caf.faces.output.ErrorMessages' renderer-type='com.webmethods.caf.faces.output.ErrorMessages'>
+  </control>
+  <control component-type='com.webmethods.caf.faces.command.CommandForm' renderer-type='com.webmethods.caf.faces.Form'>
+    <property name='defaultFocus' value='_first' />
+    <property name='id' value='maintainDSAAllowancesForm' />
+    <control component-type='com.webmethods.caf.faces.output.HorizontalRule' renderer-type='com.webmethods.caf.faces.output.HorizontalRule'>
+      <property name='id' value='horizontalRule' />
+    </control>
+    <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+      <property name='id' value='commonFunctionalityScript' />
+      <property name='value' value='sharedMessaging=function(a,b,c){&#13;&#10;&#9;&#9;CAF.model(&apos;#{activePageBean.clientIds[&apos;hiddenClientSideErrorTitle&apos;]}&apos;).setValue(a);&#13;&#10;&#9;&#9;CAF.model(&apos;#{activePageBean.clientIds[&apos;hiddenClientSideErrorStyle&apos;]}&apos;).setValue(b);&#13;&#10;&#9;&#9;CAF.model(&apos;#{activePageBean.clientIds[&apos;hiddenClientSideErrorMessage&apos;]}&apos;).setValue(c);&#13;&#10;&#9;&#9;CAF.model(&apos;#{activePageBean.clientIds[&apos;clientSideMessageHiddenCmd&apos;]}&apos;).raise();&#13;&#10;}&#13;&#10;' />
+    </control>
+    <control component-type='com.webmethods.caf.faces.command.async.Hidden' renderer-type='com.webmethods.caf.faces.command.async.Hidden'>
+      <property name='action' value='#{MaintainDSAAllowancesDefaultviewView.createClientSideMessage}' signature='java.lang.String action()' />
+      <property name='id' value='clientSideMessageHiddenCmd' />
+      <property name='refresh' value='maintainDSAAllowancesForm:clientSideErrorBlockPanel' />
+    </control>
+    <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+      <property name='id' value='clientSideErrorBlockPanel' />
+      <control component-type='javax.faces.HtmlInputHidden' renderer-type='com.webmethods.caf.faces.Hidden'>
+        <property name='id' value='hiddenClientSideErrorTitle' />
+        <property name='value' value='#{MaintainDSAAllowancesDefaultviewView.clientSideError.title}' />
+      </control>
+      <control component-type='javax.faces.HtmlInputHidden' renderer-type='com.webmethods.caf.faces.Hidden'>
+        <property name='id' value='hiddenClientSideErrorStyle' />
+        <property name='value' value='#{MaintainDSAAllowancesDefaultviewView.clientSideError.style}' />
+      </control>
+      <control component-type='javax.faces.HtmlInputHidden' renderer-type='com.webmethods.caf.faces.Hidden'>
+        <property name='id' value='hiddenClientSideErrorMessage' />
+        <property name='value' value='#{MaintainDSAAllowancesDefaultviewView.clientSideError.message}' />
+      </control>
+      <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+        <property name='id' value='createErrorTagScript' />
+        <property name='value' value=' ' />
+      </control>
+    </control>
+    <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+      <property name='id' value='errorScriptBlockPanel' />
+      <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+        <property name='id' value='getStudRatesSessionsErrorScript' />
+        <property name='rendered' value='#{MaintainDSAAllowancesDefaultviewView.getStudRatesSessions.result.error_boolean==&apos;true&apos;}' />
+        <property name='value' value='#{MaintainDSAAllowancesDefaultviewView.getStudRatesSessions.result.error_text}' />
+      </control>
+      <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+        <property name='id' value='getSATSchemesErrorScript' />
+        <property name='rendered' value='#{MaintainDSAAllowancesDefaultviewView.getSATSchemes.result.error_boolean==&apos;true&apos;}' />
+        <property name='value' value='#{MaintainDSAAllowancesDefaultviewView.getSATSchemes.result.error_text}' />
+      </control>
+      <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+        <property name='id' value='getDSAAllowancesErrorScript' />
+        <property name='rendered' value='#{MaintainDSAAllowancesDefaultviewView.getDSAAllowances.result.error_boolean==&apos;true&apos;}' />
+        <property name='value' value='#{MaintainDSAAllowancesDefaultviewView.getDSAAllowances.result.error_text}' />
+      </control>
+      <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+        <property name='id' value='setOtherMaximumsErrorScript' />
+        <property name='rendered' value='#{MaintainDSAAllowancesDefaultviewView.setOtherMaximums.result.error_boolean==&apos;true&apos;}' />
+        <property name='value' value='#{MaintainDSAAllowancesDefaultviewView.setOtherMaximums.result.error_text}' />
+      </control>
+      <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+        <property name='id' value='setTravelMaximumErrorScript' />
+        <property name='rendered' value='#{MaintainDSAAllowancesDefaultviewView.setTravelMaximum.result.error_boolean==&apos;true&apos;}' />
+        <property name='value' value='#{MaintainDSAAllowancesDefaultviewView.setTravelMaximum.result.error_text}' />
+      </control>
+      <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+        <property name='id' value='insertOtherLimitRecordErrorScript' />
+        <property name='rendered' value='#{MaintainDSAAllowancesDefaultviewView.insertOtherLimitRecord.result.error_boolean==&apos;true&apos;}' />
+        <property name='value' value='#{MaintainDSAAllowancesDefaultviewView.insertOtherLimitRecord.result.error_text}' />
+      </control>
+      <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+        <property name='id' value='insertTravelLimitRecordErrorScript' />
+        <property name='rendered' value='#{MaintainDSAAllowancesDefaultviewView.insertTravelLimitRecord.result.error_boolean==&apos;true&apos;}' />
+        <property name='value' value='#{MaintainDSAAllowancesDefaultviewView.insertTravelLimitRecord.result.error_text}' />
+      </control>
+      <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+        <property name='id' value='validateOtherMaximumsErrorScript' />
+        <property name='rendered' value='#{MaintainDSAAllowancesDefaultviewView.validateOtherMaximums.result.error_boolean==&apos;true&apos;}' />
+        <property name='value' value='#{MaintainDSAAllowancesDefaultviewView.validateOtherMaximums.result.error_text}' />
+      </control>
+      <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+        <property name='id' value='validateTravelMaximumErrorScript' />
+        <property name='rendered' value='#{MaintainDSAAllowancesDefaultviewView.validateTravelMaximum.result.error_boolean==&apos;true&apos;}' />
+        <property name='value' value='#{MaintainDSAAllowancesDefaultviewView.validateTravelMaximum.result.error_text}' />
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+      <property name='id' value='propertyGroup' />
+      <property name='label' value='DSA Allowances' />
+      <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+        <property name='action' value='#{MaintainDSAAllowancesDefaultviewView.addNextSession}' signature='java.lang.String action()' />
+        <property name='disabled' value='#{MaintainDSAAllowancesDefaultviewView.isSessionToBeAdded.result.isSession==&apos;false&apos; || !(securityRoles[&quot;STEPSTLRole&quot;] || securityRoles[&quot;STEPSSpecialistRole&quot;])}' />
+        <property name='id' value='htmlCommandButton' />
+        <property name='onblur' value=' ' />
+        <property name='onclick' value=' ' />
+        <property name='ondblclick' value=' ' />
+        <property name='onfocus' value=' ' />
+        <property name='onkeydown' value=' ' />
+        <property name='onkeypress' value=' ' />
+        <property name='onkeyup' value=' ' />
+        <property name='onmousedown' value=' ' />
+        <property name='onmousemove' value=' ' />
+        <property name='onmouseout' value=' ' />
+        <property name='onmouseover' value=' ' />
+        <property name='onmouseup' value=' ' />
+        <property name='refresh' value='maintainDSAAllowancesForm:propertyGroup' />
+        <property name='value' value='Add Next Session' />
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+        <property name='id' value='propertyLine' />
+        <property name='label' value='Session' />
+        <control component-type='com.webmethods.caf.faces.SelectOneMenu' renderer-type='com.webmethods.caf.faces.Menu'>
+          <property name='disabledClass' value='disabled' />
+          <property name='enabledClass' value='enabled' />
+          <property name='id' value='sessionSelectOneMenu' />
+          <property name='onblur' value=' ' />
+          <property name='onchange' value='var sessionSelectOneMenuValue =  CAF.model(&apos;#{activePageBean.clientIds[&quot;sessionSelectOneMenu&quot;]}&apos;).getValue();&#13;&#10;if(sessionSelectOneMenuValue!=null &amp;&amp; sessionSelectOneMenuValue!=&apos;&apos;) {&#13;&#10;&#9;CAF.model(&apos;#{activePageBean.clientIds[&quot;schemeSelectOneMenu&quot;]}&apos;).setDisabled(false);&#13;&#10;&#9;if(CAF.model(&apos;#{activePageBean.clientIds[&quot;refreshAllowancesHiddenCmd&quot;]}&apos;)!=null) {&#13;&#10;&#9;&#9;var schemeSelectOneMenuValue = CAF.model(&apos;#{activePageBean.clientIds[&quot;schemeSelectOneMenu&quot;]}&apos;).getValue();&#13;&#10;&#9;&#9;if(schemeSelectOneMenuValue != &apos;&apos; &amp;&amp; schemeSelectOneMenuValue != null) {&#13;&#10;&#9;&#9;&#9;CAF.model(&apos;#{activePageBean.clientIds[&quot;refreshAllowancesHiddenCmd&quot;]}&apos;).raise();&#13;&#10;&#9;&#9;}&#13;&#10;&#9;}&#13;&#10;} else {&#13;&#10;&#9;CAF.model(&apos;#{activePageBean.clientIds[&quot;schemeSelectOneMenu&quot;]}&apos;).setSelected(&apos;&apos;);&#13;&#10;&#9;CAF.model(&apos;#{activePageBean.clientIds[&quot;schemeSelectOneMenu&quot;]}&apos;).setDisabled(true);&#13;&#10;&#9;CAF.model(&apos;#{activePageBean.clientIds[&quot;resetHiddenCmd&quot;]}&apos;).raise();&#13;&#10;}&#13;&#10;&#13;&#10;&#13;&#10;' />
+          <property name='onclick' value=' ' />
+          <property name='ondblclick' value=' ' />
+          <property name='onfocus' value=' ' />
+          <property name='onkeydown' value=' ' />
+          <property name='onkeypress' value=' ' />
+          <property name='onkeyup' value=' ' />
+          <property name='onmousedown' value=' ' />
+          <property name='onmousemove' value=' ' />
+          <property name='onmouseout' value=' ' />
+          <property name='onmouseover' value=' ' />
+          <property name='onmouseup' value=' ' />
+          <property name='value' value='#{MaintainDSAAllowancesDefaultviewView.getDSAAllowances.parameters.getDSAAllowances.session_code_in}' />
+          <property name='width' value='input20' />
+          <control component-type='javax.faces.SelectItem' renderer-type=''>
+            <property name='id' value='sessionNullSelectItem' />
+            <property name='itemLabel' value='Please select...' />
+          </control>
+          <control component-type='javax.faces.SelectItems' renderer-type=''>
+            <property name='id' value='sessionGroupOptions' />
+            <property name='value' value='#{MaintainDSAAllowancesDefaultviewView.sessionCodesProvider}' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+        <property name='id' value='propertyLine1' />
+        <property name='label' value='Scheme' />
+        <control component-type='com.webmethods.caf.faces.SelectOneMenu' renderer-type='com.webmethods.caf.faces.Menu'>
+          <property name='disabledClass' value='disabled' />
+          <property name='enabledClass' value='enabled' />
+          <property name='id' value='schemeSelectOneMenu' />
+          <property name='onblur' value=' ' />
+          <property name='onchange' value='if(CAF.model(&apos;#{activePageBean.clientIds[&quot;refreshAllowancesHiddenCmd&quot;]}&apos;)!=null) {&#13;&#10;&#9;CAF.model(&apos;#{activePageBean.clientIds[&quot;refreshAllowancesHiddenCmd&quot;]}&apos;).raise();&#13;&#10;}' />
+          <property name='onclick' value=' ' />
+          <property name='ondblclick' value=' ' />
+          <property name='onfocus' value=' ' />
+          <property name='onkeydown' value=' ' />
+          <property name='onkeypress' value=' ' />
+          <property name='onkeyup' value=' ' />
+          <property name='onmousedown' value=' ' />
+          <property name='onmousemove' value=' ' />
+          <property name='onmouseout' value=' ' />
+          <property name='onmouseover' value=' ' />
+          <property name='onmouseup' value=' ' />
+          <property name='value' value='#{MaintainDSAAllowancesDefaultviewView.getDSAAllowances.parameters.getDSAAllowances.scheme_type_in}' />
+          <property name='width' value='input20' />
+          <control component-type='javax.faces.SelectItem' renderer-type=''>
+            <property name='id' value='schemeNullSelectItem' />
+            <property name='itemLabel' value='Please select...' />
+          </control>
+          <control component-type='javax.faces.SelectItems' renderer-type=''>
+            <property name='id' value='schemeGroupOptions' />
+            <property name='value' value='#{MaintainDSAAllowancesDefaultviewView.schemesProvider}' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.command.async.Hidden' renderer-type='com.webmethods.caf.faces.command.async.Hidden'>
+          <property name='action' value='#{MaintainDSAAllowancesDefaultviewView.getDSAAllowances.refresh}' signature='java.lang.String action()' />
+          <property name='id' value='refreshAllowancesHiddenCmd' />
+          <property name='refresh' value='maintainDSAAllowancesForm:limitsBlockPanel' />
+        </control>
+        <control component-type='com.webmethods.caf.faces.command.async.Hidden' renderer-type='com.webmethods.caf.faces.command.async.Hidden'>
+          <property name='action' value='#{MaintainDSAAllowancesDefaultviewView.resetAllowances}' signature='java.lang.String action()' />
+          <property name='id' value='resetHiddenCmd' />
+          <property name='refresh' value='maintainDSAAllowancesForm:limitsBlockPanel' />
+        </control>
+      </control>
+      <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+        <property name='id' value='limitsBlockPanel' />
+        <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertySubGroup'>
+          <property name='id' value='mainAllowancesPropertySubGroup' />
+          <property name='label' value='Consumables, NMPH &amp; Equipment, Software and Accessories Limits' />
+          <facet name='label'>
+            <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+              <property name='action' value='#{MaintainDSAAllowancesDefaultviewView.requestUpdateAllowance}' signature='java.lang.String action()' />
+              <property name='disabled' value='#{!(securityRoles[&quot;STEPSTLRole&quot;] || securityRoles[&quot;STEPSSpecialistRole&quot;])}' />
+              <property name='id' value='updateOtherButton' />
+              <property name='refresh' value='maintainDSAAllowancesForm:updateAllowanceBlockPanel,maintainDSAAllowancesForm:errorScriptBlockPanel' />
+              <property name='toggle' value='maintainDSAAllowancesForm:updateAllowanceModalDialog' />
+              <property name='value' value='Update' />
+              <control component-type='javax.faces.Parameter' renderer-type=''>
+                <property name='name' value='allowanceType' />
+                <property name='value' value='OTHER' />
+              </control>
+              <control component-type='javax.faces.Parameter' renderer-type=''>
+                <property name='name' value='studRateId' />
+                <property name='value' value='#{MaintainDSAAllowancesDefaultviewView.getDSAAllowances.result.DSAAllowances.otherMaximums.STUD_RATE_ID}' />
+              </control>
+            </control>
+          </facet>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='id' value='propertyLine2' />
+            <property name='label' value='Consumables Maximum' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='id' value='basicMaxText' />
+              <property name='value' value='#{MaintainDSAAllowancesDefaultviewView.getDSAAllowances.result.DSAAllowances.otherMaximums.DISAB_BASIC_MAX}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='id' value='propertyLine3' />
+            <property name='label' value='Non medical personal help (NMPH) Maximum' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='id' value='nonMedMaxText' />
+              <property name='value' value='#{MaintainDSAAllowancesDefaultviewView.getDSAAllowances.result.DSAAllowances.otherMaximums.DISAB_NON_MED_MAX}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='id' value='propertyLine4' />
+            <property name='label' value='Equipment, Software and Accessories Maximum' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='id' value='equipMaxText' />
+              <property name='value' value='#{MaintainDSAAllowancesDefaultviewView.getDSAAllowances.result.DSAAllowances.otherMaximums.DISAB_EQUIP_MAX}' />
+            </control>
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertySubGroup'>
+          <property name='id' value='travelPropertySubGroup' />
+          <property name='label' value='Travel Expenses Limit' />
+          <property name='rendered' value='#{MaintainDSAAllowancesDefaultviewView.getDSAAllowances.parameters.getDSAAllowances.scheme_type_in!=&apos;NMSB&apos;}' />
+          <facet name='label'>
+            <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+              <property name='action' value='#{MaintainDSAAllowancesDefaultviewView.requestUpdateAllowance}' signature='java.lang.String action()' />
+              <property name='disabled' value='#{!(securityRoles[&quot;STEPSTLRole&quot;] || securityRoles[&quot;STEPSSpecialistRole&quot;])}' />
+              <property name='id' value='updateTravelButton' />
+              <property name='refresh' value='maintainDSAAllowancesForm:updateAllowanceBlockPanel,maintainDSAAllowancesForm:errorScriptBlockPanel' />
+              <property name='toggle' value='maintainDSAAllowancesForm:updateAllowanceModalDialog' />
+              <property name='value' value='Update' />
+              <control component-type='javax.faces.Parameter' renderer-type=''>
+                <property name='name' value='allowanceType' />
+                <property name='value' value='TRAVEL' />
+              </control>
+              <control component-type='javax.faces.Parameter' renderer-type=''>
+                <property name='name' value='studRateId' />
+                <property name='value' value='#{MaintainDSAAllowancesDefaultviewView.getDSAAllowances.result.DSAAllowances.travelMaximum.STUD_RATE_ID}' />
+              </control>
+            </control>
+          </facet>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='id' value='propertyLine5' />
+            <property name='label' value='Travel expenses Maximum' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='id' value='travelMaxText' />
+              <property name='value' value='#{MaintainDSAAllowancesDefaultviewView.getDSAAllowances.result.DSAAllowances.travelMaximum.DISAB_TRAV_MAX}' />
+            </control>
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+        <property name='id' value='initialiseScript' />
+        <property name='value' value='if(CAF.model(&apos;#{activePageBean.clientIds[&quot;sessionSelectOneMenu&quot;]}&apos;)!=null) {&#13;&#10;&#9;var sessionSelectOneMenuValue = CAF.model(&apos;#{activePageBean.clientIds[&quot;sessionSelectOneMenu&quot;]}&apos;).getValue();&#13;&#10;&#9;if(sessionSelectOneMenuValue == &apos;&apos; || sessionSelectOneMenuValue == null) {&#13;&#10;&#9;&#9;if(CAF.model(&apos;#{activePageBean.clientIds[&quot;schemeSelectOneMenu&quot;]}&apos;)!=null) {&#13;&#10;&#9;&#9;&#9;CAF.model(&apos;#{activePageBean.clientIds[&quot;schemeSelectOneMenu&quot;]}&apos;).setDisabled(true);&#13;&#10;&#9;&#9;}&#13;&#10;&#9;}&#13;&#10;} ' />
+      </control>
+      <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+        <property name='id' value='insertNewStudRateSessionErrorScript' />
+        <property name='rendered' value='#{MaintainDSAAllowancesDefaultviewView.insertNewStudRateSession.result.error_boolean==&apos;true&apos;}' />
+        <property name='value' value='#{MaintainDSAAllowancesDefaultviewView.insertNewStudRateSession.result.error_text}' />
+      </control>
+      <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+        <property name='id' value='script' />
+        <property name='rendered' value='#{MaintainDSAAllowancesDefaultviewView.insertNewStudRateSession.result.error_boolean==&apos;false&apos;}' />
+        <property name='value' value='#{MaintainDSAAllowancesDefaultviewView.insertNewStudRateSession.result.message}' />
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.ModalDialog' renderer-type='com.webmethods.caf.faces.panel.ModalDialog'>
+      <design-time-attribute name='rolledUp' value='false' />
+      <property name='id' value='updateAllowanceModalDialog' />
+      <facet name='title'>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+          <property name='id' value='htmlOutputText' />
+          <property name='value' value='Edit Allowance' />
+        </control>
+      </facet>
+      <facet name='submit'>
+        <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+          <property name='action' value='#{MaintainDSAAllowancesDefaultviewView.updateAllowance}' signature='java.lang.String action()' />
+          <property name='id' value='confirmUpdateButton' />
+          <property name='onclick' value=' ' />
+          <property name='refresh' value='maintainDSAAllowancesForm:updateAllowanceBlockPanel' />
+          <property name='value' value='Apply' />
+        </control>
+      </facet>
+      <facet name='cancel'>
+        <control component-type='com.webmethods.caf.faces.toggle.OneWayToggleButton' renderer-type='com.webmethods.caf.faces.toggle.OneWayToggleButton'>
+          <property name='for' value='maintainDSAAllowancesForm:updateAllowanceModalDialog' />
+          <property name='id' value='cancelUpdateButton' />
+          <property name='value' value='Cancel' />
+        </control>
+      </facet>
+      <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+        <property name='id' value='updateAllowanceBlockPanel' />
+        <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+          <property name='id' value='otherBlockPanel' />
+          <property name='rendered' value='#{MaintainDSAAllowancesDefaultviewView.allowanceUpdateInfo.isOther==&apos;true&apos;}' />
+          <control component-type='javax.faces.HtmlInputHidden' renderer-type='com.webmethods.caf.faces.Hidden'>
+            <property name='id' value='otherStudRateIdHidden' />
+            <property name='value' value='#{MaintainDSAAllowancesDefaultviewView.getDSAAllowances.result.DSAAllowances.otherMaximums.STUD_RATE_ID}' />
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+            <property name='id' value='otherPropertyGroup' />
+            <property name='label' value='Basic, Non-Medical &amp; Large Equipment Limits' />
+            <facet name='label'>
+              <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+                <property name='id' value='updateOtherRequestResultScriptBlockPanel' />
+                <property name='rendered' value='#{MaintainDSAAllowancesDefaultviewView.allowanceUpdateInfo.updateRequestSubmitted==&apos;true&apos;}' />
+                <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+                  <property name='id' value='successfulUpdateOtherScript' />
+                  <property name='rendered' value='#{MaintainDSAAllowancesDefaultviewView.allowanceUpdateInfo.isSuccessfulUpdate==&apos;true&apos;}' />
+                  <property name='value' value='if(CAF.model(&quot;#{activePageBean.clientIds[&apos;updateAllowanceModalDialog&apos;]}&quot;)!=null) {&#13;&#10;&#9;CAF.model(&quot;#{activePageBean.clientIds[&apos;updateAllowanceModalDialog&apos;]}&quot;).hide();&#13;&#10;}&#13;&#10;&#13;&#10;if(CAF.model(&quot;#{activePageBean.clientIds[&apos;limitsBlockPanel&apos;]}&quot;)!=null) {&#13;&#10;&#9;CAF.model(&quot;#{activePageBean.clientIds[&apos;limitsBlockPanel&apos;]}&quot;).refresh();&#13;&#10;}' />
+                </control>
+                <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+                  <property name='id' value='unsuccessfulUpdateOtherScript' />
+                  <property name='rendered' value='#{MaintainDSAAllowancesDefaultviewView.allowanceUpdateInfo.isSuccessfulUpdate!=&apos;true&apos;}' />
+                  <property name='value' value='if(CAF.model(&quot;#{activePageBean.clientIds[&apos;validationErrorsModalDialog&apos;]}&quot;)!=null) {&#13;&#10;&#9;CAF.model(&quot;#{activePageBean.clientIds[&apos;validationErrorsModalDialog&apos;]}&quot;).show();&#13;&#10;}&#13;&#10;&#13;&#10;if(CAF.model(&quot;#{activePageBean.clientIds[&apos;validationMessagesBlockPanel&apos;]}&quot;)!=null) {&#13;&#10;&#9;CAF.model(&quot;#{activePageBean.clientIds[&apos;validationMessagesBlockPanel&apos;]}&quot;).refresh();&#13;&#10;}' />
+                </control>
+              </control>
+            </facet>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='label' value='Basic Maximum' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+                <validator validator-id='com.webmethods.caf.faces.validator.RegExp'>
+                  <property name='customErrorMsg' value='You must enter currency in the correct format. eg. X.XX' />
+                  <property name='pattern' value='^\d+\.?\d{2}$' />
+                </validator>
+                <property name='id' value='basicMaxInput' />
+                <property name='maxlength' value='14' />
+                <property name='value' value='#{MaintainDSAAllowancesDefaultviewView.setOtherMaximums.parameters.setOtherMaximums.amendedOtherMaximum.DISAB_BASIC_MAX}' />
+                <property name='width' value='input6' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='label' value='Non Medical Maximum' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+                <validator validator-id='com.webmethods.caf.faces.validator.RegExp'>
+                  <property name='customErrorMsg' value='You must enter currency in the correct format. eg. X.XX' />
+                  <property name='pattern' value='^\d+\.?\d{2}$' />
+                </validator>
+                <property name='id' value='nonMedMaxInput' />
+                <property name='maxlength' value='14' />
+                <property name='value' value='#{MaintainDSAAllowancesDefaultviewView.setOtherMaximums.parameters.setOtherMaximums.amendedOtherMaximum.DISAB_NON_MED_MAX}' />
+                <property name='width' value='input6' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='label' value='Large Equipment' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+                <validator validator-id='com.webmethods.caf.faces.validator.RegExp'>
+                  <property name='customErrorMsg' value='You must enter currency in the correct format. eg. X.XX' />
+                  <property name='pattern' value='^\d+\.?\d{2}$' />
+                </validator>
+                <property name='id' value='equipMaxInput' />
+                <property name='maxlength' value='14' />
+                <property name='value' value='#{MaintainDSAAllowancesDefaultviewView.setOtherMaximums.parameters.setOtherMaximums.amendedOtherMaximum.DISAB_EQUIP_MAX}' />
+                <property name='width' value='input6' />
+              </control>
+            </control>
+          </control>
+        </control>
+        <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+          <property name='id' value='travelBlockPanel' />
+          <property name='rendered' value='#{MaintainDSAAllowancesDefaultviewView.allowanceUpdateInfo.isOther!=&apos;true&apos;}' />
+          <control component-type='javax.faces.HtmlInputHidden' renderer-type='com.webmethods.caf.faces.Hidden'>
+            <property name='id' value='travelStudRateIdHidden' />
+            <property name='value' value='#{MaintainDSAAllowancesDefaultviewView.getDSAAllowances.result.DSAAllowances.travelMaximum.STUD_RATE_ID}' />
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+            <property name='id' value='travelPropertyGroup' />
+            <property name='label' value='Travel Limit' />
+            <facet name='label'>
+              <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+                <property name='id' value='updateTravelRequestResultScriptBlockPanel' />
+                <property name='rendered' value='#{MaintainDSAAllowancesDefaultviewView.allowanceUpdateInfo.updateRequestSubmitted==&apos;true&apos;}' />
+                <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+                  <property name='id' value='successfulUpdateTravelScript' />
+                  <property name='rendered' value='#{MaintainDSAAllowancesDefaultviewView.allowanceUpdateInfo.isSuccessfulUpdate==&apos;true&apos;}' />
+                  <property name='value' value='if(CAF.model(&quot;#{activePageBean.clientIds[&apos;updateAllowanceModalDialog&apos;]}&quot;)!=null) {&#13;&#10;&#9;CAF.model(&quot;#{activePageBean.clientIds[&apos;updateAllowanceModalDialog&apos;]}&quot;).hide();&#13;&#10;}&#13;&#10;&#13;&#10;if(CAF.model(&quot;#{activePageBean.clientIds[&apos;limitsBlockPanel&apos;]}&quot;)!=null) {&#13;&#10;&#9;CAF.model(&quot;#{activePageBean.clientIds[&apos;limitsBlockPanel&apos;]}&quot;).refresh();&#13;&#10;}' />
+                </control>
+                <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+                  <property name='id' value='unsuccessfulUpdateTravelScript' />
+                  <property name='rendered' value='#{MaintainDSAAllowancesDefaultviewView.allowanceUpdateInfo.isSuccessfulUpdate!=&apos;true&apos;}' />
+                  <property name='value' value='if(CAF.model(&quot;#{activePageBean.clientIds[&apos;validationErrorsModalDialog&apos;]}&quot;)!=null) {&#13;&#10;&#9;CAF.model(&quot;#{activePageBean.clientIds[&apos;validationErrorsModalDialog&apos;]}&quot;).show();&#13;&#10;}&#13;&#10;&#13;&#10;if(CAF.model(&quot;#{activePageBean.clientIds[&apos;validationMessagesBlockPanel&apos;]}&quot;)!=null) {&#13;&#10;&#9;CAF.model(&quot;#{activePageBean.clientIds[&apos;validationMessagesBlockPanel&apos;]}&quot;).refresh();&#13;&#10;}' />
+                </control>
+              </control>
+            </facet>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='label' value='Travel Maximum' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+                <validator validator-id='com.webmethods.caf.faces.validator.RegExp'>
+                  <property name='customErrorMsg' value='You must enter currency in the correct format. eg. X.XX' />
+                  <property name='pattern' value='^\d+\.?\d{2}$' />
+                </validator>
+                <property name='id' value='travelMaxInput' />
+                <property name='maxlength' value='14' />
+                <property name='value' value='#{MaintainDSAAllowancesDefaultviewView.setTravelMaximum.parameters.setTravelMaximum.amendedTravelMaximum.DISAB_TRAV_MAX}' />
+                <property name='width' value='input6' />
+              </control>
+            </control>
+          </control>
+        </control>
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.ModalDialog' renderer-type='com.webmethods.caf.faces.panel.ModalDialog'>
+      <design-time-attribute name='rolledUp' value='true' />
+      <property name='id' value='validationErrorsModalDialog' />
+      <facet name='title'>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+          <property name='id' value='htmlOutputText1' />
+          <property name='value' value='Validation Messages' />
+        </control>
+      </facet>
+      <facet name='cancel'>
+        <control component-type='com.webmethods.caf.faces.toggle.OneWayToggleButton' renderer-type='com.webmethods.caf.faces.toggle.OneWayToggleButton'>
+          <property name='for' value='maintainDSAAllowancesForm:validationErrorsModalDialog' />
+          <property name='id' value='closeValidationMessagesButton' />
+          <property name='value' value='Ok' />
+          <property name='way' value='hide' />
+        </control>
+      </facet>
+      <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+        <property name='id' value='validationMessagesBlockPanel' />
+        <control component-type='com.webmethods.caf.faces.table.AsyncTable' renderer-type='com.webmethods.caf.faces.table.AsyncTable'>
+          <property name='footerClass' value='portlet-section-footer' />
+          <property name='headerClass' value='portlet-section-subheader' />
+          <property name='id' value='asyncTable' />
+          <property name='rowClasses' value='portlet-section-body,portlet-section-alternate' />
+          <property name='rows' value='10' />
+          <property name='selectedRowClass' value='portlet-section-selected' />
+          <property name='value' value='#{MaintainDSAAllowancesDefaultviewView.validationMessagesProvider}' />
+          <property name='var' value='validationMessage' />
+          <property name='width' value='100%' />
+          <facet name='header'>
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='value' value='#{MaintainDSAAllowancesDefaultviewView.validationMessagesProvider.rowCount} Validation Messages' />
+            </control>
+          </facet>
+          <facet name='footer'>
+            <control component-type='com.webmethods.caf.faces.table.PrevNext' renderer-type='com.webmethods.caf.faces.table.PrevNext'>
+              <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+                <property name='style' value='text-align:center;' />
+                <control component-type='com.webmethods.caf.faces.table.DataTotal' renderer-type='com.webmethods.caf.faces.table.DataTotal'>
+                </control>
+              </control>
+            </control>
+          </facet>
+          <control component-type='com.webmethods.caf.faces.table.Column' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+            <property name='label' value='Validation Message' />
+            <property name='sort' value='#{validationMessage}' />
+          </control>
+        </control>
+      </control>
+    </control>
+  </control>
+</view>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions name="updateDefaultTermsFlag_WSD" targetNamespace="http://192.168.186.204/STEPS_UI_Student.MaintainInstitution.Course.WSD:updateDefaultTermsFlag_WSD" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:soapjms="http://www.w3.org/2010/soapjms/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://192.168.186.204/STEPS_UI_Student.MaintainInstitution.Course.WSD:updateDefaultTermsFlag_WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://192.168.186.204/STEPS_UI_Student.MaintainInstitution.Course.WSD:updateDefaultTermsFlag_WSD" xmlns:tns="http://192.168.186.204/STEPS_UI_Student.MaintainInstitution.Course.WSD:updateDefaultTermsFlag_WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+          <xsd:element name="updateDefaultTermsFlag" type="tns:updateDefaultTermsFlag"/>
+          <xsd:element name="updateDefaultTermsFlagResponse" type="tns:updateDefaultTermsFlagResponse"/>
+          <xsd:complexType name="updateDefaultTermsFlag">
+            <xsd:sequence>
+              <xsd:element name="crse_year_id_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="default_terms_flag_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="user_in" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="updateDefaultTermsFlagResponse">
+            <xsd:sequence>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="updateDefaultTermsFlag_WSD_PortType_updateDefaultTermsFlag">
+    <wsdl:part name="parameters" element="tns:updateDefaultTermsFlag">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="updateDefaultTermsFlag_WSD_PortType_updateDefaultTermsFlagResponse">
+    <wsdl:part name="parameters" element="tns:updateDefaultTermsFlagResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="updateDefaultTermsFlag_WSD_PortType">
+    <wsdl:operation name="updateDefaultTermsFlag">
+      <wsdl:input message="tns:updateDefaultTermsFlag_WSD_PortType_updateDefaultTermsFlag">
+    </wsdl:input>
+      <wsdl:output message="tns:updateDefaultTermsFlag_WSD_PortType_updateDefaultTermsFlagResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_UI_Student_MaintainInstitution_Course_WSD_updateDefaultTermsFlag_WSD_Binder" type="tns:updateDefaultTermsFlag_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="updateDefaultTermsFlag">
+      <soap:operation soapAction="STEPS_UI_Student_MaintainInstitution_Course_WSD_updateDefaultTermsFlag_WSD_Binder_updateDefaultTermsFlag" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="STEPS_UI_Student.MaintainInstitution.Course.WSD.updateDefaultTermsFlag_WSD">
+    <wsdl:port name="STEPS_UI_Student_MaintainInstitution_Course_WSD_updateDefaultTermsFlag_WSD_Port" binding="tns:STEPS_UI_Student_MaintainInstitution_Course_WSD_updateDefaultTermsFlag_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:updateDefaultTermsFlag_WSD/STEPS_UI_Student_MaintainInstitution_Course_WSD_updateDefaultTermsFlag_WSD_Port"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

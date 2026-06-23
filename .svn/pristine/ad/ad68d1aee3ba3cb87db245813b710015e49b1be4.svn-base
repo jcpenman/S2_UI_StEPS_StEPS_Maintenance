@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions xmlns:tns="http://WMSTEPSIS/STEPS_UI_Maintenance/HEIContactDetails/WSD/getInstConDets_WSD" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" name="getInstConDets_WSD" targetNamespace="http://WMSTEPSIS/STEPS_UI_Maintenance/HEIContactDetails/WSD/getInstConDets_WSD">
+  <wsdl:types>
+    <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/STEPS_UI_Maintenance/HEIContactDetails/WSD/getInstConDets_WSD" xmlns:SOAP_ENC="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" targetNamespace="http://WMSTEPSIS/STEPS_UI_Maintenance/HEIContactDetails/WSD/getInstConDets_WSD">
+          
+          <xsd:complexType name="getInstContactDetails">
+            <xsd:sequence>
+              <xsd:element name="inst_code" nillable="true" type="xsd:string"/>
+              <xsd:element name="inst_name" nillable="true" type="xsd:string"/>
+              <xsd:element name="findAction" nillable="true" type="xsd:boolean"/>
+              <xsd:element name="pipelineOption" nillable="true" type="xsd:string" minOccurs="0"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="getInstContactDetailsResponse">
+            <xsd:sequence>
+              <xsd:element name="instContactDetails" nillable="true" type="tns:ArrayOfInstContactDetails"/>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="InstContactDetails">
+            <xsd:sequence>
+              <xsd:element name="INST_CODE" nillable="true" type="xsd:string"/>
+              <xsd:element name="INST_NAME" nillable="true" type="xsd:string"/>
+              <xsd:element name="LOCATION_IND" nillable="true" type="xsd:string"/>
+              <xsd:element name="REG_CONTACT_NAME" nillable="true" type="xsd:string"/>
+              <xsd:element name="REG_CONTACT_POSITION" nillable="true" type="xsd:string"/>
+              <xsd:element name="REG_CONTACT_TEL_NO" nillable="true" type="xsd:string"/>
+              <xsd:element name="REG_CONTACT_EMAIL" nillable="true" type="xsd:string"/>
+              <xsd:element name="FINANCE_CONTACT_NAME" nillable="true" type="xsd:string"/>
+              <xsd:element name="FINANCE_CONTACT_POSITION" nillable="true" type="xsd:string"/>
+              <xsd:element name="FINANCE_CONTACT_TEL_NO" nillable="true" type="xsd:string"/>
+              <xsd:element name="FINANCE_CONTACT_EMAIL" nillable="true" type="xsd:string"/>
+              <xsd:element name="SECUREZIP_PASSWORD" nillable="true" type="xsd:string"/>
+              <xsd:element name="LAST_UPDATED_BY" nillable="true" type="xsd:string"/>
+              <xsd:element name="LAST_UPDATED_ON" nillable="true" type="xsd:string"/>
+              <xsd:element name="contactEmails" nillable="true" type="tns:ArrayOfInstContactEmails"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="InstContactEmails">
+            <xsd:sequence>
+              <xsd:element name="INST_CODE_ID" nillable="true" type="xsd:string"/>
+              <xsd:element name="INST_CODE" nillable="true" type="xsd:string"/>
+              <xsd:element name="EMAIL_ADDRESS" nillable="true" type="xsd:string"/>
+              <xsd:element name="FEE_REPORT" nillable="true" type="xsd:string"/>
+              <xsd:element name="STATUS_REPORT" nillable="true" type="xsd:string"/>
+              <xsd:element name="LAST_UPDATED_BY" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="ArrayOfInstContactEmails">
+<xsd:sequence>
+			<xsd:element name="ArrayOfInstContactEmailsItem" type="tns:InstContactEmails" maxOccurs="unbounded"/>
+		</xsd:sequence>
+
+          </xsd:complexType>
+          <xsd:complexType name="ArrayOfInstContactDetails">
+<xsd:sequence>
+			<xsd:element name="ArrayOfInstContactDetailsItem" type="tns:InstContactDetails" maxOccurs="unbounded"/>
+		</xsd:sequence>
+
+          </xsd:complexType>
+        			<xsd:element name="getInstContactDetails" type="tns:getInstContactDetails"/>
+			<xsd:element name="getInstContactDetailsResponse" type="tns:getInstContactDetailsResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="getInstConDets_WSD_PortType_getInstContactDetailsResponse">
+    <wsdl:part name="parameters" element="tns:getInstContactDetailsResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="getInstConDets_WSD_PortType_getInstContactDetails">
+    <wsdl:part name="parameters" element="tns:getInstContactDetails">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="getInstConDets_WSD_PortType">
+    <wsdl:operation name="getInstContactDetails">
+      <wsdl:input message="tns:getInstConDets_WSD_PortType_getInstContactDetails">
+    </wsdl:input>
+      <wsdl:output message="tns:getInstConDets_WSD_PortType_getInstContactDetailsResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_UI_Maintenance_HEIContactDetails_WSD_getInstConDets_WSD_Binder" type="tns:getInstConDets_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="getInstContactDetails">
+      <soap:operation soapAction="STEPS_UI_Maintenance_HEIContactDetails_WSD_getInstConDets_WSD_Binder_getInstContactDetails" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="getInstConDets_WSD">
+    <wsdl:port name="STEPS_UI_Maintenance_HEIContactDetails_WSD_getInstConDets_WSD_Port" binding="tns:STEPS_UI_Maintenance_HEIContactDetails_WSD_getInstConDets_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/STEPS_UI_Maintenance.HEIContactDetails.WSD:getInstConDets_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

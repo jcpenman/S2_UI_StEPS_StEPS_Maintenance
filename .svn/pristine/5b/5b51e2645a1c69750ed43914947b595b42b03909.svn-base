@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsclients>
+<webservice authenticationMethod="1" isConnectionURL="http://192.168.186.204:5555/ws/STEPS_UI_NMSBPaymentDates.WSD:deleteNMSBPaymentDate_WSD?WSDL" isService="STEPS_UI_NMSBPaymentDates.WSD:deleteNMSBPaymentDate_WSD" name="deleteNMSBPaymentDate_WSD" package="com.webmethods.caf.wsclient.steps_ui_nmsbpaymentdates.wsd.deletenmsbpaymentdate_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/wsclient/steps_ui_nmsbpaymentdates/wsd/deletenmsbpaymentdate_wsd/deleteNMSBPaymentDate_WSD.wsdl" wsdlURL="http://192.168.186.204:5555/ws/STEPS_UI_NMSBPaymentDates.WSD:deleteNMSBPaymentDate_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.steps_ui_nmsbpaymentdates.wsd.deletenmsbpaymentdate_wsd.IdeleteNMSBPaymentDate_WSD_PortType">
+<wsclient managedBean="DeleteDate" operation="deleteNMSBPaymentDate"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\wsclient\steps_ui_nmsbpaymentdates\wsd\deletenmsbpaymentdate_wsd\IdeleteNMSBPaymentDate_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_ui_nmsbpaymentdates\wsd\deletenmsbpaymentdate_wsd\deleteNMSBPaymentDate_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_ui_nmsbpaymentdates\wsd\deletenmsbpaymentdate_wsd\addNMSBPaymentDateFlow.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_ui_nmsbpaymentdates\wsd\deletenmsbpaymentdate_wsd\addNMSBPaymentDateFlowResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_ui_nmsbpaymentdates\wsd\deletenmsbpaymentdate_wsd\deleteNMSBPaymentDate_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://192.168.186.204:5555/ws/STEPS_UI_NMSBPaymentDates.WSD:getNMSBPaymentDates_WSD?WSDL" isService="STEPS_UI_NMSBPaymentDates.WSD:getNMSBPaymentDates_WSD" name="getNMSBPaymentDates_WSD" package="com.webmethods.caf.wsclient.steps_ui_nmsbpaymentdates.wsd.getnmsbpaymentdates_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/wsclient/steps_ui_nmsbpaymentdates/wsd/getnmsbpaymentdates_wsd/getNMSBPaymentDates_WSD.wsdl" wsdlURL="http://192.168.186.204:5555/ws/STEPS_UI_NMSBPaymentDates.WSD:getNMSBPaymentDates_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.steps_ui_nmsbpaymentdates.wsd.getnmsbpaymentdates_wsd.IgetNMSBPaymentDates_WSD_PortType">
+<wsclient managedBean="GetDates" operation="getNMSBPaymentDates"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\wsclient\steps_ui_nmsbpaymentdates\wsd\getnmsbpaymentdates_wsd\IgetNMSBPaymentDates_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_ui_nmsbpaymentdates\wsd\getnmsbpaymentdates_wsd\getNMSBPaymentDates_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_ui_nmsbpaymentdates\wsd\getnmsbpaymentdates_wsd\NMSBPaymentDate.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_ui_nmsbpaymentdates\wsd\getnmsbpaymentdates_wsd\getNMSBPaymentDates.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_ui_nmsbpaymentdates\wsd\getnmsbpaymentdates_wsd\getNMSBPaymentDatesResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_ui_nmsbpaymentdates\wsd\getnmsbpaymentdates_wsd\getNMSBPaymentDates_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://192.168.186.204:5555/ws/STEPS_UI_NMSBPaymentDates.WSD:updateNMSBPaymentDate_WSD?WSDL" isService="STEPS_UI_NMSBPaymentDates.WSD:updateNMSBPaymentDate_WSD" name="updateNMSBPaymentDate_WSD" package="com.webmethods.caf.wsclient.steps_ui_nmsbpaymentdates.wsd.updatenmsbpaymentdate_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/wsclient/steps_ui_nmsbpaymentdates/wsd/updatenmsbpaymentdate_wsd/updateNMSBPaymentDate_WSD.wsdl" wsdlURL="http://192.168.186.204:5555/ws/STEPS_UI_NMSBPaymentDates.WSD:updateNMSBPaymentDate_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.steps_ui_nmsbpaymentdates.wsd.updatenmsbpaymentdate_wsd.IupdateNMSBPaymentDate_WSD_PortType">
+<wsclient managedBean="UpdateDate" operation="updateNMSBPaymentDate"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\wsclient\steps_ui_nmsbpaymentdates\wsd\updatenmsbpaymentdate_wsd\IupdateNMSBPaymentDate_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_ui_nmsbpaymentdates\wsd\updatenmsbpaymentdate_wsd\updateNMSBPaymentDate_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_ui_nmsbpaymentdates\wsd\updatenmsbpaymentdate_wsd\addNMSBPaymentDateFlow.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_ui_nmsbpaymentdates\wsd\updatenmsbpaymentdate_wsd\addNMSBPaymentDateFlowResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_ui_nmsbpaymentdates\wsd\updatenmsbpaymentdate_wsd\updateNMSBPaymentDate_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://192.168.186.204:5555/ws/STEPS_UI_NMSBPaymentDates.WSD:validateNMSBPaymentDate_WSD?WSDL" isService="STEPS_UI_NMSBPaymentDates.WSD:validateNMSBPaymentDate_WSD" name="validateNMSBPaymentDate_WSD" package="com.webmethods.caf.wsclient.steps_ui_nmsbpaymentdates.wsd.validatenmsbpaymentdate_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/wsclient/steps_ui_nmsbpaymentdates/wsd/validatenmsbpaymentdate_wsd/validateNMSBPaymentDate_WSD.wsdl" wsdlURL="http://192.168.186.204:5555/ws/STEPS_UI_NMSBPaymentDates.WSD:validateNMSBPaymentDate_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.steps_ui_nmsbpaymentdates.wsd.validatenmsbpaymentdate_wsd.IvalidateNMSBPaymentDate_WSD_PortType">
+<wsclient managedBean="ValidateDate" operation="validateNMSBPaymentDate"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\wsclient\steps_ui_nmsbpaymentdates\wsd\validatenmsbpaymentdate_wsd\IvalidateNMSBPaymentDate_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_ui_nmsbpaymentdates\wsd\validatenmsbpaymentdate_wsd\validateNMSBPaymentDate_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_ui_nmsbpaymentdates\wsd\validatenmsbpaymentdate_wsd\validateNMSBPaymentDateResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_ui_nmsbpaymentdates\wsd\validatenmsbpaymentdate_wsd\validateNMSBPaymentDate.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_ui_nmsbpaymentdates\wsd\validatenmsbpaymentdate_wsd\validateNMSBPaymentDate_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://192.168.186.204:5555/ws/STEPS_UI_NMSBPaymentDates.WSD:addNMSBPaymentDate_WSD?WSDL" isService="STEPS_UI_NMSBPaymentDates.WSD:addNMSBPaymentDate_WSD" name="addNMSBPaymentDate_WSD" package="com.webmethods.caf.wsclient.steps_ui_nmsbpaymentdates.wsd.addnmsbpaymentdate_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/wsclient/steps_ui_nmsbpaymentdates/wsd/addnmsbpaymentdate_wsd/addNMSBPaymentDate_WSD.wsdl" wsdlURL="http://192.168.186.204:5555/ws/STEPS_UI_NMSBPaymentDates.WSD:addNMSBPaymentDate_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.steps_ui_nmsbpaymentdates.wsd.addnmsbpaymentdate_wsd.IaddNMSBPaymentDate_WSD_PortType">
+<wsclient managedBean="AddDate" operation="addNMSBPaymentDate"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\wsclient\steps_ui_nmsbpaymentdates\wsd\addnmsbpaymentdate_wsd\IaddNMSBPaymentDate_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_ui_nmsbpaymentdates\wsd\addnmsbpaymentdate_wsd\addNMSBPaymentDate_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_ui_nmsbpaymentdates\wsd\addnmsbpaymentdate_wsd\addNMSBPaymentDateFlowResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_ui_nmsbpaymentdates\wsd\addnmsbpaymentdate_wsd\addNMSBPaymentDateFlow.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_ui_nmsbpaymentdates\wsd\addnmsbpaymentdate_wsd\addNMSBPaymentDate_WSD.map</generatedfile>
+</webservice>
+</wsclients>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions xmlns:tns="http://WMSTEPSIS/STEPS_UI_Maintenance/Nominee/WSD/getNomineeMenuInfo_WSD" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" name="getNomineeMenuInfo_WSD" targetNamespace="http://WMSTEPSIS/STEPS_UI_Maintenance/Nominee/WSD/getNomineeMenuInfo_WSD">
+  <wsdl:types>
+    <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/STEPS_UI_Maintenance/Nominee/WSD/getNomineeMenuInfo_WSD" xmlns:SOAP_ENC="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" targetNamespace="http://WMSTEPSIS/STEPS_UI_Maintenance/Nominee/WSD/getNomineeMenuInfo_WSD">
+          
+          <xsd:complexType name="getNomineeMenuInfo">
+            <xsd:sequence>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="getNomineeMenuInfoResponse">
+            <xsd:sequence>
+              <xsd:element name="PaymentMethodDD" nillable="true" type="tns:ArrayOfGenericDD"/>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="GenericDD">
+            <xsd:sequence>
+              <xsd:element name="value" nillable="true" type="xsd:string"/>
+              <xsd:element name="label" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="ArrayOfGenericDD">
+<xsd:sequence>
+			<xsd:element name="ArrayOfGenericDDItem" type="tns:GenericDD" maxOccurs="unbounded"/>
+		</xsd:sequence>
+
+          </xsd:complexType>
+        			<xsd:element name="getNomineeMenuInfo" type="tns:getNomineeMenuInfo"/>
+			<xsd:element name="getNomineeMenuInfoResponse" type="tns:getNomineeMenuInfoResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="getNomineeMenuInfo_WSD_PortType_getNomineeMenuInfo">
+    <wsdl:part name="parameters" element="tns:getNomineeMenuInfo">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="getNomineeMenuInfo_WSD_PortType_getNomineeMenuInfoResponse">
+    <wsdl:part name="parameters" element="tns:getNomineeMenuInfoResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="getNomineeMenuInfo_WSD_PortType">
+    <wsdl:operation name="getNomineeMenuInfo">
+      <wsdl:input message="tns:getNomineeMenuInfo_WSD_PortType_getNomineeMenuInfo">
+    </wsdl:input>
+      <wsdl:output message="tns:getNomineeMenuInfo_WSD_PortType_getNomineeMenuInfoResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_UI_Maintenance_Nominee_WSD_getNomineeMenuInfo_WSD_Binder" type="tns:getNomineeMenuInfo_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="getNomineeMenuInfo">
+      <soap:operation soapAction="STEPS_UI_Maintenance_Nominee_WSD_getNomineeMenuInfo_WSD_Binder_getNomineeMenuInfo" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="getNomineeMenuInfo_WSD">
+    <wsdl:port name="STEPS_UI_Maintenance_Nominee_WSD_getNomineeMenuInfo_WSD_Port" binding="tns:STEPS_UI_Maintenance_Nominee_WSD_getNomineeMenuInfo_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/STEPS_UI_Maintenance.Nominee.WSD:getNomineeMenuInfo_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

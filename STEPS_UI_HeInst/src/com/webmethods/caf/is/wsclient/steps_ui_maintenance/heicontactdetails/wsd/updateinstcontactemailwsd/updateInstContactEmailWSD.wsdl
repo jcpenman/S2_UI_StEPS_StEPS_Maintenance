@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions xmlns:tns="http://WMSTEPSIS/STEPS_UI_Maintenance/HEIContactDetails/WSD/updateInstContactEmailWSD" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" name="updateInstContactEmailWSD" targetNamespace="http://WMSTEPSIS/STEPS_UI_Maintenance/HEIContactDetails/WSD/updateInstContactEmailWSD">
+  <wsdl:types>
+    <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/STEPS_UI_Maintenance/HEIContactDetails/WSD/updateInstContactEmailWSD" targetNamespace="http://WMSTEPSIS/STEPS_UI_Maintenance/HEIContactDetails/WSD/updateInstContactEmailWSD">
+          <xsd:complexType name="updateInstContactEmail">
+            <xsd:sequence>
+              <xsd:element name="instContactEmails" nillable="true" type="tns:InstContactEmails"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="InstContactEmails">
+            <xsd:sequence>
+              <xsd:element name="INST_CODE_ID" nillable="true" type="xsd:string"/>
+              <xsd:element name="INST_CODE" nillable="true" type="xsd:string"/>
+              <xsd:element name="EMAIL_ADDRESS" nillable="true" type="xsd:string"/>
+              <xsd:element name="FEE_REPORT" nillable="true" type="xsd:string"/>
+              <xsd:element name="STATUS_REPORT" nillable="true" type="xsd:string"/>
+              <xsd:element name="LAST_UPDATED_BY" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="updateInstContactEmailResponse">
+            <xsd:sequence>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        			<xsd:element name="updateInstContactEmail" type="tns:updateInstContactEmail"/>
+			<xsd:element name="updateInstContactEmailResponse" type="tns:updateInstContactEmailResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="updateInstContactEmailWSD_PortType_updateInstContactEmail">
+    <wsdl:part name="parameters" element="tns:updateInstContactEmail">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="updateInstContactEmailWSD_PortType_updateInstContactEmailResponse">
+    <wsdl:part name="parameters" element="tns:updateInstContactEmailResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="updateInstContactEmailWSD_PortType">
+    <wsdl:operation name="updateInstContactEmail">
+      <wsdl:input message="tns:updateInstContactEmailWSD_PortType_updateInstContactEmail">
+    </wsdl:input>
+      <wsdl:output message="tns:updateInstContactEmailWSD_PortType_updateInstContactEmailResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_UI_Maintenance_HEIContactDetails_WSD_updateInstContactEmailWSD_Binder" type="tns:updateInstContactEmailWSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="updateInstContactEmail">
+      <soap:operation soapAction="STEPS_UI_Maintenance_HEIContactDetails_WSD_updateInstContactEmailWSD_Binder_updateInstContactEmail" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="updateInstContactEmailWSD">
+    <wsdl:port name="STEPS_UI_Maintenance_HEIContactDetails_WSD_updateInstContactEmailWSD_Port" binding="tns:STEPS_UI_Maintenance_HEIContactDetails_WSD_updateInstContactEmailWSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/STEPS_UI_Maintenance.HEIContactDetails.WSD:updateInstContactEmailWSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

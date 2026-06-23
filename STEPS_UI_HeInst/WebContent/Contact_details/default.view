@@ -1,0 +1,681 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<view>
+  <property name='pageManagedBean' value='Contact_detailsDefaultviewView' />
+  <property name='preferencesBean' value='Contact_details' />
+  <design-time-attribute name='rolledUp' value='false' />
+  <design-time-attribute name='portlet' value='Contact_details' />
+  <control component-type='com.webmethods.caf.faces.output.ErrorMessages' renderer-type='com.webmethods.caf.faces.output.ErrorMessages'>
+    <design-time-attribute name='rolledUp' value='false' />
+  </control>
+  <control component-type='javax.faces.HtmlForm' renderer-type='javax.faces.Form'>
+    <design-time-attribute name='rolledUp' value='false' />
+    <property name='defaultFocus' value='_first' />
+    <property name='id' value='defaultForm' />
+    <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+      <design-time-attribute name='rolledUp' value='true' />
+      <property name='id' value='clientSideErrorBlockPanel' />
+      <control component-type='javax.faces.HtmlInputHidden' renderer-type='javax.faces.Hidden'>
+        <property name='id' value='hiddenClientSideErrorTitle' />
+        <property name='value' value='#{Contact_detailsDefaultviewView.clientSideError.title}' />
+      </control>
+      <control component-type='javax.faces.HtmlInputHidden' renderer-type='javax.faces.Hidden'>
+        <property name='id' value='hiddenClientSideErrorStyle' />
+        <property name='value' value='#{Contact_detailsDefaultviewView.clientSideError.style}' />
+      </control>
+      <control component-type='javax.faces.HtmlInputHidden' renderer-type='javax.faces.Hidden'>
+        <property name='id' value='hiddenClientSideErrorMessage' />
+        <property name='value' value='#{Contact_detailsDefaultviewView.clientSideError.message}' />
+      </control>
+      <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+        <property name='id' value='sharedMessageTagScript' />
+        <property name='value' value='#{Contact_detailsDefaultviewView.createErrorTag.result.sharedMessage}' />
+      </control>
+    </control>
+    <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+      <property name='id' value='contentBlockPanel' />
+      <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+        <design-time-attribute name='rolledUp' value='false' />
+        <property name='id' value='propertyGroup' />
+        <property name='label' value='SEARCH INSTITUTION CONTACTS' />
+        <property name='rendered' value='#{!Contact_detailsDefaultviewView.displaySelectList}' />
+        <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertySubGroup'>
+          <property name='id' value='propertySubGroup' />
+          <property name='label' value='Institution' />
+          <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+            <property name='id' value='staticRow' />
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='id' value='instCell1' />
+              <property name='width' value='30%' />
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlOutputText' />
+                <property name='value' value='Inst Code:' />
+              </control>
+              <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='instCodeText' />
+                <property name='onblur' value=' ' />
+                <property name='onchange' value=' ' />
+                <property name='onclick' value=' ' />
+                <property name='ondblclick' value=' ' />
+                <property name='onfocus' value=' ' />
+                <property name='onkeydown' value=' ' />
+                <property name='onkeypress' value=' ' />
+                <property name='onkeyup' value=' ' />
+                <property name='onmousedown' value=' ' />
+                <property name='onmousemove' value=' ' />
+                <property name='onmouseout' value=' ' />
+                <property name='onmouseover' value=' ' />
+                <property name='onmouseup' value=' ' />
+                <property name='onselect' value=' ' />
+                <property name='value' value='#{Contact_detailsDefaultviewView.getInstContactDetails.parameters.getInstContactDetails.inst_code}' />
+                <property name='width' value='input20' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='id' value='instCell2' />
+              <property name='width' value='40%' />
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlOutputText1' />
+                <property name='value' value='Inst Name:' />
+              </control>
+              <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='instName' />
+                <property name='value' value='#{Contact_detailsDefaultviewView.getInstContactDetails.parameters.getInstContactDetails.inst_name}' />
+                <property name='width' value='input20' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='id' value='instCell3' />
+              <property name='width' value='30%' />
+              <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+                <property name='action' value='#{Contact_detailsDefaultviewView.findAction}' />
+                <property name='id' value='findButton' />
+                <property name='refresh' value='defaultForm:DistListModalDialog' />
+                <property name='toggle' value='defaultForm:DistListModalDialog' />
+                <property name='value' value='FIND' />
+              </control>
+            </control>
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+        <design-time-attribute name='rolledUp' value='false' />
+        <property name='id' value='propertyGroup1' />
+        <property name='label' value='Output Results' />
+        <property name='rendered' value='#{Contact_detailsDefaultviewView.displaySelectList}' />
+        <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertySubGroup'>
+          <property name='id' value='propertySubGroup1' />
+          <property name='label' value='Institution' />
+          <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+            <property name='id' value='staticRow1' />
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='id' value='staticCell1' />
+              <property name='width' value='20%' />
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlOutputText2' />
+                <property name='value' value='Inst Code:' />
+              </control>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlOutputText3' />
+                <property name='value' value='#{Contact_detailsDefaultviewView.currentDetails.INST_CODE}' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='id' value='staticCell2' />
+              <property name='width' value='50%' />
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlOutputText4' />
+                <property name='value' value='Inst Name:' />
+              </control>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlOutputText5' />
+                <property name='value' value='#{Contact_detailsDefaultviewView.currentDetails.INST_NAME}' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='id' value='staticCell3' />
+              <property name='width' value='30%' />
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlOutputText6' />
+                <property name='value' value='Location:' />
+              </control>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlOutputText7' />
+                <property name='value' value='#{Contact_detailsDefaultviewView.currentDetails.LOCATION_IND}' />
+              </control>
+            </control>
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+          <property name='id' value='staticRow2' />
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='id' value='staticCell4' />
+            <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertySubGroup'>
+              <property name='id' value='propertySubGroup2' />
+              <property name='label' value='Finance Contact Details' />
+              <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                <property name='id' value='propertyLine' />
+                <property name='label' value='Name' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlInputText' />
+                  <property name='value' value='#{Contact_detailsDefaultviewView.currentDetails.FINANCE_CONTACT_NAME}' />
+                  <property name='width' value='input20' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                <property name='id' value='propertyLine1' />
+                <property name='label' value='Position' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlInputText1' />
+                  <property name='value' value='#{Contact_detailsDefaultviewView.currentDetails.FINANCE_CONTACT_POSITION}' />
+                  <property name='width' value='input20' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                <property name='id' value='propertyLine2' />
+                <property name='label' value='Email Address' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                  <validator validator-id='com.webmethods.caf.faces.validator.Email'>
+                  </validator>
+                  <property name='id' value='htmlInputText2' />
+                  <property name='onclick' value=' ' />
+                  <property name='value' value='#{Contact_detailsDefaultviewView.currentDetails.FINANCE_CONTACT_EMAIL}' />
+                  <property name='width' value='input20' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                <property name='id' value='propertyLine7' />
+                <property name='label' value='Telephone Number' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlInputText3' />
+                  <property name='value' value='#{Contact_detailsDefaultviewView.currentDetails.FINANCE_CONTACT_TEL_NO}' />
+                  <property name='width' value='input20' />
+                </control>
+              </control>
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='id' value='staticCell5' />
+            <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertySubGroup'>
+              <property name='id' value='propertySubGroup3' />
+              <property name='label' value='Registry Contact Details' />
+              <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                <property name='id' value='propertyLine3' />
+                <property name='label' value='Name' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlInputText4' />
+                  <property name='value' value='#{Contact_detailsDefaultviewView.currentDetails.REG_CONTACT_NAME}' />
+                  <property name='width' value='input20' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                <property name='id' value='propertyLine4' />
+                <property name='label' value='Position' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlInputText5' />
+                  <property name='value' value='#{Contact_detailsDefaultviewView.currentDetails.REG_CONTACT_POSITION}' />
+                  <property name='width' value='input20' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                <property name='id' value='propertyLine5' />
+                <property name='label' value='Email Address' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                  <validator validator-id='com.webmethods.caf.faces.validator.Email'>
+                    <property name='showCAFErrorMsg' value='true' />
+                  </validator>
+                  <property name='id' value='htmlInputText6' />
+                  <property name='value' value='#{Contact_detailsDefaultviewView.currentDetails.REG_CONTACT_EMAIL}' />
+                  <property name='width' value='input20' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                <property name='id' value='propertyLine6' />
+                <property name='label' value='Telephone Number' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlInputText7' />
+                  <property name='value' value='#{Contact_detailsDefaultviewView.currentDetails.REG_CONTACT_TEL_NO}' />
+                  <property name='width' value='input20' />
+                </control>
+              </control>
+            </control>
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertySubGroup'>
+          <property name='id' value='propertySubGroup4' />
+          <property name='label' value='Encryption' />
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='id' value='propertyLine8' />
+            <property name='label' value='SecureZip Password' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <validator validator-id='com.webmethods.caf.faces.validator.RegExp'>
+                <property name='customErrorMsg' value='Password must be 14 characters long and contain a number, special character, uppercase and lowercase letter' />
+                <property name='pattern' value='^(?=.*\d)(?=.*[^a-zA-Z0-9])(?=.*[a-z])(?=.*[A-Z]).{14}$' />
+                <property name='showCAFErrorMsg' value='false' />
+              </validator>
+              <property name='id' value='htmlInputText8' />
+              <property name='maxlength' value='14' />
+              <property name='onblur' value=' ' />
+              <property name='onchange' value=' ' />
+              <property name='onclick' value=' ' />
+              <property name='ondblclick' value=' ' />
+              <property name='onfocus' value=' ' />
+              <property name='onkeydown' value=' ' />
+              <property name='onkeypress' value=' ' />
+              <property name='onkeyup' value=' ' />
+              <property name='onmousedown' value=' ' />
+              <property name='onmousemove' value=' ' />
+              <property name='onmouseout' value=' ' />
+              <property name='onmouseover' value=' ' />
+              <property name='onmouseup' value=' ' />
+              <property name='onselect' value=' ' />
+              <property name='useClientSideValidation' value='false' />
+              <property name='value' value='#{Contact_detailsDefaultviewView.currentDetails.SECUREZIP_PASSWORD}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertySubGroup'>
+          <property name='id' value='propertySubGroup5' />
+          <property name='label' value='Previous Update' />
+          <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+            <property name='id' value='staticRow3' />
+            <property name='width' value='100%' />
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='id' value='staticCell6' />
+              <property name='width' value='50%' />
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlOutputText8' />
+                <property name='style' value='padding-left: 10px;' />
+                <property name='value' value='Last Updated By:' />
+              </control>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlOutputText9' />
+                <property name='style' value='padding-left: 10px;' />
+                <property name='value' value='#{Contact_detailsDefaultviewView.currentDetails.LAST_UPDATED_BY}' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='id' value='staticCell7' />
+              <property name='width' value='50%' />
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlOutputText10' />
+                <property name='style' value='padding-left: 10px;' />
+                <property name='value' value='Last Updated On:' />
+              </control>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlOutputText11' />
+                <property name='style' value='padding-left: 10px;' />
+                <property name='value' value='#{Contact_detailsDefaultviewView.currentDetails.LAST_UPDATED_ON}' />
+              </control>
+            </control>
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+          <property name='id' value='staticRow4' />
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='id' value='staticCell8' />
+            <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+              <property name='action' value='#{Contact_detailsDefaultviewView.updateAction}' />
+              <property name='id' value='button1' />
+              <property name='value' value='UPDATE' />
+            </control>
+            <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+              <property name='action' value='#{Contact_detailsDefaultviewView.cancelAction}' />
+              <property name='id' value='button2' />
+              <property name='value' value='CANCEL' />
+            </control>
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertySubGroup'>
+          <property name='id' value='disListPropertySubGroup' />
+          <property name='label' value='Distribution List' />
+          <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+            <property name='id' value='staticRow5' />
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='id' value='staticCell9' />
+              <control component-type='com.webmethods.caf.faces.table.AsyncTable' renderer-type='com.webmethods.caf.faces.table.AsyncTable'>
+                <property name='footerClass' value='portlet-section-footer' />
+                <property name='headerClass' value='portlet-section-subheader' />
+                <property name='id' value='instTable' />
+                <property name='rowClasses' value='portlet-section-body,portlet-section-alternate' />
+                <property name='rows' value='10' />
+                <property name='selectedRowClass' value='portlet-section-selected' />
+                <property name='value' value='#{Contact_detailsDefaultviewView.contactEmailsProvider}' />
+                <property name='var' value='contactEmail' />
+                <property name='width' value='100%' />
+                <facet name='footer'>
+                  <control component-type='com.webmethods.caf.faces.table.PrevNext' renderer-type='com.webmethods.caf.faces.table.PrevNext'>
+                    <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+                      <property name='style' value='text-align:center;' />
+                      <control component-type='com.webmethods.caf.faces.table.DataTotal' renderer-type='com.webmethods.caf.faces.table.DataTotal'>
+                      </control>
+                    </control>
+                  </control>
+                </facet>
+                <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+                  <property name='label' value='INST_CODE_ID' />
+                  <property name='sort' value='#{contactEmail.INST_CODE_ID}' />
+                  <facet name='header'>
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                      <property name='value' value='INST_CODE_ID' />
+                    </control>
+                  </facet>
+                  <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                    <property name='value' value='#{contactEmail.INST_CODE_ID}' />
+                  </control>
+                </control>
+                <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+                  <property name='label' value='INST_CODE' />
+                  <property name='sort' value='#{contactEmail.INST_CODE}' />
+                  <facet name='header'>
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                      <property name='value' value='INST_CODE' />
+                    </control>
+                  </facet>
+                  <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                    <property name='value' value='#{contactEmail.INST_CODE}' />
+                  </control>
+                </control>
+                <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+                  <property name='label' value='EMAIL_ADDRESS' />
+                  <property name='sort' value='#{contactEmail.EMAIL_ADDRESS}' />
+                  <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                    <property name='value' value='#{contactEmail.EMAIL_ADDRESS}' />
+                  </control>
+                </control>
+                <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+                  <property name='label' value='FEE_REPORT' />
+                  <property name='sort' value='#{contactEmail.FEE_REPORT}' />
+                  <control component-type='javax.faces.HtmlSelectBooleanCheckbox' renderer-type='javax.faces.Checkbox'>
+                    <property name='id' value='htmlSelectBooleanCheckbox' />
+                    <property name='label' value='Fee Report' />
+                    <property name='value' value='#{contactEmail.FEE_REPORT}' />
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.command.async.Hidden' renderer-type='com.webmethods.caf.faces.command.async.Hidden'>
+                    <property name='action' value='#{Contact_detailsDefaultviewView.hCheckFeeReportAction}' />
+                    <property name='id' value='HCheckFeeReport' />
+                    <property name='refresh' value='defaultForm:disListPropertySubGroup' />
+                  </control>
+                </control>
+                <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+                  <property name='label' value='STATUS_REPORT' />
+                  <property name='sort' value='#{contactEmail.STATUS_REPORT}' />
+                  <control component-type='javax.faces.HtmlSelectBooleanCheckbox' renderer-type='javax.faces.Checkbox'>
+                    <property name='id' value='htmlSelectBooleanCheckbox1' />
+                    <property name='label' value='Status Report' />
+                    <property name='value' value='#{contactEmail.STATUS_REPORT}' />
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.command.async.Hidden' renderer-type='com.webmethods.caf.faces.command.async.Hidden'>
+                    <property name='action' value='#{Contact_detailsDefaultviewView.hCheckStatusReportAction}' />
+                    <property name='id' value='HCheckStatusReport' />
+                    <property name='refresh' value='defaultForm:disListPropertySubGroup' />
+                  </control>
+                </control>
+                <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+                  <property name='label' value='LAST_UPDATED_BY' />
+                  <property name='sort' value='#{contactEmail.LAST_UPDATED_BY}' />
+                  <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+                    <property name='action' value='#{Contact_detailsDefaultviewView.updateEmailAction}' />
+                    <property name='id' value='updateButton' />
+                    <property name='refresh' value='defaultForm:disListPropertySubGroup' />
+                    <property name='value' value='UPDATE' />
+                  </control>
+                </control>
+                <control component-type='javax.faces.Column' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+                  <property name='id' value='column' />
+                  <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+                    <property name='action' value='#{Contact_detailsDefaultviewView.removeAction}' />
+                    <property name='id' value='removeButton' />
+                    <property name='refresh' value='defaultForm:removeModalDialog' />
+                    <property name='toggle' value='defaultForm:removeModalDialog' />
+                    <property name='value' value='REMOVE' />
+                    <control component-type='javax.faces.Parameter' renderer-type=''>
+                      <property name='name' value='instCode' />
+                      <property name='value' value='#{contactEmail.INST_CODE}' />
+                    </control>
+                    <control component-type='javax.faces.Parameter' renderer-type=''>
+                      <property name='name' value='codeID' />
+                      <property name='value' value='#{contactEmail.INST_CODE_ID}' />
+                    </control>
+                  </control>
+                </control>
+              </control>
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+            <property name='id' value='staticRow6' />
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='id' value='staticCell10' />
+              <property name='width' value='55%' />
+              <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                <property name='id' value='propertyLine9' />
+                <property name='label' value='Add Email Address' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                  <validator validator-id='com.webmethods.caf.faces.validator.Email'>
+                  </validator>
+                  <property name='id' value='htmlInputText9' />
+                  <property name='maxlength' value='80' />
+                  <property name='value' value='#{Contact_detailsDefaultviewView.addInstContactEmail.parameters.addInstContactEmail.instContactEmails.EMAIL_ADDRESS}' />
+                  <property name='width' value='input30' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='id' value='staticCell11' />
+              <property name='width' value='15%' />
+              <control component-type='javax.faces.HtmlSelectBooleanCheckbox' renderer-type='javax.faces.Checkbox'>
+                <property name='id' value='htmlSelectBooleanCheckbox' />
+                <property name='label' value='Fee Report' />
+                <property name='value' value='#{Contact_detailsDefaultviewView.addInstContactEmail.parameters.addInstContactEmail.instContactEmails.FEE_REPORT}' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='id' value='staticCell12' />
+              <property name='width' value='15%' />
+              <control component-type='javax.faces.HtmlSelectBooleanCheckbox' renderer-type='javax.faces.Checkbox'>
+                <property name='id' value='htmlSelectBooleanCheckbox1' />
+                <property name='label' value='Status Report' />
+                <property name='value' value='#{Contact_detailsDefaultviewView.addInstContactEmail.parameters.addInstContactEmail.instContactEmails.STATUS_REPORT}' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='align' value='right' />
+              <property name='id' value='staticCell13' />
+              <property name='width' value='15%' />
+              <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+                <property name='action' value='#{Contact_detailsDefaultviewView.addAction}' />
+                <property name='id' value='button3' />
+                <property name='onblur' value=' ' />
+                <property name='onclick' value=' ' />
+                <property name='ondblclick' value=' ' />
+                <property name='onfocus' value=' ' />
+                <property name='onkeydown' value=' ' />
+                <property name='onkeypress' value=' ' />
+                <property name='onkeyup' value=' ' />
+                <property name='onmousedown' value=' ' />
+                <property name='onmousemove' value=' ' />
+                <property name='onmouseout' value=' ' />
+                <property name='onmouseover' value=' ' />
+                <property name='onmouseup' value=' ' />
+                <property name='value' value='ADD EMAIL ADDRESS' />
+              </control>
+            </control>
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+          <property name='action' value='#{Contact_detailsDefaultviewView.cancelAction}' />
+          <property name='id' value='button4' />
+          <property name='onclick' value=' ' />
+          <property name='value' value='CLOSE' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.ModalDialog' renderer-type='com.webmethods.caf.faces.panel.ModalDialog'>
+        <design-time-attribute name='rolledUp' value='false' />
+        <property name='id' value='DistListModalDialog' />
+        <facet name='title'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText12' />
+            <property name='value' value='INSTITUTION CONTACTS SEARCH RESULTS' />
+          </control>
+        </facet>
+        <facet name='cancel'>
+          <control component-type='com.webmethods.caf.faces.toggle.OneWayToggleButton' renderer-type='com.webmethods.caf.faces.toggle.OneWayToggleButton'>
+            <property name='for' value='defaultForm:DistListModalDialog' />
+            <property name='id' value='oneWayToggleButton' />
+            <property name='value' value='Cancel' />
+          </control>
+        </facet>
+        <control component-type='com.webmethods.caf.faces.table.AsyncTable' renderer-type='com.webmethods.caf.faces.table.AsyncTable'>
+          <property name='footerClass' value='portlet-section-footer' />
+          <property name='headerClass' value='portlet-section-subheader' />
+          <property name='rowClasses' value='portlet-section-body,portlet-section-alternate' />
+          <property name='rows' value='10' />
+          <property name='selectedRowClass' value='portlet-section-selected' />
+          <property name='value' value='#{Contact_detailsDefaultviewView.instContactDetailsProvider}' />
+          <property name='var' value='instContactDetail' />
+          <property name='width' value='100%' />
+          <facet name='header'>
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlInputText' />
+              <property name='value' value='#{Contact_detailsDefaultviewView.numOfMatches}' />
+            </control>
+          </facet>
+          <facet name='footer'>
+            <control component-type='com.webmethods.caf.faces.table.PrevNext' renderer-type='com.webmethods.caf.faces.table.PrevNext'>
+              <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+                <property name='style' value='text-align:center;' />
+                <control component-type='com.webmethods.caf.faces.table.DataTotal' renderer-type='com.webmethods.caf.faces.table.DataTotal'>
+                </control>
+              </control>
+            </control>
+          </facet>
+          <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+            <property name='label' value='INST_CODE' />
+            <property name='sort' value='#{instContactDetail.INST_CODE}' />
+            <facet name='header'>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='value' value='INSTITUTION CODE' />
+              </control>
+            </facet>
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='value' value='#{instContactDetail.INST_CODE}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+            <property name='label' value='INST_NAME' />
+            <property name='sort' value='#{instContactDetail.INST_NAME}' />
+            <facet name='header'>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='value' value='INSTITUTION NAME' />
+              </control>
+            </facet>
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='value' value='#{instContactDetail.INST_NAME}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+            <property name='label' value='LOCATION_IND' />
+            <property name='sort' value='#{instContactDetail.LOCATION_IND}' />
+            <facet name='header'>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='value' value='INSTITUTION LOCATION' />
+              </control>
+            </facet>
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='value' value='#{instContactDetail.LOCATION_IND}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+            <property name='label' value='FINANCE_CONTACT_NAME' />
+            <property name='sort' value='#{instContactDetail.FINANCE_CONTACT_NAME}' />
+            <facet name='header'>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='value' value='FINANCE CONTACT ' />
+              </control>
+            </facet>
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='value' value='#{instContactDetail.FINANCE_CONTACT_NAME}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+            <property name='label' value='REG_CONTACT_NAME' />
+            <property name='sort' value='#{instContactDetail.REG_CONTACT_NAME}' />
+            <facet name='header'>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='value' value='REGISTRY CONTACT' />
+              </control>
+            </facet>
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='value' value='#{instContactDetail.REG_CONTACT_NAME}' />
+            </control>
+          </control>
+          <control component-type='javax.faces.Column' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+            <property name='id' value='column' />
+            <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+              <property name='action' value='#{Contact_detailsDefaultviewView.selectAction}' />
+              <property name='id' value='button' />
+              <property name='value' value='SELECT' />
+              <control component-type='javax.faces.Parameter' renderer-type=''>
+                <property name='name' value='inst_code' />
+                <property name='value' value='#{instContactDetail.INST_CODE}' />
+              </control>
+            </control>
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.ModalDialog' renderer-type='com.webmethods.caf.faces.panel.ModalDialog'>
+        <design-time-attribute name='rolledUp' value='false' />
+        <property name='id' value='removeModalDialog' />
+        <facet name='title'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText13' />
+            <property name='value' value='ARE YOU SURE YOU WISH TO DELETE THIS EMAIL ADDRESS?' />
+          </control>
+        </facet>
+        <facet name='submit'>
+          <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+            <property name='action' value='#{Contact_detailsDefaultviewView.deleteAction}' />
+            <property name='id' value='button6' />
+            <property name='value' value='YES' />
+          </control>
+        </facet>
+        <facet name='cancel'>
+          <control component-type='com.webmethods.caf.faces.toggle.OneWayToggleButton' renderer-type='com.webmethods.caf.faces.toggle.OneWayToggleButton'>
+            <property name='for' value='defaultForm:removeModalDialog' />
+            <property name='id' value='oneWayToggleButton1' />
+            <property name='value' value='NO' />
+          </control>
+        </facet>
+      </control>
+    </control>
+    <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+      <design-time-attribute name='rolledUp' value='true' />
+      <property name='id' value='errorBlockPanel' />
+      <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+        <property name='id' value='getInstContactDetailsErrorScript' />
+        <property name='rendered' value='#{Contact_detailsDefaultviewView.getInstContactDetails.result.error_boolean==&apos;true&apos;}' />
+        <property name='value' value='#{Contact_detailsDefaultviewView.getInstContactDetails.result.error_text}' />
+      </control>
+      <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+        <property name='id' value='updateInstContactDetailsErrorScript' />
+        <property name='rendered' value='#{Contact_detailsDefaultviewView.updateInstContactDetails.result.error_boolean==&apos;true&apos;}' />
+        <property name='value' value='#{Contact_detailsDefaultviewView.updateInstContactDetails.result.error_text}' />
+      </control>
+      <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+        <property name='id' value='updateInstContactEmailsErrorScript' />
+        <property name='rendered' value='#{Contact_detailsDefaultviewView.updateInstContactEmail.result.error_boolean==&apos;true&apos;}' />
+        <property name='value' value='#{Contact_detailsDefaultviewView.updateInstContactEmail.result.error_text}' />
+      </control>
+      <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+        <property name='id' value='deleteInstContactEmailErrorScript' />
+        <property name='rendered' value='#{Contact_detailsDefaultviewView.deleteInstContactEmail.result.error_boolean==&apos;true&apos;}' />
+        <property name='value' value='#{Contact_detailsDefaultviewView.deleteInstContactEmail.result.error_text}' />
+      </control>
+      <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+        <property name='id' value='addInstContactEmailErrorScript' />
+        <property name='rendered' value='#{Contact_detailsDefaultviewView.addInstContactEmail.result.error_boolean==&apos;true&apos;}' />
+        <property name='value' value='#{Contact_detailsDefaultviewView.addInstContactEmail.result.error_text}' />
+      </control>
+    </control>
+  </control>
+</view>

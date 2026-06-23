@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions name="getChangeCreatedBy_WSD" targetNamespace="http://saas204/STEPS_UI_Maintenance.AuthoriseTermDates.Flow" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:soapjms="http://www.w3.org/2010/soapjms/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://saas204/STEPS_UI_Maintenance.AuthoriseTermDates.Flow" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://saas204/STEPS_UI_Maintenance.AuthoriseTermDates.Flow" xmlns:tns="http://saas204/STEPS_UI_Maintenance.AuthoriseTermDates.Flow" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+          <xsd:element name="getChangeCreatedBy" type="tns:getChangeCreatedBy"/>
+          <xsd:element name="getChangeCreatedByResponse" type="tns:getChangeCreatedByResponse"/>
+          <xsd:complexType name="getChangeCreatedBy">
+            <xsd:sequence>
+              <xsd:element name="USER_ID_IN" nillable="true" type="xsd:string"/>
+              <xsd:element name="HEI_CRSE_CODE_IN" nillable="true" type="xsd:string"/>
+              <xsd:element name="CRSE_ID_IN" nillable="true" type="xsd:string"/>
+              <xsd:element name="INST_CODE_IN" nillable="true" type="xsd:string"/>
+              <xsd:element name="SESSION_CODE_IN" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="getChangeCreatedByResponse">
+            <xsd:sequence>
+              <xsd:element name="CHANGEDBYUSER" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="getChangeCreatedBy_WSD_PortType_getChangeCreatedBy">
+    <wsdl:part name="parameters" element="tns:getChangeCreatedBy">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="getChangeCreatedBy_WSD_PortType_getChangeCreatedByResponse">
+    <wsdl:part name="parameters" element="tns:getChangeCreatedByResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="getChangeCreatedBy_WSD_PortType">
+    <wsdl:operation name="getChangeCreatedBy">
+      <wsdl:input message="tns:getChangeCreatedBy_WSD_PortType_getChangeCreatedBy">
+    </wsdl:input>
+      <wsdl:output message="tns:getChangeCreatedBy_WSD_PortType_getChangeCreatedByResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_UI_Maintenance_AuthoriseTermDates_Flow_getChangeCreatedBy_WSD_Binder" type="tns:getChangeCreatedBy_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="getChangeCreatedBy">
+      <soap:operation soapAction="STEPS_UI_Maintenance_AuthoriseTermDates_Flow_getChangeCreatedBy_WSD_Binder_getChangeCreatedBy" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="STEPS_UI_Maintenance.AuthoriseTermDates.WSD.getChangeCreatedBy_WSD">
+    <wsdl:port name="STEPS_UI_Maintenance_AuthoriseTermDates_Flow_getChangeCreatedBy_WSD_Port" binding="tns:STEPS_UI_Maintenance_AuthoriseTermDates_Flow_getChangeCreatedBy_WSD_Binder">
+      <soap:address location="http://saas204:5555/ws/STEPS_UI_Maintenance.AuthoriseTermDates.WSD:getChangeCreatedBy_WSD/STEPS_UI_Maintenance_AuthoriseTermDates_Flow_getChangeCreatedBy_WSD_Port"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

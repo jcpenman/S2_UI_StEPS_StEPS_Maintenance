@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions xmlns:tns="http://WMSTEPSIS/STEPS_UI_Maintenance/DSAAllowances/WSD/insOthLmt_WSD" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" name="insOthLmt_WSD" targetNamespace="http://WMSTEPSIS/STEPS_UI_Maintenance/DSAAllowances/WSD/insOthLmt_WSD">
+  <wsdl:types>
+    <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/STEPS_UI_Maintenance/DSAAllowances/WSD/insOthLmt_WSD" targetNamespace="http://WMSTEPSIS/STEPS_UI_Maintenance/DSAAllowances/WSD/insOthLmt_WSD">
+          <xsd:complexType name="insertOtherLimitRecord">
+            <xsd:sequence>
+              <xsd:element name="scheme_type_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="session_code_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="employee_in" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="insertOtherLimitRecordResponse">
+            <xsd:sequence>
+              <xsd:element name="stud_rate_id_out" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        			<xsd:element name="insertOtherLimitRecord" type="tns:insertOtherLimitRecord"/>
+			<xsd:element name="insertOtherLimitRecordResponse" type="tns:insertOtherLimitRecordResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="insOthLmt_WSD_PortType_insertOtherLimitRecordResponse">
+    <wsdl:part name="parameters" element="tns:insertOtherLimitRecordResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="insOthLmt_WSD_PortType_insertOtherLimitRecord">
+    <wsdl:part name="parameters" element="tns:insertOtherLimitRecord">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="insOthLmt_WSD_PortType">
+    <wsdl:operation name="insertOtherLimitRecord">
+      <wsdl:input message="tns:insOthLmt_WSD_PortType_insertOtherLimitRecord">
+    </wsdl:input>
+      <wsdl:output message="tns:insOthLmt_WSD_PortType_insertOtherLimitRecordResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_UI_Maintenance_DSAAllowances_WSD_insOthLmt_WSD_Binder" type="tns:insOthLmt_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="insertOtherLimitRecord">
+      <soap:operation soapAction="STEPS_UI_Maintenance_DSAAllowances_WSD_insOthLmt_WSD_Binder_insertOtherLimitRecord" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="insOthLmt_WSD">
+    <wsdl:port name="STEPS_UI_Maintenance_DSAAllowances_WSD_insOthLmt_WSD_Port" binding="tns:STEPS_UI_Maintenance_DSAAllowances_WSD_insOthLmt_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/STEPS_UI_Maintenance.DSAAllowances.WSD:insOthLmt_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

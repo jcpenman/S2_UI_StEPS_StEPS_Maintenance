@@ -1,0 +1,8 @@
+# Web Service Client Properties
+EndPointAddress = http://WMSTEPSIS:5555/soap/rpc
+UserName = Administrator
+Password = {DES}vrFIelCdkow=
+AutoRefresh = false
+TaskEngineEndPointAddress = http://192.168.186.57:8080
+TaskEngineUserName = sysadmin
+TaskEnginePassword = manage

@@ -1,0 +1,815 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<view>
+  <property name='pageManagedBean' value='Attpsc2bDefaultviewView' />
+  <property name='preferencesBean' value='Attpsc2b' />
+  <design-time-attribute name='portlet' value='attpsc2b' />
+  <control component-type='com.webmethods.caf.faces.output.ErrorMessages' renderer-type='com.webmethods.caf.faces.output.ErrorMessages'>
+  </control>
+  <control component-type='javax.faces.HtmlForm' renderer-type='javax.faces.Form'>
+    <property name='defaultFocus' value='_first' />
+    <property name='id' value='defaultForm' />
+    <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+      <property name='id' value='blockPanel1' />
+      <property name='rendered' value='#{!Attpsc2bDefaultviewView.mis_reportingdefaultviewview.showReportPanel}' />
+      <property name='style' value='padding:10px; font-weight:bold;' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='staticRow' />
+        <property name='width' value='100%' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell10' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText19' />
+            <property name='style' value='padding-left: 10px;' />
+            <property name='value' value='Session :' />
+          </control>
+          <control component-type='javax.faces.HtmlSelectOneMenu' renderer-type='javax.faces.Menu'>
+            <property name='disabledClass' value='disabled' />
+            <property name='enabledClass' value='enabled' />
+            <property name='id' value='htmlSelectOneMenu' />
+            <property name='value' value='#{Attpsc2bDefaultviewView.reportSession}' />
+            <property name='width' value='input20' />
+            <control component-type='javax.faces.SelectItems' renderer-type=''>
+              <property name='id' value='selectItems' />
+              <property name='value' value='#{Attpsc2bDefaultviewView.mis_reportingdefaultviewview.sessionCodesProvider}' />
+            </control>
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='align' value='left' />
+          <property name='id' value='staticCell3' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText18' />
+            <property name='style' value='padding-left: 10px;' />
+            <property name='value' value='Scheme Type :' />
+          </control>
+          <control component-type='javax.faces.HtmlSelectOneMenu' renderer-type='javax.faces.Menu'>
+            <property name='disabledClass' value='disabled' />
+            <property name='enabledClass' value='enabled' />
+            <property name='id' value='htmlSelectOneMenu1' />
+            <property name='value' value='#{Attpsc2bDefaultviewView.reportSchemeType}' />
+            <property name='width' value='input20' />
+            <control component-type='javax.faces.SelectItem' renderer-type=''>
+              <property name='id' value='selectItem' />
+              <property name='itemLabel' value='All' />
+              <property name='itemValue' value='ALL' />
+            </control>
+            <control component-type='javax.faces.SelectItems' renderer-type=''>
+              <property name='id' value='selectItems1' />
+              <property name='value' value='#{Attpsc2bDefaultviewView.mis_reportingdefaultviewview.schemeDDProvider}' />
+            </control>
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='align' value='left' />
+          <property name='id' value='staticCell12' />
+          <property name='style' value='padding-left: 10px;' />
+          <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+            <property name='action' value='#{Attpsc2bDefaultviewView.generateReportAction}' />
+            <property name='id' value='button' />
+            <property name='onblur' value=' ' />
+            <property name='onclick' value=' ' />
+            <property name='ondblclick' value=' ' />
+            <property name='onfocus' value=' ' />
+            <property name='onkeydown' value=' ' />
+            <property name='onkeypress' value=' ' />
+            <property name='onkeyup' value=' ' />
+            <property name='onmousedown' value=' ' />
+            <property name='onmousemove' value=' ' />
+            <property name='onmouseout' value=' ' />
+            <property name='onmouseover' value=' ' />
+            <property name='onmouseup' value=' ' />
+            <property name='style' value='padding-left: 10px;&#13;&#10;' />
+            <property name='value' value='GENERATE REPORT' />
+          </control>
+        </control>
+      </control>
+    </control>
+    <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+      <property name='id' value='blockPanel' />
+      <property name='rendered' value='#{Attpsc2bDefaultviewView.mis_reportingdefaultviewview.showReportPanel}' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='exportRow7' />
+        <property name='width' value='100%' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='align' value='right' />
+          <property name='id' value='staticCell7' />
+          <property name='width' value='100%' />
+          <control component-type='com.webmethods.caf.faces.export.ExportTableButton' renderer-type=''>
+            <property name='exportCharacterEncoding' value='UTF-8' />
+            <property name='exportFileName' value='Avg_Correspondence_Processing_Time.csv' />
+            <property name='exportProvider' value='#{Attpsc2bDefaultviewView.exportProvider}' />
+            <property name='exportShowEncodingDialog' value='false' />
+            <property name='id' value='exportTableButton' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+        <property name='id' value='custom108' />
+        <property name='name' value='table' />
+        <property name='style' value=';' />
+        <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+          <property name='id' value='custom109' />
+          <property name='name' value='thead' />
+          <property name='style' value='font-weight:bold;' />
+          <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+            <property name='id' value='custom' />
+            <property name='name' value='tr' />
+            <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+              <property name='id' value='custom3' />
+              <property name='name' value='td' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+                <property name='id' value='sessionRow1' />
+                <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                  <property name='id' value='staticCell1' />
+                  <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                    <property name='id' value='htmlOutputText105' />
+                    <property name='style' value='padding-right: 5px;' />
+                    <property name='value' value='Session: ' />
+                  </control>
+                  <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                    <property name='id' value='htmlOutputText32' />
+                    <property name='styleClass' value='userdata' />
+                    <property name='value' value='#{Attpsc2bDefaultviewView.reportSession}' />
+                  </control>
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+                <property name='id' value='staticRow2' />
+                <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                  <property name='id' value='staticCell2' />
+                  <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                    <property name='id' value='htmlOutputText102' />
+                    <property name='style' value='padding-right: 5px;' />
+                    <property name='value' value='Scheme Type: ' />
+                  </control>
+                  <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                    <property name='id' value='htmlOutputText103' />
+                    <property name='value' value='#{Attpsc2bDefaultviewView.mis_reportingdefaultviewview.titleSchemeDisplayName}' />
+                  </control>
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+              <property name='id' value='custom1' />
+              <property name='name' value='td' />
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlOutputText1' />
+                <property name='value' value='#{Attpsc2bDefaultviewView.getMIReport2b.result.header.apr}' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+              <property name='id' value='custom2' />
+              <property name='name' value='td' />
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlOutputText2' />
+                <property name='value' value='#{Attpsc2bDefaultviewView.getMIReport2b.result.header.may}' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+              <property name='id' value='custom4' />
+              <property name='name' value='td' />
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlOutputText3' />
+                <property name='value' value='#{Attpsc2bDefaultviewView.getMIReport2b.result.header.jun}' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+              <property name='id' value='custom5' />
+              <property name='name' value='td' />
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlOutputText4' />
+                <property name='value' value='#{Attpsc2bDefaultviewView.getMIReport2b.result.header.qtr1}' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+              <property name='id' value='custom6' />
+              <property name='name' value='td' />
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlOutputText5' />
+                <property name='value' value='#{Attpsc2bDefaultviewView.getMIReport2b.result.header.jul}' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+              <property name='id' value='custom7' />
+              <property name='name' value='td' />
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlOutputText6' />
+                <property name='value' value='#{Attpsc2bDefaultviewView.getMIReport2b.result.header.aug}' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+              <property name='id' value='custom8' />
+              <property name='name' value='td' />
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlOutputText7' />
+                <property name='value' value='#{Attpsc2bDefaultviewView.getMIReport2b.result.header.sep}' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+              <property name='id' value='custom9' />
+              <property name='name' value='td' />
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlOutputText8' />
+                <property name='value' value='#{Attpsc2bDefaultviewView.getMIReport2b.result.header.qtr2}' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+              <property name='id' value='custom10' />
+              <property name='name' value='td' />
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlOutputText9' />
+                <property name='value' value='#{Attpsc2bDefaultviewView.getMIReport2b.result.header.oct}' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+              <property name='id' value='custom11' />
+              <property name='name' value='td' />
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlOutputText10' />
+                <property name='value' value='#{Attpsc2bDefaultviewView.getMIReport2b.result.header.nov}' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+              <property name='id' value='custom12' />
+              <property name='name' value='td' />
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlOutputText11' />
+                <property name='value' value='#{Attpsc2bDefaultviewView.getMIReport2b.result.header.dec}' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+              <property name='id' value='custom13' />
+              <property name='name' value='td' />
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlOutputText12' />
+                <property name='value' value='#{Attpsc2bDefaultviewView.getMIReport2b.result.header.qtr3}' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+              <property name='id' value='custom14' />
+              <property name='name' value='td' />
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlOutputText13' />
+                <property name='value' value='#{Attpsc2bDefaultviewView.getMIReport2b.result.header.jan2}' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+              <property name='id' value='custom15' />
+              <property name='name' value='td' />
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlOutputText14' />
+                <property name='value' value='#{Attpsc2bDefaultviewView.getMIReport2b.result.header.feb2}' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+              <property name='id' value='custom16' />
+              <property name='name' value='td' />
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlOutputText15' />
+                <property name='value' value='#{Attpsc2bDefaultviewView.getMIReport2b.result.header.mar2}' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+              <property name='id' value='custom17' />
+              <property name='name' value='td' />
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlOutputText107' />
+                <property name='value' value='#{Attpsc2bDefaultviewView.getMIReport2b.result.header.qtr4}' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+              <property name='id' value='custom110' />
+              <property name='name' value='td' />
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlOutputText108' />
+                <property name='value' value='#{Attpsc2bDefaultviewView.getMIReport2b.result.header.apr2}' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+              <property name='id' value='custom111' />
+              <property name='name' value='td' />
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlOutputText109' />
+                <property name='value' value='#{Attpsc2bDefaultviewView.getMIReport2b.result.header.may2}' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+              <property name='id' value='custom112' />
+              <property name='name' value='td' />
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlOutputText110' />
+                <property name='value' value='#{Attpsc2bDefaultviewView.getMIReport2b.result.header.jun2}' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+              <property name='id' value='custom113' />
+              <property name='name' value='td' />
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlOutputText111' />
+                <property name='value' value='#{Attpsc2bDefaultviewView.getMIReport2b.result.header.qtr5}' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+              <property name='id' value='custom114' />
+              <property name='name' value='td' />
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlOutputText112' />
+                <property name='value' value='#{Attpsc2bDefaultviewView.getMIReport2b.result.header.total}' />
+              </control>
+            </control>
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+          <property name='id' value='custom115' />
+          <property name='name' value='tbody' />
+          <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+            <property name='id' value='blankRow' />
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='id' value='staticCell5' />
+              <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                <property name='id' value='custom116' />
+                <property name='name' value='tr' />
+                <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                  <property name='id' value='custom118' />
+                  <property name='name' value='td' />
+                  <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                    <property name='id' value='htmlOutputText104' />
+                  </control>
+                </control>
+              </control>
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+            <property name='id' value='correspondenceRow' />
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='id' value='staticCell9' />
+              <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                <property name='id' value='custom120' />
+                <property name='name' value='tr' />
+                <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                  <property name='id' value='custom121' />
+                  <property name='name' value='td' />
+                  <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                    <property name='id' value='htmlOutputText114' />
+                    <property name='style' value='font-weight: bold;' />
+                    <property name='value' value='Correspondence Tasks' />
+                  </control>
+                </control>
+              </control>
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+            <property name='id' value='applicationTaskRow' />
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='id' value='staticCell4' />
+              <control component-type='com.webmethods.caf.faces.list.DataList' renderer-type='com.webmethods.caf.faces.list.Raw'>
+                <property name='id' value='iterator' />
+                <property name='rows' value='10' />
+                <property name='value' value='#{Attpsc2bDefaultviewView.correspondenceProvider_attpsc2b}' />
+                <property name='var' value='row' />
+                <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                  <property name='id' value='custom116' />
+                  <property name='name' value='tr' />
+                  <property name='style' value=';' />
+                  <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                    <property name='id' value='custom117' />
+                    <property name='name' value='td' />
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                      <property name='id' value='htmlOutputText114' />
+                      <property name='styleClass' value='userdata' />
+                      <property name='value' value='#{row.status}' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                    <property name='id' value='custom' />
+                    <property name='name' value='td' />
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                      <property name='id' value='htmlOutputText' />
+                      <property name='styleClass' value='userdata' />
+                      <property name='value' value='#{row.apr}' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                    <property name='id' value='custom1' />
+                    <property name='name' value='td' />
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                      <property name='id' value='htmlOutputText1' />
+                      <property name='styleClass' value='userdata' />
+                      <property name='value' value='#{row.may}' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                    <property name='id' value='custom2' />
+                    <property name='name' value='td' />
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                      <property name='id' value='htmlOutputText2' />
+                      <property name='styleClass' value='userdata' />
+                      <property name='value' value='#{row.jun}' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                    <property name='id' value='custom3' />
+                    <property name='name' value='td' />
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                      <property name='id' value='htmlOutputText3' />
+                      <property name='styleClass' value='userdata' />
+                      <property name='value' value='#{row.qtr1}' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                    <property name='id' value='custom4' />
+                    <property name='name' value='td' />
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                      <property name='id' value='htmlOutputText4' />
+                      <property name='styleClass' value='userdata' />
+                      <property name='value' value='#{row.jul}' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                    <property name='id' value='custom5' />
+                    <property name='name' value='td' />
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                      <property name='id' value='htmlOutputText5' />
+                      <property name='styleClass' value='userdata' />
+                      <property name='value' value='#{row.aug}' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                    <property name='id' value='custom6' />
+                    <property name='name' value='td' />
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                      <property name='id' value='htmlOutputText6' />
+                      <property name='styleClass' value='userdata' />
+                      <property name='value' value='#{row.sep}' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                    <property name='id' value='custom7' />
+                    <property name='name' value='td' />
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                      <property name='id' value='htmlOutputText7' />
+                      <property name='styleClass' value='userdata' />
+                      <property name='value' value='#{row.qtr2}' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                    <property name='id' value='custom8' />
+                    <property name='name' value='td' />
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                      <property name='id' value='htmlOutputText8' />
+                      <property name='styleClass' value='userdata' />
+                      <property name='value' value='#{row.oct}' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                    <property name='id' value='custom9' />
+                    <property name='name' value='td' />
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                      <property name='id' value='htmlOutputText9' />
+                      <property name='styleClass' value='userdata' />
+                      <property name='value' value='#{row.nov}' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                    <property name='id' value='custom10' />
+                    <property name='name' value='td' />
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                      <property name='id' value='htmlOutputText10' />
+                      <property name='styleClass' value='userdata' />
+                      <property name='value' value='#{row.dec}' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                    <property name='id' value='custom11' />
+                    <property name='name' value='td' />
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                      <property name='id' value='htmlOutputText11' />
+                      <property name='styleClass' value='userdata' />
+                      <property name='value' value='#{row.qtr3}' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                    <property name='id' value='custom12' />
+                    <property name='name' value='td' />
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                      <property name='id' value='htmlOutputText12' />
+                      <property name='styleClass' value='userdata' />
+                      <property name='value' value='#{row.jan2}' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                    <property name='id' value='custom13' />
+                    <property name='name' value='td' />
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                      <property name='id' value='htmlOutputText13' />
+                      <property name='styleClass' value='userdata' />
+                      <property name='value' value='#{row.feb2}' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                    <property name='id' value='custom14' />
+                    <property name='name' value='td' />
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                      <property name='id' value='htmlOutputText14' />
+                      <property name='styleClass' value='userdata' />
+                      <property name='value' value='#{row.mar2}' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                    <property name='id' value='custom15' />
+                    <property name='name' value='td' />
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                      <property name='id' value='htmlOutputText15' />
+                      <property name='styleClass' value='userdata' />
+                      <property name='value' value='#{row.qtr4}' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                    <property name='id' value='custom16' />
+                    <property name='name' value='td' />
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                      <property name='id' value='htmlOutputText16' />
+                      <property name='styleClass' value='userdata' />
+                      <property name='value' value='#{row.apr2}' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                    <property name='id' value='custom17' />
+                    <property name='name' value='td' />
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                      <property name='id' value='htmlOutputText17' />
+                      <property name='styleClass' value='userdata' />
+                      <property name='value' value='#{row.may2}' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                    <property name='id' value='custom18' />
+                    <property name='name' value='td' />
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                      <property name='id' value='htmlOutputText18' />
+                      <property name='styleClass' value='userdata' />
+                      <property name='value' value='#{row.jun2}' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                    <property name='id' value='custom19' />
+                    <property name='name' value='td' />
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                      <property name='id' value='htmlOutputText19' />
+                      <property name='styleClass' value='userdata' />
+                      <property name='value' value='#{row.qtr5}' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                    <property name='id' value='custom20' />
+                    <property name='name' value='td' />
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                      <property name='id' value='htmlOutputText20' />
+                      <property name='styleClass' value='userdata' />
+                      <property name='value' value='#{row.total}' />
+                    </control>
+                  </control>
+                </control>
+              </control>
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+            <property name='id' value='schemeTypeRow' />
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='id' value='staticCell6' />
+              <property name='style' value='font-weight: bold;' />
+              <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                <property name='id' value='custom117' />
+                <property name='name' value='tr' />
+                <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                  <property name='id' value='custom119' />
+                  <property name='name' value='td' />
+                  <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                    <property name='id' value='htmlOutputText113' />
+                    <property name='style' value='font-weight: bold;' />
+                    <property name='value' value='Scheme Types' />
+                  </control>
+                </control>
+              </control>
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+            <property name='id' value='schemeTaskRow5' />
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='id' value='staticCell8' />
+              <control component-type='com.webmethods.caf.faces.list.DataList' renderer-type='com.webmethods.caf.faces.list.Raw'>
+                <property name='id' value='iterator1' />
+                <property name='rows' value='10' />
+                <property name='value' value='#{Attpsc2bDefaultviewView.schemeTypesProvider_attpsc2b}' />
+                <property name='var' value='row' />
+                <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                  <property name='id' value='custom116' />
+                  <property name='name' value='tr' />
+                  <property name='style' value=';' />
+                  <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                    <property name='id' value='custom117' />
+                    <property name='name' value='td' />
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                      <property name='id' value='htmlOutputText114' />
+                      <property name='styleClass' value='userdata' />
+                      <property name='value' value='#{row.status}' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                    <property name='id' value='custom' />
+                    <property name='name' value='td' />
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                      <property name='id' value='htmlOutputText' />
+                      <property name='styleClass' value='userdata' />
+                      <property name='value' value='#{row.apr}' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                    <property name='id' value='custom1' />
+                    <property name='name' value='td' />
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                      <property name='id' value='htmlOutputText1' />
+                      <property name='styleClass' value='userdata' />
+                      <property name='value' value='#{row.may}' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                    <property name='id' value='custom2' />
+                    <property name='name' value='td' />
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                      <property name='id' value='htmlOutputText2' />
+                      <property name='styleClass' value='userdata' />
+                      <property name='value' value='#{row.jun}' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                    <property name='id' value='custom3' />
+                    <property name='name' value='td' />
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                      <property name='id' value='htmlOutputText3' />
+                      <property name='styleClass' value='userdata' />
+                      <property name='value' value='#{row.qtr1}' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                    <property name='id' value='custom4' />
+                    <property name='name' value='td' />
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                      <property name='id' value='htmlOutputText4' />
+                      <property name='styleClass' value='userdata' />
+                      <property name='value' value='#{row.jul}' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                    <property name='id' value='custom5' />
+                    <property name='name' value='td' />
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                      <property name='id' value='htmlOutputText5' />
+                      <property name='styleClass' value='userdata' />
+                      <property name='value' value='#{row.aug}' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                    <property name='id' value='custom6' />
+                    <property name='name' value='td' />
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                      <property name='id' value='htmlOutputText6' />
+                      <property name='styleClass' value='userdata' />
+                      <property name='value' value='#{row.sep}' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                    <property name='id' value='custom7' />
+                    <property name='name' value='td' />
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                      <property name='id' value='htmlOutputText7' />
+                      <property name='styleClass' value='userdata' />
+                      <property name='value' value='#{row.qtr2}' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                    <property name='id' value='custom8' />
+                    <property name='name' value='td' />
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                      <property name='id' value='htmlOutputText8' />
+                      <property name='styleClass' value='userdata' />
+                      <property name='value' value='#{row.oct}' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                    <property name='id' value='custom9' />
+                    <property name='name' value='td' />
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                      <property name='id' value='htmlOutputText9' />
+                      <property name='styleClass' value='userdata' />
+                      <property name='value' value='#{row.nov}' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                    <property name='id' value='custom10' />
+                    <property name='name' value='td' />
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                      <property name='id' value='htmlOutputText10' />
+                      <property name='styleClass' value='userdata' />
+                      <property name='value' value='#{row.dec}' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                    <property name='id' value='custom11' />
+                    <property name='name' value='td' />
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                      <property name='id' value='htmlOutputText11' />
+                      <property name='styleClass' value='userdata' />
+                      <property name='value' value='#{row.qtr3}' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                    <property name='id' value='custom12' />
+                    <property name='name' value='td' />
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                      <property name='id' value='htmlOutputText12' />
+                      <property name='styleClass' value='userdata' />
+                      <property name='value' value='#{row.jan2}' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                    <property name='id' value='custom13' />
+                    <property name='name' value='td' />
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                      <property name='id' value='htmlOutputText13' />
+                      <property name='styleClass' value='userdata' />
+                      <property name='value' value='#{row.feb2}' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                    <property name='id' value='custom14' />
+                    <property name='name' value='td' />
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                      <property name='id' value='htmlOutputText14' />
+                      <property name='styleClass' value='userdata' />
+                      <property name='value' value='#{row.mar2}' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                    <property name='id' value='custom15' />
+                    <property name='name' value='td' />
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                      <property name='id' value='htmlOutputText15' />
+                      <property name='styleClass' value='userdata' />
+                      <property name='value' value='#{row.qtr4}' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                    <property name='id' value='custom16' />
+                    <property name='name' value='td' />
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                      <property name='id' value='htmlOutputText16' />
+                      <property name='styleClass' value='userdata' />
+                      <property name='value' value='#{row.apr2}' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                    <property name='id' value='custom17' />
+                    <property name='name' value='td' />
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                      <property name='id' value='htmlOutputText17' />
+                      <property name='styleClass' value='userdata' />
+                      <property name='value' value='#{row.may2}' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                    <property name='id' value='custom18' />
+                    <property name='name' value='td' />
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                      <property name='id' value='htmlOutputText18' />
+                      <property name='styleClass' value='userdata' />
+                      <property name='value' value='#{row.jun2}' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                    <property name='id' value='custom19' />
+                    <property name='name' value='td' />
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                      <property name='id' value='htmlOutputText19' />
+                      <property name='styleClass' value='userdata' />
+                      <property name='value' value='#{row.qtr5}' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                    <property name='id' value='custom20' />
+                    <property name='name' value='td' />
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                      <property name='id' value='htmlOutputText20' />
+                      <property name='styleClass' value='userdata' />
+                      <property name='value' value='#{row.total}' />
+                    </control>
+                  </control>
+                </control>
+              </control>
+            </control>
+          </control>
+        </control>
+      </control>
+    </control>
+  </control>
+</view>

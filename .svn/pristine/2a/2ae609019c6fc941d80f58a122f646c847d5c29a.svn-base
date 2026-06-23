@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions name="getInstituteChanges_WSD" targetNamespace="http://saas204/STEPS_UI_Maintenance.AuthoriseTermDates.Flow" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:soapjms="http://www.w3.org/2010/soapjms/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://saas204/STEPS_UI_Maintenance.AuthoriseTermDates.Flow" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://saas204/STEPS_UI_Maintenance.AuthoriseTermDates.Flow" xmlns:tns="http://saas204/STEPS_UI_Maintenance.AuthoriseTermDates.Flow" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+          <xsd:element name="getInstituteChanges" type="tns:getInstituteChanges"/>
+          <xsd:element name="getInstituteChangesResponse" type="tns:getInstituteChangesResponse"/>
+          <xsd:complexType name="getInstituteChanges">
+            <xsd:sequence>
+              <xsd:element name="STATUS_NEW_IN" nillable="true" type="xsd:string"/>
+              <xsd:element name="STATUS_AUTHORISED_IN" nillable="true" type="xsd:string"/>
+              <xsd:element name="STATUS_REJECTED_IN" nillable="true" type="xsd:string"/>
+              <xsd:element name="CHANGE_TYPE_INSERTED_IN" nillable="true" type="xsd:string"/>
+              <xsd:element name="CHANGE_TYPE_DELETED_IN" nillable="true" type="xsd:string"/>
+              <xsd:element name="CHANGE_TYPE_UPDATED_IN" nillable="true" type="xsd:string"/>
+              <xsd:element name="CHANGE_LATEST_ONLY_IN" nillable="true" type="xsd:string"/>
+              <xsd:element name="CHANGE_ALL_IN" nillable="true" type="xsd:string"/>
+              <xsd:element name="CHANGE_STEPS_ONLY_IN" nillable="true" type="xsd:string"/>
+              <xsd:element name="SESSION_CODE_IN" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="getInstituteChangesResponse">
+            <xsd:sequence>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element maxOccurs="unbounded" name="instChangesList" nillable="true" type="tns:InstChangeDetails"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="InstChangeDetails">
+            <xsd:sequence>
+              <xsd:element name="HEI_INST_CODE" nillable="true" type="xsd:string"/>
+              <xsd:element name="NEW_INST_CODE" nillable="true" type="xsd:string"/>
+              <xsd:element name="NEW_HEI_INST_NAME" nillable="true" type="xsd:string"/>
+              <xsd:element name="NEW_MAX_FEE" nillable="true" type="xsd:string"/>
+              <xsd:element name="OLD_INST_CODE" nillable="true" type="xsd:string"/>
+              <xsd:element name="OLD_HEI_INST_NAME" nillable="true" type="xsd:string"/>
+              <xsd:element name="OLD_MAX_FEE" nillable="true" type="xsd:string"/>
+              <xsd:element name="CHANGE_TYPE" nillable="true" type="xsd:string"/>
+              <xsd:element name="CREATED_DATE" nillable="true" type="xsd:string"/>
+              <xsd:element name="CREATED_BY" nillable="true" type="xsd:string"/>
+              <xsd:element name="STATUS" nillable="true" type="xsd:string"/>
+              <xsd:element name="STATUS_BY" nillable="true" type="xsd:string"/>
+              <xsd:element name="SESSION_CODE" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="getInstituteChanges_WSD_PortType_getInstituteChanges">
+    <wsdl:part name="parameters" element="tns:getInstituteChanges">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="getInstituteChanges_WSD_PortType_getInstituteChangesResponse">
+    <wsdl:part name="parameters" element="tns:getInstituteChangesResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="getInstituteChanges_WSD_PortType">
+    <wsdl:operation name="getInstituteChanges">
+      <wsdl:input message="tns:getInstituteChanges_WSD_PortType_getInstituteChanges">
+    </wsdl:input>
+      <wsdl:output message="tns:getInstituteChanges_WSD_PortType_getInstituteChangesResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_UI_Maintenance_AuthoriseTermDates_Flow_getInstituteChanges_WSD_Binder" type="tns:getInstituteChanges_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="getInstituteChanges">
+      <soap:operation soapAction="STEPS_UI_Maintenance_AuthoriseTermDates_Flow_getInstituteChanges_WSD_Binder_getInstituteChanges" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="STEPS_UI_Maintenance.AuthoriseTermDates.WSD.getInstituteChanges_WSD">
+    <wsdl:port name="STEPS_UI_Maintenance_AuthoriseTermDates_Flow_getInstituteChanges_WSD_Port" binding="tns:STEPS_UI_Maintenance_AuthoriseTermDates_Flow_getInstituteChanges_WSD_Binder">
+      <soap:address location="http://saas204:5555/ws/STEPS_UI_Maintenance.AuthoriseTermDates.WSD:getInstituteChanges_WSD/STEPS_UI_Maintenance_AuthoriseTermDates_Flow_getInstituteChanges_WSD_Port"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

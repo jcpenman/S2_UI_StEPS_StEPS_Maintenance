@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<portlet-app version="1.0" xmlns="http://java.sun.com/xml/ns/portlet/portlet-app_1_0.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://java.sun.com/xml/ns/portlet/portlet-app_1_0.xsd http://java.sun.com/xml/ns/portlet/portlet-app_1_0.xsd ">
+	<portlet><portlet-name>Authorise_Termdates</portlet-name><portlet-class>com.webmethods.caf.faces.portlet.FacesPortlet</portlet-class><init-param><name>ANNOTATED_PORTLET_ACTIONS</name><value>true</value></init-param><supports><mime-type>text/html</mime-type><portlet-mode>view</portlet-mode></supports><supported-locale>en</supported-locale><resource-bundle>caf.war.STEPS_UI_Authorise_Termdates.authorise_termdates.Authorise_TermdatesResources</resource-bundle><portlet-info><title>Authorise_Termdates</title></portlet-info></portlet>
+	<portlet>
+		<portlet-name>Authorise_Termdate</portlet-name>
+		<portlet-class>com.webmethods.caf.faces.portlet.FacesPortlet</portlet-class>
+		<init-param>
+			<name>ANNOTATED_PORTLET_ACTIONS</name>
+			<value>true</value>
+		</init-param>
+		<init-param>
+			<name>com.webmethods.caf.faces.portlet.INIT_VIEW</name>
+			<value>/Authorise_Termdate/default.view</value>
+		</init-param>
+		<supports>
+			<mime-type>text/html</mime-type>
+			<portlet-mode>view</portlet-mode>
+		</supports>
+		<supported-locale>en</supported-locale>
+		<resource-bundle>caf.war.STEPS_UI_Authorise_Termdates.authorise_termdate.Authorise_TermdateResources</resource-bundle>
+		<portlet-info>
+			<title>Authorise_Termdate</title>
+		</portlet-info>
+	</portlet>
+	<user-attribute>
+		<name>user.default.time_zone</name>
+	</user-attribute>
+	<user-attribute>
+		<name>user.default.time.format</name>
+	</user-attribute>
+	<user-attribute>
+		<name>user.default.date.format</name>
+	</user-attribute>
+	<user-attribute>
+		<name>user.default.number.format</name>
+	</user-attribute>
+</portlet-app>

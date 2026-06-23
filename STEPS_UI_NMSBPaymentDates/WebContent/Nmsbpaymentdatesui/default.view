@@ -1,0 +1,467 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<view>
+  <property name='pageManagedBean' value='Nmsbpaymentdatesuidefaultviewview' />
+  <property name='preferencesBean' value='Nmsbpaymentdatesui' />
+  <design-time-attribute name='portlet' value='NMSBPaymentDatesUI' />
+  <control component-type='com.webmethods.caf.faces.output.ErrorMessages' renderer-type='com.webmethods.caf.faces.output.ErrorMessages'>
+  </control>
+  <control component-type='javax.faces.HtmlForm' renderer-type='javax.faces.Form'>
+    <property name='defaultFocus' value='_first' />
+    <property name='id' value='nmsbPaymentDatesForm' />
+    <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+      <property name='id' value='nmsbPaymentDatesBlockPanel' />
+      <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+        <property name='id' value='nmsbPaymentDatesPropertyGroup' />
+        <property name='label' value='Maintain NMSB Payment Dates' />
+        <control component-type='com.webmethods.caf.faces.table.AsyncTable' renderer-type='com.webmethods.caf.faces.table.AsyncTable'>
+          <property name='dir' value='ltr' />
+          <property name='first' value='#{Nmsbpaymentdatesuidefaultviewview.firstPaymentDateIndex}' />
+          <property name='footerClass' value='portlet-section-footer' />
+          <property name='headerClass' value='portlet-section-subheader' />
+          <property name='id' value='nmsbPaymentDatesTable' />
+          <property name='onclick' value=' ' />
+          <property name='ondblclick' value=' ' />
+          <property name='onkeydown' value=' ' />
+          <property name='onkeypress' value=' ' />
+          <property name='onkeyup' value=' ' />
+          <property name='onmousedown' value=' ' />
+          <property name='onmousemove' value=' ' />
+          <property name='onmouseout' value=' ' />
+          <property name='onmouseover' value=' ' />
+          <property name='onmouseup' value=' ' />
+          <property name='rowClasses' value='portlet-section-body,portlet-section-alternate' />
+          <property name='rows' value='#{Nmsbpaymentdatesuidefaultviewview.rowsPerPage}' />
+          <property name='selectedRowClass' value='portlet-section-selected' />
+          <property name='value' value='#{Nmsbpaymentdatesuidefaultviewview.getDates.result.NMSBPaymentDateList}' />
+          <property name='var' value='NMSBPaymentDateList' />
+          <property name='width' value='350' />
+          <facet name='footer'>
+            <control component-type='com.webmethods.caf.faces.table.PrevNext' renderer-type='com.webmethods.caf.faces.table.PrevNext'>
+              <property name='id' value='prevNext' />
+              <property name='showAlways' value='true' />
+              <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+                <property name='id' value='blockPanel' />
+                <property name='style' value='text-align:center;' />
+                <control component-type='com.webmethods.caf.faces.table.DataTotal' renderer-type='com.webmethods.caf.faces.table.DataTotal'>
+                  <property name='emptyMsg' value='No Payment Dates' />
+                  <property name='id' value='dataTotal' />
+                </control>
+              </control>
+            </control>
+          </facet>
+          <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+            <property name='id' value='nmsbPaymentDateIDTableColumn' />
+            <property name='label' value='Nmsb_payment_date_id' />
+            <property name='rendered' value='false' />
+            <property name='sort' value='#{NMSBPaymentDateList.nmsb_payment_date_id}' />
+            <facet name='header'>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='nmsbPaymentDateIDHeaderOutputText' />
+                <property name='value' value='Nmsb_payment_date_id' />
+              </control>
+            </facet>
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='nmsbPaymentDateIDOutputText' />
+              <property name='value' value='#{NMSBPaymentDateList.nmsb_payment_date_id}' />
+            </control>
+          </control>
+          <control component-type='javax.faces.Column' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+            <property name='allowToggle' value='false' />
+            <property name='id' value='nmsbPaymentDateTableColumn' />
+            <property name='label' value='Payment_date' />
+            <property name='sort' value='#{NMSBPaymentDateList.payment_date}' />
+            <property name='width' value='350' />
+            <facet name='header'>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='nmsbPaymentDateHeaderOutputText' />
+                <property name='value' value='Payment Dates' />
+              </control>
+            </facet>
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='nmsbPaymentDateOutputText' />
+              <property name='value' value='#{NMSBPaymentDateList.payment_date}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+            <property name='id' value='lastUpdatedByTableColumn' />
+            <property name='label' value='Last_updated_by' />
+            <property name='rendered' value='false' />
+            <property name='sort' value='#{NMSBPaymentDateList.last_updated_by}' />
+            <facet name='header'>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='lastUpdatedByHeaderOutputText' />
+                <property name='value' value='Last_updated_by' />
+              </control>
+            </facet>
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='lastUpdatedByOutputText' />
+              <property name='value' value='#{NMSBPaymentDateList.last_updated_by}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+            <property name='id' value='lastUpdatedOnTableColumn' />
+            <property name='label' value='Last_updated_on' />
+            <property name='rendered' value='false' />
+            <property name='sort' value='#{NMSBPaymentDateList.last_updated_on}' />
+            <facet name='header'>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='lastUpdatedOnHeaderOutputText' />
+                <property name='value' value='Last_updated_on' />
+              </control>
+            </facet>
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='lastUpdatedOnOutputText' />
+              <property name='value' value='#{NMSBPaymentDateList.last_updated_on}' />
+            </control>
+          </control>
+          <control component-type='javax.faces.Column' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+            <property name='id' value='editColumn' />
+            <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+              <property name='action' value='#{Nmsbpaymentdatesuidefaultviewview.displayUpdateDateDialog}' />
+              <property name='disabled' value='#{securityRoles[&quot;STEPSRegRole&quot;] || !securityRoles[&quot;STEPSTLRole&quot;] || NMSBPaymentDateList.is_editable==&apos;false&apos;}' />
+              <property name='id' value='updatePaymentDateButton' />
+              <property name='onblur' value=' ' />
+              <property name='onclick' value=' ' />
+              <property name='ondblclick' value=' ' />
+              <property name='onfocus' value=' ' />
+              <property name='onkeydown' value=' ' />
+              <property name='onkeypress' value=' ' />
+              <property name='onkeyup' value=' ' />
+              <property name='onmousedown' value=' ' />
+              <property name='onmousemove' value=' ' />
+              <property name='onmouseout' value=' ' />
+              <property name='onmouseover' value=' ' />
+              <property name='onmouseup' value=' ' />
+              <property name='refresh' value='nmsbPaymentDatesForm:addUpdateDatePropertyGroup, nmsbPaymentDatesForm:addUpdateDateButton, , nmsbPaymentDatesForm:addUpdateDateHeaderOutputText' />
+              <property name='toggle' value='nmsbPaymentDatesForm:addUpdateDateModalDialog' />
+              <property name='value' value='Update' />
+              <control component-type='javax.faces.Parameter' renderer-type=''>
+                <property name='name' value='PaymentDateId' />
+                <property name='value' value='#{NMSBPaymentDateList.nmsb_payment_date_id}' />
+              </control>
+              <control component-type='javax.faces.Parameter' renderer-type=''>
+                <property name='name' value='PaymentDate' />
+                <property name='value' value='#{NMSBPaymentDateList.payment_date}' />
+              </control>
+            </control>
+          </control>
+          <control component-type='javax.faces.Column' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+            <property name='id' value='deleteColumn' />
+            <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+              <property name='action' value='#{Nmsbpaymentdatesuidefaultviewview.displayConfirmDeleteDialog}' />
+              <property name='disabled' value='#{securityRoles[&quot;STEPSRegRole&quot;] || !securityRoles[&quot;STEPSTLRole&quot;] || NMSBPaymentDateList.is_editable==&apos;false&apos;}' />
+              <property name='id' value='deleteButton' />
+              <property name='onblur' value=' ' />
+              <property name='onclick' value=' ' />
+              <property name='ondblclick' value=' ' />
+              <property name='onfocus' value=' ' />
+              <property name='onkeydown' value=' ' />
+              <property name='onkeypress' value=' ' />
+              <property name='onkeyup' value=' ' />
+              <property name='onmousedown' value=' ' />
+              <property name='onmousemove' value=' ' />
+              <property name='onmouseout' value=' ' />
+              <property name='onmouseover' value=' ' />
+              <property name='onmouseup' value=' ' />
+              <property name='refresh' value='nmsbPaymentDatesForm:addUpdateDatePropertyGroup, nmsbPaymentDatesForm:confirmDeleteModalDialog' />
+              <property name='toggle' value='nmsbPaymentDatesForm:confirmDeleteModalDialog' />
+              <property name='value' value='Remove' />
+              <control component-type='javax.faces.Parameter' renderer-type=''>
+                <property name='name' value='PaymentDateId' />
+                <property name='value' value='#{NMSBPaymentDateList.nmsb_payment_date_id}' />
+              </control>
+              <control component-type='javax.faces.Parameter' renderer-type=''>
+                <property name='name' value='PaymentDate' />
+                <property name='value' value='#{NMSBPaymentDateList.payment_date}' />
+              </control>
+            </control>
+          </control>
+          <control component-type='javax.faces.Column' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+            <property name='id' value='isEditableColumn' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText' />
+              <property name='rendered' value='false' />
+              <property name='value' value='#{NMSBPaymentDateList.is_editable}' />
+            </control>
+          </control>
+        </control>
+        <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+          <property name='id' value='spacerBlockPanel' />
+          <control component-type='com.webmethods.caf.faces.output.FormattedText' renderer-type='com.webmethods.caf.faces.output.FormattedText'>
+            <property name='id' value='spacerFormattedText' />
+            <property name='value' value='&#13;&#10;' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+          <property name='action' value='#{Nmsbpaymentdatesuidefaultviewview.displayAddDateDialog}' />
+          <property name='disabled' value='#{securityRoles[&quot;STEPSRegRole&quot;] || !securityRoles[&quot;STEPSTLRole&quot;]}' />
+          <property name='id' value='addPaymentDateButton' />
+          <property name='onblur' value=' ' />
+          <property name='onclick' value=' ' />
+          <property name='ondblclick' value=' ' />
+          <property name='onfocus' value=' ' />
+          <property name='onkeydown' value=' ' />
+          <property name='onkeypress' value=' ' />
+          <property name='onkeyup' value=' ' />
+          <property name='onmousedown' value=' ' />
+          <property name='onmousemove' value=' ' />
+          <property name='onmouseout' value=' ' />
+          <property name='onmouseover' value=' ' />
+          <property name='onmouseup' value=' ' />
+          <property name='refresh' value='nmsbPaymentDatesForm:addUpdateDatePropertyGroup, nmsbPaymentDatesForm:addUpdateDateButton, nmsbPaymentDatesForm:addUpdateDateHeaderOutputText' />
+          <property name='toggle' value='nmsbPaymentDatesForm:addUpdateDateModalDialog' />
+          <property name='value' value='Add Payment Date' />
+        </control>
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.ModalDialog' renderer-type='com.webmethods.caf.faces.panel.ModalDialog'>
+      <property name='id' value='addUpdateDateModalDialog' />
+      <property name='width' value='375' />
+      <facet name='title'>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='addUpdateDateHeaderOutputText' />
+          <property name='value' value='#{Nmsbpaymentdatesuidefaultviewview.transactionType} Payment Date' />
+        </control>
+      </facet>
+      <facet name='submit'>
+        <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+          <property name='action' value='#{Nmsbpaymentdatesuidefaultviewview.addUpdateDateButton}' />
+          <property name='id' value='addUpdateDateButton' />
+          <property name='onblur' value=' ' />
+          <property name='onclick' value=' ' />
+          <property name='ondblclick' value=' ' />
+          <property name='onfocus' value=' ' />
+          <property name='onkeydown' value=' ' />
+          <property name='onkeypress' value=' ' />
+          <property name='onkeyup' value=' ' />
+          <property name='onmousedown' value=' ' />
+          <property name='onmousemove' value=' ' />
+          <property name='onmouseout' value=' ' />
+          <property name='onmouseover' value=' ' />
+          <property name='onmouseup' value=' ' />
+          <property name='refresh' value='nmsbPaymentDatesForm:addUpdateDateScriptBlockPanel' />
+          <property name='value' value='#{Nmsbpaymentdatesuidefaultviewview.transactionType}' />
+        </control>
+      </facet>
+      <facet name='cancel'>
+        <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+          <property name='action' value='#{Nmsbpaymentdatesuidefaultviewview.cancelAddUpdateButton}' />
+          <property name='id' value='cancelAddUpdateButton' />
+          <property name='onblur' value=' ' />
+          <property name='onclick' value='//alert(&apos;hello&apos;); &#13;&#10;CAF.model(&apos;#{activePageBean.clientIds[&apos;dateInput2&apos;]}&apos;).setValue(&quot;&quot;);' />
+          <property name='ondblclick' value=' ' />
+          <property name='onfocus' value=' ' />
+          <property name='onkeydown' value=' ' />
+          <property name='onkeypress' value=' ' />
+          <property name='onkeyup' value=' ' />
+          <property name='onmousedown' value=' ' />
+          <property name='onmousemove' value=' ' />
+          <property name='onmouseout' value=' ' />
+          <property name='onmouseover' value=' ' />
+          <property name='onmouseup' value=' ' />
+          <property name='refresh' value='nmsbPaymentDatesForm:addUpdateDateScriptBlockPanel' />
+          <property name='toggle' value='nmsbPaymentDatesForm:addUpdateDateModalDialog' />
+          <property name='value' value='Cancel' />
+        </control>
+      </facet>
+      <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+        <property name='id' value='addUpdateDateScriptBlockPanel' />
+        <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+          <property name='id' value='addUpdateDateSuccessScript' />
+          <property name='rendered' value='#{Nmsbpaymentdatesuidefaultviewview.newRequest.toggleModal == &apos;true&apos;}' />
+          <property name='value' value='if(CAF.model(&quot;#{activePageBean.clientIds[&apos;addUpdateDateModalDialog&apos;]}&quot;)!=null) {&#13;&#10;&#9;CAF.model(&quot;#{activePageBean.clientIds[&apos;addUpdateDateModalDialog&apos;]}&quot;).hide();&#13;&#10;}&#13;&#10;&#13;&#10;if(CAF.model(&quot;#{activePageBean.clientIds[&apos;nmsbPaymentDatesBlockPanel&apos;]}&quot;)!=null) {&#13;&#10;&#9;CAF.model(&quot;#{activePageBean.clientIds[&apos;nmsbPaymentDatesBlockPanel&apos;]}&quot;).refresh();&#13;&#10;}&#13;&#10;&#13;&#10;if(CAF.model(&quot;#{activePageBean.clientIds[&apos;successConfirmationDialog&apos;]}&quot;)!=null) {&#13;&#10;&#9;CAF.model(&quot;#{activePageBean.clientIds[&apos;successConfirmationDialog&apos;]}&quot;).refresh();&#13;&#10;&#9;CAF.model(&quot;#{activePageBean.clientIds[&apos;successConfirmationDialog&apos;]}&quot;).show();&#13;&#10;}&#13;&#10;' />
+        </control>
+        <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+          <property name='id' value='addUpdateDateShowValidationScript' />
+          <property name='rendered' value='#{Nmsbpaymentdatesuidefaultviewview.newRequest.showValidationMsgs == &apos;true&apos;}' />
+          <property name='value' value='if(CAF.model(&quot;#{activePageBean.clientIds[&apos;validationMessagesModalDialog&apos;]}&quot;)!=null) {&#13;&#10;&#9;CAF.model(&quot;#{activePageBean.clientIds[&apos;validationMessagesModalDialog&apos;]}&quot;).refresh();&#13;&#10;&#9;CAF.model(&quot;#{activePageBean.clientIds[&apos;validationMessagesModalDialog&apos;]}&quot;).show();&#13;&#10;}&#13;&#10;&#13;&#10;if(CAF.model(&quot;#{activePageBean.clientIds[&apos;addUpdateDateModalDialog&apos;]}&quot;)!=null) {&#13;&#10;&#9;CAF.model(&quot;#{activePageBean.clientIds[&apos;addUpdateDateModalDialog&apos;]}&quot;).hide();&#13;&#10;}&#13;&#10;&#13;&#10;if(CAF.model(&quot;#{activePageBean.clientIds[&apos;successConfirmationDialog&apos;]}&quot;)!=null) {&#13;&#10;&#9;CAF.model(&quot;#{activePageBean.clientIds[&apos;successConfirmationDialog&apos;]}&quot;).hide();&#13;&#10;}&#13;&#10;&#13;&#10;' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+        <property name='id' value='addUpdateDatePropertyGroup' />
+        <control component-type='com.webmethods.caf.faces.output.FormattedText' renderer-type='com.webmethods.caf.faces.output.FormattedText'>
+          <property name='id' value='spacerFormattedText1' />
+          <property name='value' value='&#13;&#10;' />
+        </control>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='addUpdateMessageLabel' />
+          <property name='value' value='Please enter a valid Payment Date in dd/MM/yyyy format. &#13;&#10;The Payment Date entered must not already exist and must not be in the past.' />
+        </control>
+        <control component-type='com.webmethods.caf.faces.output.FormattedText' renderer-type='com.webmethods.caf.faces.output.FormattedText'>
+          <property name='id' value='spacerFormattedText2' />
+          <property name='value' value='&#13;&#10;' />
+        </control>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='dateToUpdateLabelOutputText' />
+          <property name='rendered' value='#{Nmsbpaymentdatesuidefaultviewview.selectedDate!=null &amp;&amp; Nmsbpaymentdatesuidefaultviewview.transactionType==&apos;Update&apos;}' />
+          <property name='style' value='width: 216px; height: 22px' />
+          <property name='value' value='Date selected for update: #{Nmsbpaymentdatesuidefaultviewview.selectedDate}&#13;&#10;' />
+        </control>
+        <control component-type='com.webmethods.caf.faces.output.FormattedText' renderer-type='com.webmethods.caf.faces.output.FormattedText'>
+          <property name='id' value='spacerFormattedText3' />
+          <property name='value' value='&#13;&#10;' />
+        </control>
+        <control component-type='com.webmethods.caf.faces.input.DateInput' renderer-type='com.webmethods.caf.faces.input.DateInput'>
+          <converter converter-id='javax.faces.DateTime'>
+            <property name='pattern' value='#{user.profile[&quot;user.default.date.format&quot;]}' />
+          </converter>
+          <property name='id' value='dateInput2' />
+          <property name='pattern' value='dd/MM/yyyy' />
+          <property name='showTime' value='false' />
+          <property name='showTimezone' value='false' />
+          <property name='value' value='#{Nmsbpaymentdatesuidefaultviewview.paymentDate}' />
+          <property name='width' value='input6' />
+        </control>
+        <control component-type='com.webmethods.caf.faces.output.FormattedText' renderer-type='com.webmethods.caf.faces.output.FormattedText'>
+          <property name='id' value='spacerFormattedText4' />
+          <property name='value' value='&#13;&#10;' />
+        </control>
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.ModalDialog' renderer-type='com.webmethods.caf.faces.panel.ModalDialog'>
+      <design-time-attribute name='rolledUp' value='false' />
+      <property name='id' value='validationMessagesModalDialog' />
+      <property name='width' value='30%' />
+      <facet name='title'>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='validationMessagesHeaderOutput' />
+          <property name='value' value='Validation Messages' />
+        </control>
+      </facet>
+      <facet name='cancel'>
+        <control component-type='com.webmethods.caf.faces.toggle.OneWayToggleButton' renderer-type='com.webmethods.caf.faces.toggle.OneWayToggleButton'>
+          <property name='for' value='nmsbPaymentDatesForm:validationMessagesModalDialog' />
+          <property name='id' value='confirmValidationMessagesButton' />
+          <property name='value' value='OK' />
+        </control>
+      </facet>
+      <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+        <property name='id' value='validationMessagesBlockPanel' />
+        <control component-type='com.webmethods.caf.faces.table.AsyncTable' renderer-type='com.webmethods.caf.faces.table.AsyncTable'>
+          <property name='footerClass' value='portlet-section-footer' />
+          <property name='headerClass' value='portlet-section-subheader' />
+          <property name='id' value='validationMessagesTable' />
+          <property name='rowClasses' value='portlet-section-body,portlet-section-alternate' />
+          <property name='rows' value='10' />
+          <property name='selectedRowClass' value='portlet-section-selected' />
+          <property name='value' value='#{Nmsbpaymentdatesuidefaultviewview.validateDate.result.validationMessages}' />
+          <property name='var' value='validationMessage' />
+          <property name='width' value='100%' />
+          <facet name='header'>
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='validationMessagesOutputText' />
+              <property name='value' value='Date #{Nmsbpaymentdatesuidefaultviewview.paymentDateStr} is not valid' />
+            </control>
+          </facet>
+          <facet name='footer'>
+            <control component-type='com.webmethods.caf.faces.table.PrevNext' renderer-type='com.webmethods.caf.faces.table.PrevNext'>
+              <property name='id' value='prevNext' />
+              <property name='rendered' value='false' />
+              <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+                <property name='id' value='blockPanel' />
+                <property name='style' value='text-align:center;' />
+                <control component-type='com.webmethods.caf.faces.table.DataTotal' renderer-type='com.webmethods.caf.faces.table.DataTotal'>
+                  <property name='id' value='dataTotal' />
+                </control>
+              </control>
+            </control>
+          </facet>
+          <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+            <property name='id' value='htmlTableColumn' />
+            <property name='label' value='Validation Messages[i]' />
+            <property name='sort' value='#{validationMessage}' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText' />
+              <property name='value' value='#{validationMessage}' />
+            </control>
+          </control>
+        </control>
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.ModalDialog' renderer-type='com.webmethods.caf.faces.panel.ModalDialog'>
+      <property name='id' value='successConfirmationDialog' />
+      <property name='width' value='30%' />
+      <facet name='cancel'>
+        <control component-type='com.webmethods.caf.faces.toggle.OneWayToggleButton' renderer-type='com.webmethods.caf.faces.toggle.OneWayToggleButton'>
+          <design-time-attribute name='rolledUp' value='false' />
+          <property name='for' value='nmsbPaymentDatesForm:successConfirmationDialog' />
+          <property name='id' value='successfulUpdateToggleButton' />
+          <property name='value' value='OK' />
+        </control>
+      </facet>
+      <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+        <property name='id' value='successConfirmationPropertyGroup' />
+        <property name='label' value='Success' />
+        <control component-type='com.webmethods.caf.faces.output.FormattedText' renderer-type='com.webmethods.caf.faces.output.FormattedText'>
+          <property name='id' value='confirmSuccessSpacerText1' />
+          <property name='value' value='&#13;&#10;' />
+        </control>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='successConfirmationOutputText1' />
+          <property name='value' value='#{Nmsbpaymentdatesuidefaultviewview.transactionType}' />
+        </control>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='successConfirmationOutputText2' />
+          <property name='value' value=' of date ' />
+        </control>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='successConfirmationOutputText3' />
+          <property name='rendered' value='#{Nmsbpaymentdatesuidefaultviewview.transactionType==&apos;Update&apos;}' />
+          <property name='value' value='to value ' />
+        </control>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='successConfirmationOutputText4' />
+          <property name='value' value='#{Nmsbpaymentdatesuidefaultviewview.paymentDateStr}' />
+        </control>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='successConfirmationOutputText5' />
+          <property name='value' value=' has been successful.' />
+        </control>
+        <control component-type='com.webmethods.caf.faces.output.FormattedText' renderer-type='com.webmethods.caf.faces.output.FormattedText'>
+          <property name='id' value='confirmSuccessSpacerText2' />
+          <property name='value' value='&#13;&#10;' />
+        </control>
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.ModalDialog' renderer-type='com.webmethods.caf.faces.panel.ModalDialog'>
+      <design-time-attribute name='rolledUp' value='false' />
+      <property name='id' value='confirmDeleteModalDialog' />
+      <property name='style' value='width: 400px; height: 50px' />
+      <facet name='title'>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='confirmDeleteLabelOutputText' />
+          <property name='value' value='Are you sure you wish to delete the selected date?' />
+        </control>
+      </facet>
+      <facet name='submit'>
+        <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+          <property name='action' value='#{Nmsbpaymentdatesuidefaultviewview.deletePaymentDateButton}' />
+          <property name='disabled' value='#{securityRoles[&quot;STEPSRegRole&quot;]}' />
+          <property name='id' value='deletePaymentDateButton' />
+          <property name='refresh' value='nmsbPaymentDatesForm:nmsbPaymentDatesBlockPanel' />
+          <property name='toggle' value='nmsbPaymentDatesForm:confirmDeleteModalDialog' />
+          <property name='value' value='YES' />
+        </control>
+      </facet>
+      <facet name='cancel'>
+        <control component-type='com.webmethods.caf.faces.toggle.OneWayToggleButton' renderer-type='com.webmethods.caf.faces.toggle.OneWayToggleButton'>
+          <property name='for' value='nmsbPaymentDatesForm:confirmDeleteModalDialog' />
+          <property name='id' value='cancelDeleteToggleButton' />
+          <property name='value' value='NO' />
+        </control>
+      </facet>
+      <control component-type='com.webmethods.caf.faces.output.FormattedText' renderer-type='com.webmethods.caf.faces.output.FormattedText'>
+        <property name='id' value='deleteLabelSpacerText1' />
+        <property name='value' value='&#13;&#10;' />
+      </control>
+      <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+        <property name='id' value='selectedDateLabelOutputText' />
+        <property name='value' value='Date to be deleted: #{Nmsbpaymentdatesuidefaultviewview.selectedDate}' />
+      </control>
+      <control component-type='com.webmethods.caf.faces.output.FormattedText' renderer-type='com.webmethods.caf.faces.output.FormattedText'>
+        <property name='id' value='deleteLabelSpacerText2' />
+        <property name='value' value='&#13;&#10;' />
+      </control>
+    </control>
+  </control>
+</view>

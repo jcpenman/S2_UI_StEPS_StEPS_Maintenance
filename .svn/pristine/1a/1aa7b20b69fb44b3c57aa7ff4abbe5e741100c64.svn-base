@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions name="updateCourse_WSD" targetNamespace="http://saas204/STEPS_UI_Maintenance.AuthoriseTermDates.Flow" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:soapjms="http://www.w3.org/2010/soapjms/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://saas204/STEPS_UI_Maintenance.AuthoriseTermDates.Flow" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://saas204/STEPS_UI_Maintenance.AuthoriseTermDates.Flow" xmlns:tns="http://saas204/STEPS_UI_Maintenance.AuthoriseTermDates.Flow" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+          <xsd:element name="updateCourse" type="tns:updateCourse"/>
+          <xsd:element name="updateCourseResponse" type="tns:updateCourseResponse"/>
+          <xsd:complexType name="updateCourse">
+            <xsd:sequence>
+              <xsd:element name="updateCourseDetails" nillable="true" type="tns:UpdateCourseDetails"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="UpdateCourseDetails">
+            <xsd:sequence>
+              <xsd:element name="user_id_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="courseDetails" nillable="true" type="tns:CourseDetails"/>
+              <xsd:element maxOccurs="unbounded" name="sessionDetails" nillable="true" type="tns:SessionDetails"/>
+              <xsd:element maxOccurs="unbounded" name="courseTerms" nillable="true" type="tns:CourseTerms"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="CourseDetails">
+            <xsd:sequence>
+              <xsd:element name="INST_CODE" nillable="true" type="xsd:string"/>
+              <xsd:element name="INST_NAME" nillable="true" type="xsd:string"/>
+              <xsd:element name="CRSE_CODE" nillable="true" type="xsd:string"/>
+              <xsd:element name="CRSE_NAME" nillable="true" type="xsd:string"/>
+              <xsd:element name="SLC_COURSE_NAME" nillable="true" type="xsd:string"/>
+              <xsd:element name="HEI_CRSE_CODE" nillable="true" type="xsd:string"/>
+              <xsd:element name="SCHEME_TYPE" nillable="true" type="xsd:string"/>
+              <xsd:element name="SUBJECT_CAT_ID" nillable="true" type="xsd:string"/>
+              <xsd:element name="SUBJECT_DESCRIPTION" nillable="true" type="xsd:string"/>
+              <xsd:element name="QUAL_TYPE" nillable="true" type="xsd:string"/>
+              <xsd:element name="FEES_CAMPUS" nillable="true" type="xsd:string"/>
+              <xsd:element name="FEES_CAMPUS_NAME" nillable="true" type="xsd:string"/>
+              <xsd:element name="MAINT_CAMPUS" nillable="true" type="xsd:string"/>
+              <xsd:element name="MAINT_CAMPUS_NAME" nillable="true" type="xsd:string"/>
+              <xsd:element name="PAMS_COURSE" nillable="true" type="xsd:string"/>
+              <xsd:element name="GRADUATE_APPRENTICE" nillable="true" type="xsd:string"/>
+              <xsd:element name="APPROVED" nillable="true" type="xsd:string"/>
+              <xsd:element name="MAX_DURATION" nillable="true" type="xsd:string"/>
+              <xsd:element name="OLD_MAX_DURATION" nillable="true" type="xsd:string"/>
+              <xsd:element name="SESSION_CODE" nillable="true" type="xsd:string"/>
+              <xsd:element name="CRSE_SESSION_ID" nillable="true" type="xsd:string"/>
+              <xsd:element name="STUDENT_LIST" nillable="true" type="xsd:string"/>
+              <xsd:element name="RUK" nillable="true" type="xsd:string"/>
+              <xsd:element name="CRSE_ID" nillable="true" type="xsd:string"/>
+              <xsd:element name="ORIG_MAX_DURATION" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="SessionDetails">
+            <xsd:sequence>
+              <xsd:element name="CRSE_YEAR_NO" nillable="true" type="xsd:string"/>
+              <xsd:element name="STUDY_ABROAD" nillable="true" type="xsd:string"/>
+              <xsd:element name="SLC_VAR_AMOUNT" nillable="true" type="xsd:string"/>
+              <xsd:element name="SLC_SANDWICH_AMOUNT" nillable="true" type="xsd:string"/>
+              <xsd:element name="VAR_AMOUNT" nillable="true" type="xsd:string"/>
+              <xsd:element name="SANDWICH_AMOUNT" nillable="true" type="xsd:string"/>
+              <xsd:element name="CUTOFF_TYPE" nillable="true" type="xsd:string"/>
+              <xsd:element name="CUTOFF_DATE" nillable="true" type="xsd:string"/>
+              <xsd:element name="DEFAULT_TERMS" nillable="true" type="xsd:string"/>
+              <xsd:element name="EU_FLAG" nillable="true" type="xsd:string"/>
+              <xsd:element name="HEI_CRSE_CODE" nillable="true" type="xsd:string"/>
+              <xsd:element name="STUDENTS" nillable="true" type="xsd:string"/>
+              <xsd:element name="CRSE_YEAR_ID" nillable="true" type="xsd:string"/>
+              <xsd:element name="OLD_VAR_AMOUNT" nillable="true" type="xsd:string"/>
+              <xsd:element name="OLD_SANDWICH_AMOUNT" nillable="true" type="xsd:string"/>
+              <xsd:element name="RUK_UG" nillable="true" type="xsd:string"/>
+              <xsd:element name="OLD_CUTOFF_TYPE" nillable="true" type="xsd:string"/>
+              <xsd:element name="OLD_CUTOFF_DATE" nillable="true" type="xsd:string"/>
+              <xsd:element name="DELETE_FLAG" nillable="true" type="xsd:string"/>
+              <xsd:element name="ADD_FLAG" nillable="true" type="xsd:string"/>
+              <xsd:element name="CHANGE_TYPE" nillable="true" type="xsd:string"/>
+              <xsd:element name="ORIG_HEI_CRSE_CODE" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="CourseTerms">
+            <xsd:sequence>
+              <xsd:element name="ROWNUM" nillable="true" type="xsd:string"/>
+              <xsd:element name="CRSE_YEAR_NO" nillable="true" type="xsd:string"/>
+              <xsd:element name="TERM_NO" nillable="true" type="xsd:string"/>
+              <xsd:element name="START_DATE" nillable="true" type="xsd:string"/>
+              <xsd:element name="END_DATE" nillable="true" type="xsd:string"/>
+              <xsd:element name="DAYS" nillable="true" type="xsd:string"/>
+              <xsd:element name="CRSE_YEAR_ID" nillable="true" type="xsd:string"/>
+              <xsd:element name="DELETE_FLAG" nillable="true" type="xsd:string"/>
+              <xsd:element name="OLD_START_DATE" nillable="true" type="xsd:string"/>
+              <xsd:element name="OLD_END_DATE" nillable="true" type="xsd:string"/>
+              <xsd:element name="OLD_DAYS" nillable="true" type="xsd:string"/>
+              <xsd:element name="ADD_FLAG" nillable="true" type="xsd:string"/>
+              <xsd:element name="CHANGE_TYPE" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="updateCourseResponse">
+            <xsd:sequence>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="updateCourse_WSD_PortType_updateCourseResponse">
+    <wsdl:part name="parameters" element="tns:updateCourseResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="updateCourse_WSD_PortType_updateCourse">
+    <wsdl:part name="parameters" element="tns:updateCourse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="updateCourse_WSD_PortType">
+    <wsdl:operation name="updateCourse">
+      <wsdl:input message="tns:updateCourse_WSD_PortType_updateCourse">
+    </wsdl:input>
+      <wsdl:output message="tns:updateCourse_WSD_PortType_updateCourseResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_UI_Maintenance_AuthoriseTermDates_Flow_updateCourse_WSD_Binder" type="tns:updateCourse_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="updateCourse">
+      <soap:operation soapAction="STEPS_UI_Maintenance_AuthoriseTermDates_Flow_updateCourse_WSD_Binder_updateCourse" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="STEPS_UI_Maintenance.AuthoriseTermDates.WSD.updateCourse_WSD">
+    <wsdl:port name="STEPS_UI_Maintenance_AuthoriseTermDates_Flow_updateCourse_WSD_Port" binding="tns:STEPS_UI_Maintenance_AuthoriseTermDates_Flow_updateCourse_WSD_Binder">
+      <soap:address location="http://s5957v:5555/ws/STEPS_UI_Maintenance.AuthoriseTermDates.WSD:updateCourse_WSD/STEPS_UI_Maintenance_AuthoriseTermDates_Flow_updateCourse_WSD_Port"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

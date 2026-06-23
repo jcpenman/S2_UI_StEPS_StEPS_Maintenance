@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions xmlns:tns="http://WMSTEPSIS/POC_UI_REPORT/PDF_SNAPSHOT_REPORT/WSD/getReportDestination_WSD" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" name="getReportDestination_WSD" targetNamespace="http://WMSTEPSIS/POC_UI_REPORT/PDF_SNAPSHOT_REPORT/WSD/getReportDestination_WSD">
+  <wsdl:types>
+    <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/POC_UI_REPORT/PDF_SNAPSHOT_REPORT/WSD/getReportDestination_WSD" targetNamespace="http://WMSTEPSIS/POC_UI_REPORT/PDF_SNAPSHOT_REPORT/WSD/getReportDestination_WSD">
+          <xsd:complexType name="getReportDestination">
+            <xsd:sequence>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="getReportDestinationResponse">
+            <xsd:sequence>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+              <xsd:element name="report_final_destination" nillable="true" type="xsd:string"/>
+              <xsd:element name="template_path" nillable="true" type="xsd:string"/>
+              <xsd:element name="report_destination_path" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        			<xsd:element name="getReportDestination" type="tns:getReportDestination"/>
+			<xsd:element name="getReportDestinationResponse" type="tns:getReportDestinationResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="getReportDestination_WSD_PortType_getReportDestination">
+    <wsdl:part name="parameters" element="tns:getReportDestination">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="getReportDestination_WSD_PortType_getReportDestinationResponse">
+    <wsdl:part name="parameters" element="tns:getReportDestinationResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="getReportDestination_WSD_PortType">
+    <wsdl:operation name="getReportDestination">
+      <wsdl:input message="tns:getReportDestination_WSD_PortType_getReportDestination">
+    </wsdl:input>
+      <wsdl:output message="tns:getReportDestination_WSD_PortType_getReportDestinationResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="POC_UI_REPORT_PDF_SNAPSHOT_REPORT_WSD_getReportDestination_WSD_Binder" type="tns:getReportDestination_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="getReportDestination">
+      <soap:operation soapAction="POC_UI_REPORT_PDF_SNAPSHOT_REPORT_WSD_getReportDestination_WSD_Binder_getReportDestination" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="getReportDestination_WSD">
+    <wsdl:port name="POC_UI_REPORT_PDF_SNAPSHOT_REPORT_WSD_getReportDestination_WSD_Port" binding="tns:POC_UI_REPORT_PDF_SNAPSHOT_REPORT_WSD_getReportDestination_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/POC_UI_REPORT.PDF_SNAPSHOT_REPORT.WSD:getReportDestination_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

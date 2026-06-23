@@ -1,0 +1,12 @@
+com.webmethods.caf
+com.webmethods.caf.is.wsclient.steps_ui_common.wsd.sharedmessaging.createerrortag_wsd
+com.webmethods.caf.is.wsclient.steps_ui_maintenance.nominee.wsd.checkduplicatenominee_wsd
+com.webmethods.caf.is.wsclient.steps_ui_maintenance.nominee.wsd.getnominee_wsd
+com.webmethods.caf.is.wsclient.steps_ui_maintenance.nominee.wsd.getnomineemenuinfo_wsd
+com.webmethods.caf.is.wsclient.steps_ui_maintenance.nominee.wsd.insertnominee_wsd
+com.webmethods.caf.is.wsclient.steps_ui_maintenance.nominee.wsd.searchnominee_wsd
+com.webmethods.caf.is.wsclient.steps_ui_maintenance.nominee.wsd.setnominee_wsd
+com.webmethods.caf.is.wsclient.steps_ui_maintenance.nominee.wsd.validatenominee_wsd
+com.webmethods.caf.is.wsclient.steps_ui_student.shared.wsd.addresslookupwrapper_wsd
+com.webmethods.caf.is.wsclient.steps_ui_student.shared.wsd.firstlineaddresswrapper_wsd
+com.webmethods.caf.maintainnominee

@@ -1,0 +1,1014 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<view>
+  <property name='pageManagedBean' value='Authorise_TermdateInstTermView' />
+  <property name='preferencesBean' value='Authorise_Termdate' />
+  <design-time-attribute name='portlet' value='Authorise_Termdate' />
+  <control component-type='com.webmethods.caf.faces.output.ErrorMessages' renderer-type='com.webmethods.caf.faces.output.ErrorMessages'>
+    <property name='id' value='messages' />
+  </control>
+  <control component-type='com.webmethods.caf.faces.command.CommandForm' renderer-type='com.webmethods.caf.faces.Form'>
+    <property name='defaultFocus' value='_first' />
+    <property name='id' value='instTermForm' />
+    <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+      <property name='id' value='blockPanel' />
+      <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+        <property name='id' value='instTermDetails' />
+        <property name='label' value='Institution Term Date Changes' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+          <property name='id' value='staticRow' />
+          <property name='width' value='100%' />
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='align' value='left' />
+            <property name='id' value='staticCell' />
+            <property name='width' value='35%' />
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine1' />
+              <property name='label' value='Select all rows displayed' />
+              <property name='rendered' value='#{Authorise_TermdateInstTermView.searchSelection.statusNew eq &apos;NEW&apos; and Authorise_TermdateInstTermView.searchSelection.statusAuthorised eq &apos;FALSE&apos; and Authorise_TermdateInstTermView.searchSelection.statusRejected eq &apos;FALSE&apos; and (securityRoles[&quot;STEPSTermDatesUnrestricted&quot;] or securityRoles[&quot;STEPSTermDatesEditAll&quot;] )}' />
+              <control component-type='com.webmethods.caf.faces.table.SelectAllVisibleRowsCheckbox' renderer-type='com.webmethods.caf.faces.table.SelectAllVisibleRowsCheckbox'>
+                <property name='for' value='instTermForm:asyncTable' />
+                <property name='id' value='selectAllVisibleRowsCheckbox' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.table.DataTotalSelected' renderer-type='com.webmethods.caf.faces.table.DataTotalSelected'>
+                <property name='for' value='instTermForm:asyncTable' />
+                <property name='id' value='dataTotalSelected' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+                <property name='action' value='#{Authorise_TermdateInstTermView.rejectButton_action}' signature='java.lang.String action()' />
+                <property name='id' value='rejectButton' />
+                <property name='value' value='Reject all rows selected' />
+              </control>
+            </control>
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.table.AsyncTable' renderer-type='com.webmethods.caf.faces.table.AsyncTable'>
+          <property name='footerClass' value='portlet-section-footer' />
+          <property name='headerClass' value='portlet-section-subheader' />
+          <property name='id' value='asyncTable' />
+          <property name='rowClasses' value='portlet-section-body,portlet-section-alternate' />
+          <property name='rows' value='10' />
+          <property name='selectedRowClass' value='portlet-section-selected' />
+          <property name='value' value='#{Authorise_TermdateInstTermView.instTermChangesListProvider}' />
+          <property name='var' value='instTermChangesList' />
+          <property name='width' value='100%' />
+          <facet name='footer'>
+            <control component-type='com.webmethods.caf.faces.table.PrevNext' renderer-type='com.webmethods.caf.faces.table.PrevNext'>
+              <property name='id' value='prevNext' />
+              <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+                <property name='id' value='blockPanel' />
+                <property name='style' value='text-align:center;' />
+                <control component-type='com.webmethods.caf.faces.table.DataTotal' renderer-type='com.webmethods.caf.faces.table.DataTotal'>
+                  <property name='id' value='dataTotal' />
+                </control>
+              </control>
+            </control>
+          </facet>
+          <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+            <property name='id' value='htmlTableColumn16' />
+            <property name='rendered' value='#{Authorise_TermdateInstTermView.searchSelection.statusNew eq &apos;NEW&apos; and Authorise_TermdateInstTermView.searchSelection.statusAuthorised eq &apos;FALSE&apos; and Authorise_TermdateInstTermView.searchSelection.statusRejected eq &apos;FALSE&apos;}' />
+            <control component-type='com.webmethods.caf.faces.table.SelectRowIndividualCheckbox' renderer-type='com.webmethods.caf.faces.table.SelectRowIndividualCheckbox'>
+              <property name='id' value='selectRowIndividualCheckbox' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+            <property name='id' value='htmlTableColumn' />
+            <property name='label' value='INST_TERM_CHANGE_ID' />
+            <property name='rendered' value='false' />
+            <property name='sort' value='#{instTermChangesList.INST_TERM_CHANGE_ID}' />
+            <facet name='header'>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                <property name='id' value='htmlOutputText1' />
+                <property name='raw' value='true' />
+                <property name='value' value='INST_TERM_CHANGE_ID' />
+              </control>
+            </facet>
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='id' value='htmlOutputText2' />
+              <property name='raw' value='true' />
+              <property name='value' value='#{instTermChangesList.INST_TERM_CHANGE_ID}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+            <property name='id' value='htmlTableColumn1' />
+            <property name='label' value='HEI_INST_CODE' />
+            <property name='sort' value='#{instTermChangesList.HEI_INST_CODE}' />
+            <facet name='header'>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                <property name='id' value='htmlOutputText3' />
+                <property name='raw' value='true' />
+                <property name='value' value='HEI INST CODE' />
+              </control>
+            </facet>
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='id' value='htmlOutputText4' />
+              <property name='raw' value='true' />
+              <property name='value' value='#{instTermChangesList.HEI_INST_CODE}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+            <property name='id' value='htmlTableColumn2' />
+            <property name='label' value='INST_CODE' />
+            <property name='sort' value='#{instTermChangesList.INST_CODE}' />
+            <facet name='header'>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                <property name='id' value='htmlOutputText5' />
+                <property name='raw' value='true' />
+                <property name='value' value='INST CODE' />
+              </control>
+            </facet>
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='id' value='htmlOutputText6' />
+              <property name='raw' value='true' />
+              <property name='value' value='#{instTermChangesList.INST_CODE}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+            <property name='id' value='htmlTableColumn17' />
+            <facet name='header'>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                <property name='id' value='htmlOutputText51' />
+                <property name='raw' value='true' />
+                <property name='value' value='INST NAME' />
+              </control>
+            </facet>
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='id' value='htmlOutputText61' />
+              <property name='raw' value='true' />
+              <property name='value' value='#{instTermChangesList.INST_NAME}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+            <property name='id' value='htmlTableColumn3' />
+            <property name='label' value='SESSION_CODE' />
+            <property name='sort' value='#{instTermChangesList.SESSION_CODE}' />
+            <facet name='header'>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                <property name='id' value='htmlOutputText7' />
+                <property name='raw' value='true' />
+                <property name='value' value='SESSION CODE' />
+              </control>
+            </facet>
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='id' value='htmlOutputText8' />
+              <property name='raw' value='true' />
+              <property name='value' value='#{instTermChangesList.SESSION_CODE}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+            <property name='id' value='htmlTableColumn4' />
+            <property name='label' value='TERM_NO' />
+            <property name='sort' value='#{instTermChangesList.TERM_NO}' />
+            <facet name='header'>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                <property name='id' value='htmlOutputText9' />
+                <property name='raw' value='true' />
+                <property name='value' value='TERM NO' />
+              </control>
+            </facet>
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='id' value='htmlOutputText10' />
+              <property name='raw' value='true' />
+              <property name='value' value='#{instTermChangesList.TERM_NO}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+            <property name='id' value='htmlTableColumn5' />
+            <property name='label' value='NEW_START_DATE' />
+            <property name='sort' value='#{instTermChangesList.NEW_START_DATE}' />
+            <facet name='header'>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                <property name='id' value='htmlOutputText11' />
+                <property name='raw' value='true' />
+                <property name='value' value='NEW START DATE' />
+              </control>
+            </facet>
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='id' value='htmlOutputText12' />
+              <property name='style' value='#{  &apos;U&apos; eq instTermChangesList.CHANGE_TYPE and instTermChangesList.NEW_START_DATE ne instTermChangesList.OLD_START_DATE ? &apos;color: blue&apos; : &apos;&apos;}' />
+              <property name='value' value='#{instTermChangesList.NEW_START_DATE}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+            <property name='id' value='htmlTableColumn6' />
+            <property name='label' value='NEW_END_DATE' />
+            <property name='sort' value='#{instTermChangesList.NEW_END_DATE}' />
+            <facet name='header'>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                <property name='id' value='htmlOutputText13' />
+                <property name='raw' value='true' />
+                <property name='value' value='NEW END DATE' />
+              </control>
+            </facet>
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='id' value='htmlOutputText14' />
+              <property name='style' value='#{  &apos;U&apos; eq instTermChangesList.CHANGE_TYPE and instTermChangesList.NEW_END_DATE ne instTermChangesList.OLD_END_DATE ? &apos;color: blue&apos; : &apos;&apos;}' />
+              <property name='value' value='#{instTermChangesList.NEW_END_DATE}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+            <property name='id' value='htmlTableColumn7' />
+            <property name='label' value='NEW_DAYS' />
+            <property name='sort' value='#{instTermChangesList.NEW_DAYS}' />
+            <facet name='header'>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                <property name='id' value='htmlOutputText15' />
+                <property name='raw' value='true' />
+                <property name='value' value='NEW DAYS' />
+              </control>
+            </facet>
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='id' value='htmlOutputText16' />
+              <property name='style' value='#{  &apos;U&apos; eq instTermChangesList.CHANGE_TYPE and instTermChangesList.NEW_DAYS ne instTermChangesList.OLD_DAYS ? &apos;color: blue&apos; : &apos;&apos;}' />
+              <property name='value' value='#{instTermChangesList.NEW_DAYS}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+            <property name='id' value='htmlTableColumn8' />
+            <property name='label' value='OLD_START_DATE' />
+            <property name='sort' value='#{instTermChangesList.OLD_START_DATE}' />
+            <facet name='header'>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                <property name='id' value='htmlOutputText17' />
+                <property name='raw' value='true' />
+                <property name='value' value='OLD START DATE' />
+              </control>
+            </facet>
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='id' value='htmlOutputText18' />
+              <property name='style' value='#{  &apos;U&apos; eq instTermChangesList.CHANGE_TYPE and instTermChangesList.NEW_START_DATE ne instTermChangesList.OLD_START_DATE ? &apos;color: blue&apos; : &apos;&apos;}' />
+              <property name='value' value='#{instTermChangesList.OLD_START_DATE}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+            <property name='id' value='htmlTableColumn9' />
+            <property name='label' value='OLD_END_DATE' />
+            <property name='sort' value='#{instTermChangesList.OLD_END_DATE}' />
+            <facet name='header'>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                <property name='id' value='htmlOutputText19' />
+                <property name='raw' value='true' />
+                <property name='value' value='OLD END DATE' />
+              </control>
+            </facet>
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='id' value='htmlOutputText20' />
+              <property name='style' value='#{  &apos;U&apos; eq instTermChangesList.CHANGE_TYPE and instTermChangesList.NEW_END_DATE ne instTermChangesList.OLD_END_DATE ? &apos;color: blue&apos; : &apos;&apos;}' />
+              <property name='value' value='#{instTermChangesList.OLD_END_DATE}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+            <property name='id' value='htmlTableColumn10' />
+            <property name='label' value='OLD_DAYS' />
+            <property name='sort' value='#{instTermChangesList.OLD_DAYS}' />
+            <facet name='header'>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                <property name='id' value='htmlOutputText21' />
+                <property name='raw' value='true' />
+                <property name='value' value='OLD DAYS' />
+              </control>
+            </facet>
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='id' value='htmlOutputText22' />
+              <property name='style' value='#{  &apos;U&apos; eq instTermChangesList.CHANGE_TYPE and instTermChangesList.NEW_DAYS ne instTermChangesList.OLD_DAYS ? &apos;color: blue&apos; : &apos;&apos;}' />
+              <property name='value' value='#{instTermChangesList.OLD_DAYS}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+            <property name='id' value='htmlTableColumn11' />
+            <property name='label' value='CREATED_BY' />
+            <property name='sort' value='#{instTermChangesList.CREATED_BY}' />
+            <facet name='header'>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                <property name='id' value='htmlOutputText23' />
+                <property name='raw' value='true' />
+                <property name='value' value='CREATED BY' />
+              </control>
+            </facet>
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='id' value='htmlOutputText24' />
+              <property name='raw' value='true' />
+              <property name='value' value='#{instTermChangesList.CREATED_BY}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+            <property name='id' value='htmlTableColumn12' />
+            <property name='label' value='CREATED_DATE' />
+            <property name='sort' value='#{instTermChangesList.CREATED_DATE}' />
+            <facet name='header'>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                <property name='id' value='htmlOutputText25' />
+                <property name='raw' value='true' />
+                <property name='value' value='CREATED DATE' />
+              </control>
+            </facet>
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='id' value='htmlOutputText26' />
+              <property name='raw' value='true' />
+              <property name='value' value='#{instTermChangesList.CREATED_DATE}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+            <property name='id' value='htmlTableColumn13' />
+            <property name='label' value='STATUS' />
+            <property name='sort' value='#{instTermChangesList.STATUS}' />
+            <facet name='header'>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                <property name='id' value='htmlOutputText27' />
+                <property name='raw' value='true' />
+                <property name='value' value='STATUS' />
+              </control>
+            </facet>
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='id' value='htmlOutputText28' />
+              <property name='raw' value='true' />
+              <property name='value' value='#{&apos;NEW&apos; eq instTermChangesList.STATUS ? &apos;AWAITING AUTHORISATION&apos; : instTermChangesList.STATUS}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+            <property name='id' value='htmlTableColumn131' />
+            <property name='label' value='STATUS' />
+            <property name='sort' value='#{instTermChangesList.STATUS}' />
+            <facet name='header'>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                <property name='id' value='htmlOutputText271' />
+                <property name='raw' value='true' />
+                <property name='value' value='CHANGE TYPE' />
+              </control>
+            </facet>
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='id' value='htmlOutputText281' />
+              <property name='raw' value='true' />
+              <property name='value' value='#{instTermChangesList.CHANGE_TYPE}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+            <property name='id' value='htmlTableColumn14' />
+            <property name='label' value='STATUS_BY' />
+            <property name='sort' value='#{instTermChangesList.STATUS_BY}' />
+            <facet name='header'>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                <property name='id' value='htmlOutputText29' />
+                <property name='raw' value='true' />
+                <property name='value' value='STATUS BY' />
+              </control>
+            </facet>
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='id' value='htmlOutputText30' />
+              <property name='raw' value='true' />
+              <property name='value' value='#{instTermChangesList.STATUS_BY}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+            <property name='id' value='htmlTableColumn15' />
+            <property name='label' value='STUDENTS' />
+            <property name='sort' value='#{instTermChangesList.STUDENTS}' />
+            <facet name='header'>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                <property name='id' value='htmlOutputText31' />
+                <property name='raw' value='true' />
+                <property name='value' value='STUDENTS' />
+              </control>
+            </facet>
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='id' value='htmlOutputText32' />
+              <property name='raw' value='true' />
+              <property name='value' value='#{instTermChangesList.STUDENTS}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+            <property name='id' value='htmlTableColumn18' />
+            <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+              <property name='action' value='#{Authorise_TermdateInstTermView.viewInstTermsInfo_action}' signature='java.lang.String action()' />
+              <property name='id' value='viewInstTermsInfo' />
+              <property name='onclick' value='var overrideWarnings = CAF.model(&quot;#{activePageBean.clientIds[&quot;overrideWarningsCheckbox&quot;]}&quot;);&#13;&#10;overrideWarnings.setValue(false);&#13;&#10;document.body.scrollTop = 0;&#13;&#10;document.documentElement.scrollTop = 0;' />
+              <property name='refresh' value='instTermForm:viewInstTermsDialog' />
+              <property name='rendered' value='#{instTermChangesList.STATUS eq &apos;NEW&apos; and (securityRoles[&quot;STEPSTermDatesUnrestricted&quot;] or securityRoles[&quot;STEPSTermDatesEditAll&quot;] )}' />
+              <property name='toggle' value='instTermForm:viewInstTermsDialog' />
+              <property name='value' value='Edit' />
+              <control component-type='javax.faces.Parameter' renderer-type=''>
+                <property name='name' value='instTermChangeId' />
+                <property name='value' value='#{instTermChangesList.INST_TERM_CHANGE_ID}' />
+              </control>
+              <control component-type='javax.faces.Parameter' renderer-type=''>
+                <property name='name' value='instCode' />
+                <property name='value' value='#{instTermChangesList.INST_CODE}' />
+              </control>
+              <control component-type='javax.faces.Parameter' renderer-type=''>
+                <property name='name' value='instName' />
+                <property name='value' value='#{instTermChangesList.INST_NAME}' />
+              </control>
+              <control component-type='javax.faces.Parameter' renderer-type=''>
+                <property name='name' value='sessionCode' />
+                <property name='value' value='#{instTermChangesList.SESSION_CODE}' />
+              </control>
+              <control component-type='javax.faces.Parameter' renderer-type=''>
+                <property name='name' value='studentList' />
+                <property name='value' value='#{instTermChangesList.STUDENT_LIST}' />
+              </control>
+              <control component-type='javax.faces.Parameter' renderer-type=''>
+                <property name='name' value='students' />
+                <property name='value' value='#{instTermChangesList.STUDENTS}' />
+              </control>
+              <control component-type='javax.faces.Parameter' renderer-type=''>
+                <property name='name' value='queryChange' />
+                <property name='value' value='N' />
+              </control>
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+            <property name='id' value='htmlTableColumn151' />
+            <property name='label' value='STUDENTS' />
+            <property name='rendered' value='false' />
+            <property name='sort' value='#{instTermChangesList.STUDENTS}' />
+            <facet name='header'>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                <property name='id' value='htmlOutputText311' />
+                <property name='raw' value='true' />
+                <property name='value' value='STUDENT_LIST' />
+              </control>
+            </facet>
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='id' value='htmlOutputText321' />
+              <property name='raw' value='true' />
+              <property name='value' value='#{instTermChangesList.STUDENT_LIST}' />
+            </control>
+          </control>
+        </control>
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.output.HorizontalRule' renderer-type='com.webmethods.caf.faces.output.HorizontalRule'>
+      <property name='id' value='horizontalRule111' />
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.ModalDialog' renderer-type='com.webmethods.caf.faces.panel.ModalDialog'>
+      <design-time-attribute name='rolledUp' value='false' />
+      <property name='id' value='viewInstTermsDialog' />
+      <property name='isMoveable' value='true' />
+      <property name='progressFlashOnComplete' value='false' />
+      <property name='width' value='50%' />
+      <facet name='title'>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+          <property name='id' value='htmlOutputText1' />
+          <property name='raw' value='true' />
+          <property name='value' value='Maintain Institution Terms' />
+        </control>
+      </facet>
+      <facet name='submit'>
+        <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+          <property name='action' value='#{Authorise_TermdateInstTermView.applyInstTermChanges_action}' signature='java.lang.String action()' />
+          <property name='disabled' value='#{Authorise_TermdateInstTermView.courseLocked eq &quot;N&quot; and Authorise_TermdateInstTermView.currentInstitutionProvider.instCode ne null}' />
+          <property name='id' value='applyInstTermChanges' />
+          <property name='refresh' value='instTermForm:viewInstTermsDialog' />
+          <property name='toggle' value='_none' />
+          <property name='value' value='Apply' />
+          <control component-type='javax.faces.Parameter' renderer-type=''>
+            <property name='name' value='queryChange' />
+            <property name='value' value='N' />
+          </control>
+        </control>
+      </facet>
+      <facet name='cancel'>
+        <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+          <property name='action' value='#{Authorise_TermdateInstTermView.cancelInstTermbutton_action}' signature='java.lang.String action()' />
+          <property name='id' value='cancelInstTermbutton' />
+          <property name='onclick' value='var overrideWarnings = CAF.model(&quot;#{activePageBean.clientIds[&quot;overrideWarningsCheckbox&quot;]}&quot;);&#13;&#10;&#13;&#10;overrideWarnings.setValue(false);' />
+          <property name='refresh' value='_none' />
+          <property name='title' value='Unlock and close Institution Terms screen' />
+          <property name='toggle' value='instTermForm:viewInstTermsDialog' />
+          <property name='value' value='Cancel' />
+          <control component-type='javax.faces.Parameter' renderer-type=''>
+            <property name='name' value='queryChange' />
+            <property name='value' value='N' />
+          </control>
+        </control>
+      </facet>
+      <facet name='other'>
+        <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+          <property name='action' value='#{Authorise_TermdateInstTermView.authButton_action}' signature='java.lang.String action()' />
+          <property name='disabled' value='#{Authorise_TermdateInstTermView.changeCommited ne &apos;Y&apos;}' />
+          <property name='id' value='authButton' />
+          <property name='onclick' value='var overrideWarnings = CAF.model(&quot;#{activePageBean.clientIds[&quot;overrideWarningsCheckbox&quot;]}&quot;);&#13;&#10;&#13;&#10;overrideWarnings.setValue(false);' />
+          <property name='refresh' value='instTermForm:instTermDetails' />
+          <property name='title' value='Unlock and Authorise Change' />
+          <property name='toggle' value='instTermForm:viewInstTermsDialog' />
+          <property name='value' value='Authorise Change' />
+        </control>
+      </facet>
+      <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+        <property name='id' value='propertyGroup31' />
+        <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertySubGroup'>
+          <design-time-attribute name='rolledUp' value='false' />
+          <property name='id' value='propertySubGroup7' />
+          <property name='label' value='Institution Details' />
+          <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+            <property name='id' value='staticRow5' />
+            <property name='width' value='100%' />
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='align' value='left' />
+              <property name='id' value='staticCell16' />
+              <property name='width' value='30%' />
+              <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+                <property name='id' value='blockPanel7' />
+                <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                  <property name='id' value='propertyLine51' />
+                  <property name='label' value='     Inst Code' />
+                  <property name='propertyLineOverflow' value='manual' />
+                  <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+                    <property name='disabled' value='true' />
+                    <property name='id' value='htmlInputText142' />
+                    <property name='value' value='#{Authorise_TermdateInstTermView.currentInstitutionProvider.instCode}' />
+                    <property name='width' value='input6' />
+                  </control>
+                </control>
+                <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                  <property name='id' value='propertyLine5111' />
+                  <property name='label' value='Session' />
+                  <property name='propertyLineOverflow' value='manual' />
+                  <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+                    <property name='disabled' value='true' />
+                    <property name='id' value='htmlInputText143111' />
+                    <property name='value' value='#{Authorise_TermdateInstTermView.currentInstitutionProvider.sessionCode}' />
+                    <property name='width' value='input6' />
+                  </control>
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='align' value='left' />
+              <property name='id' value='staticCell17' />
+              <property name='width' value='70%' />
+              <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+                <property name='id' value='blockPanel8' />
+                <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                  <property name='id' value='propertyLine61' />
+                  <property name='label' value='Inst Name' />
+                  <property name='rendered' value='#{Authorise_TermdateInstTermView.currentInstitutionProvider.studentList ne null}' />
+                  <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+                    <property name='disabled' value='true' />
+                    <property name='id' value='htmlInputText143' />
+                    <property name='value' value='#{Authorise_TermdateInstTermView.currentInstitutionProvider.instName}' />
+                    <property name='width' value='input40' />
+                  </control>
+                </control>
+                <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                  <property name='id' value='propertyLine611' />
+                  <property name='label' value='Students' />
+                  <property name='rendered' value='#{Authorise_TermdateInstTermView.currentInstitutionProvider.studentList ne null}' />
+                  <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+                    <property name='disabled' value='true' />
+                    <property name='id' value='htmlInputText1431' />
+                    <property name='value' value='#{Authorise_TermdateInstTermView.currentInstitutionProvider.students}' />
+                    <property name='width' value='input6' />
+                  </control>
+                </control>
+                <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                  <property name='id' value='propertyLine' />
+                  <property name='label' value='Students' />
+                  <control component-type='com.webmethods.caf.faces.standard.HtmlInputTextarea' renderer-type='com.webmethods.caf.faces.Textarea'>
+                    <property name='id' value='htmlInputTextarea' />
+                    <property name='rows' value='5' />
+                    <property name='value' value='#{Authorise_TermdateInstTermView.currentInstitutionProvider.studentList}' />
+                    <property name='width' value='input20' />
+                  </control>
+                </control>
+              </control>
+            </control>
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertySubGroup'>
+          <property name='id' value='instTermpropertySubGroup' />
+          <property name='label' value='Institution Term Dates' />
+          <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+            <property name='id' value='staticRow2' />
+            <property name='width' value='100%' />
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='id' value='staticCell7' />
+              <property name='width' value='25%' />
+              <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+                <property name='id' value='blockPanel212' />
+                <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                  <property name='id' value='propertyLine222' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+                <property name='action' value='#{Authorise_TermdateInstTermView.addInstTermbutton_action}' signature='java.lang.String action()' />
+                <property name='id' value='addInstTermbutton' />
+                <property name='refresh' value='instTermForm:instTermpropertySubGroup' />
+                <property name='toggle' value='_none' />
+                <property name='value' value='Add Institution Term' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='id' value='staticCell11' />
+              <property name='width' value='73%' />
+              <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+                <property name='id' value='instTermBlockPanel1' />
+                <control component-type='com.webmethods.caf.faces.table.AsyncTable' renderer-type='com.webmethods.caf.faces.table.AsyncTable'>
+                  <property name='footerClass' value='portlet-section-footer' />
+                  <property name='headerClass' value='portlet-section-subheader' />
+                  <property name='id' value='instTermsTable' />
+                  <property name='rowClasses' value='portlet-section-body,portlet-section-alternate' />
+                  <property name='rows' value='10' />
+                  <property name='selectedRowClass' value='portlet-section-selected' />
+                  <property name='value' value='#{Authorise_TermdateInstTermView.instTermDetailsListProvider}' />
+                  <property name='var' value='instTermDetailsList' />
+                  <property name='width' value='100%' />
+                  <facet name='footer'>
+                    <control component-type='com.webmethods.caf.faces.table.PrevNext' renderer-type='com.webmethods.caf.faces.table.PrevNext'>
+                      <property name='id' value='prevNext' />
+                      <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+                        <property name='id' value='blockPanel' />
+                        <property name='style' value='text-align:center;' />
+                        <control component-type='com.webmethods.caf.faces.table.DataTotal' renderer-type='com.webmethods.caf.faces.table.DataTotal'>
+                          <property name='id' value='dataTotal' />
+                        </control>
+                      </control>
+                    </control>
+                  </facet>
+                  <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+                    <property name='id' value='htmlTableColumn' />
+                    <property name='label' value='ROWNUM' />
+                    <property name='rendered' value='false' />
+                    <property name='sort' value='#{instTermDetailsList.ROWNUM}' />
+                    <facet name='header'>
+                      <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                        <property name='id' value='htmlOutputText1' />
+                        <property name='raw' value='true' />
+                        <property name='value' value='ROWNUM' />
+                      </control>
+                    </facet>
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                      <property name='id' value='htmlOutputText2' />
+                      <property name='raw' value='true' />
+                      <property name='value' value='#{instTermDetailsList.ROWNUM}' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+                    <property name='id' value='htmlTableColumn1' />
+                    <property name='label' value='INST_CODE' />
+                    <property name='rendered' value='false' />
+                    <property name='sort' value='#{instTermDetailsList.INST_CODE}' />
+                    <facet name='header'>
+                      <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                        <property name='id' value='htmlOutputText3' />
+                        <property name='raw' value='true' />
+                        <property name='value' value='INST_CODE' />
+                      </control>
+                    </facet>
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                      <property name='id' value='htmlOutputText4' />
+                      <property name='raw' value='true' />
+                      <property name='value' value='#{instTermDetailsList.INST_CODE}' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+                    <property name='id' value='htmlTableColumn2' />
+                    <property name='label' value='SESSION_CODE' />
+                    <property name='rendered' value='false' />
+                    <property name='sort' value='#{instTermDetailsList.SESSION_CODE}' />
+                    <facet name='header'>
+                      <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                        <property name='id' value='htmlOutputText5' />
+                        <property name='raw' value='true' />
+                        <property name='value' value='SESSION_CODE' />
+                      </control>
+                    </facet>
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                      <property name='id' value='htmlOutputText6' />
+                      <property name='raw' value='true' />
+                      <property name='value' value='#{instTermDetailsList.SESSION_CODE}' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+                    <property name='id' value='htmlTableColumn3' />
+                    <property name='label' value='TERM_NO' />
+                    <facet name='header'>
+                      <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                        <property name='id' value='htmlOutputText7' />
+                        <property name='raw' value='true' />
+                        <property name='value' value='TERM' />
+                      </control>
+                    </facet>
+                    <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+                      <property name='disabled' value='#{instTermDetailsList.ADD_FLAG eq null }' />
+                      <property name='id' value='htmlInputText' />
+                      <property name='style' value='#{instTermDetailsList.CHANGE_TYPE eq &quot;I&quot;  ? &apos;color: blue &apos; :  instTermDetailsList.CHANGE_TYPE eq &quot;D&quot; ?  &apos;color: red &apos; : &apos;&apos; };' />
+                      <property name='title' value='#{(instTermDetailsList.CHANGE_TYPE eq &quot;D&quot;)  ? &apos;Row deleted&apos; :  &apos;&apos;}' />
+                      <property name='value' value='#{instTermDetailsList.TERM_NO}' />
+                      <property name='width' value='input4' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+                    <property name='id' value='htmlTableColumn4' />
+                    <property name='label' value='NEW_START_DATE' />
+                    <facet name='header'>
+                      <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                        <property name='id' value='htmlOutputText9' />
+                        <property name='raw' value='true' />
+                        <property name='value' value='START DATE' />
+                      </control>
+                    </facet>
+                    <control component-type='com.webmethods.caf.faces.input.DateInput' renderer-type='com.webmethods.caf.faces.input.DateInput'>
+                      <property name='id' value='dateInput' />
+                      <property name='showTime' value='false' />
+                      <property name='showTimezone' value='false' />
+                      <property name='style' value='#{instTermDetailsList.CHANGE_TYPE eq &quot;I&quot;  ? &apos;color: blue &apos; :  instTermDetailsList.CHANGE_TYPE eq &quot;D&quot; ?  &apos;color: red &apos; :   instTermDetailsList.CHANGE_TYPE eq &quot;U&quot;  and instTermDetailsList.NEW_START_DATE ne instTermDetailsList.OLD_START_DATE ? &apos;color: blue &apos; : &apos;&apos;}' />
+                      <property name='title' value='#{(instTermDetailsList.CHANGE_TYPE eq &quot;U&quot;  and instTermDetailsList.NEW_START_DATE ne instTermDetailsList.OLD_START_DATE)  ? &apos;old value: &apos; :&apos;&apos;}#{(instTermDetailsList.CHANGE_TYPE eq &quot;U&quot;  and instTermDetailsList.NEW_START_DATE ne instTermDetailsList.OLD_START_DATE )  ? instTermDetailsList.OLD_START_DATE :&apos;&apos;}#{(instTermDetailsList.CHANGE_TYPE eq &quot;D&quot;)  ? &apos;Row deleted&apos; :&apos;&apos;}' />
+                      <property name='value' value='#{instTermDetailsList.NEW_START_DATE}' />
+                      <property name='valuePattern' value='dd/MM/yyyy' />
+                      <property name='width' value='input6' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+                    <property name='id' value='htmlTableColumn5' />
+                    <property name='label' value='NEW_END_DATE' />
+                    <facet name='header'>
+                      <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                        <property name='id' value='htmlOutputText11' />
+                        <property name='raw' value='true' />
+                        <property name='value' value='END DATE' />
+                      </control>
+                    </facet>
+                    <control component-type='com.webmethods.caf.faces.input.DateInput' renderer-type='com.webmethods.caf.faces.input.DateInput'>
+                      <property name='id' value='dateInput1' />
+                      <property name='showTime' value='false' />
+                      <property name='showTimezone' value='false' />
+                      <property name='style' value='#{instTermDetailsList.CHANGE_TYPE eq &quot;I&quot;  ? &apos;color: blue &apos; :  instTermDetailsList.CHANGE_TYPE eq &quot;D&quot; ?  &apos;color: red &apos; :   instTermDetailsList.CHANGE_TYPE eq &quot;U&quot;  and instTermDetailsList.NEW_END_DATE ne instTermDetailsList.OLD_END_DATE ? &apos;color: blue &apos; : &apos;&apos;}' />
+                      <property name='title' value='#{(instTermDetailsList.CHANGE_TYPE eq &quot;U&quot;  and instTermDetailsList.NEW_END_DATE ne instTermDetailsList.OLD_END_DATE)  ? &apos;old value: &apos; :&apos;&apos;}#{(instTermDetailsList.CHANGE_TYPE eq &quot;U&quot;  and instTermDetailsList.NEW_END_DATE ne instTermDetailsList.OLD_END_DATE )  ? instTermDetailsList.OLD_END_DATE :&apos;&apos;}#{(instTermDetailsList.CHANGE_TYPE eq &quot;D&quot;)  ? &apos;Row deleted&apos; :&apos;&apos;}' />
+                      <property name='value' value='#{instTermDetailsList.NEW_END_DATE}' />
+                      <property name='valuePattern' value='dd/MM/yyyy' />
+                      <property name='width' value='input6' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+                    <property name='id' value='htmlTableColumn6' />
+                    <property name='label' value='NEW_DAYS' />
+                    <facet name='header'>
+                      <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                        <property name='id' value='htmlOutputText13' />
+                        <property name='raw' value='true' />
+                        <property name='value' value='DAYS' />
+                      </control>
+                    </facet>
+                    <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+                      <property name='disabled' value='true' />
+                      <property name='id' value='htmlInputText2' />
+                      <property name='style' value='#{instTermDetailsList.CHANGE_TYPE eq &quot;I&quot;  ? &apos;color: blue &apos; :  instTermDetailsList.CHANGE_TYPE eq &quot;D&quot; ?  &apos;color: red &apos; :   instTermDetailsList.CHANGE_TYPE eq &quot;U&quot;  and instTermDetailsList.NEW_DAYS ne instTermDetailsList.OLD_DAYS ? &apos;color: blue &apos; : &apos;&apos; };' />
+                      <property name='title' value='#{(instTermDetailsList.CHANGE_TYPE eq &quot;U&quot;  and instTermDetailsList.NEW_DAYS ne instTermDetailsList.OLD_DAYS)  ? &apos;old value: &apos; :  &apos;&apos; }#{(instTermDetailsList.CHANGE_TYPE eq &quot;U&quot;  and instTermDetailsList.NEW_DAYS ne instTermDetailsList.OLD_DAYS )  ? instTermDetailsList.OLD_DAYS :  &apos;&apos; }#{(instTermDetailsList.CHANGE_TYPE eq &quot;D&quot;)  ? &apos;Row deleted&apos; :  &apos;&apos;}' />
+                      <property name='value' value='#{instTermDetailsList.NEW_DAYS}' />
+                      <property name='width' value='input4' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+                    <property name='id' value='htmlTableColumn7' />
+                    <property name='label' value='OLD_START_DATE' />
+                    <property name='rendered' value='false' />
+                    <property name='sort' value='#{instTermDetailsList.OLD_START_DATE}' />
+                    <facet name='header'>
+                      <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                        <property name='id' value='htmlOutputText15' />
+                        <property name='raw' value='true' />
+                        <property name='value' value='OLD_START_DATE' />
+                      </control>
+                    </facet>
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                      <property name='id' value='htmlOutputText16' />
+                      <property name='raw' value='true' />
+                      <property name='value' value='#{instTermDetailsList.OLD_START_DATE}' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+                    <property name='id' value='htmlTableColumn8' />
+                    <property name='label' value='OLD_END_DATE' />
+                    <property name='rendered' value='false' />
+                    <property name='sort' value='#{instTermDetailsList.OLD_END_DATE}' />
+                    <facet name='header'>
+                      <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                        <property name='id' value='htmlOutputText17' />
+                        <property name='raw' value='true' />
+                        <property name='value' value='OLD_END_DATE' />
+                      </control>
+                    </facet>
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                      <property name='id' value='htmlOutputText18' />
+                      <property name='raw' value='true' />
+                      <property name='value' value='#{instTermDetailsList.OLD_END_DATE}' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+                    <property name='id' value='htmlTableColumn9' />
+                    <property name='label' value='OLD_DAYS' />
+                    <property name='rendered' value='false' />
+                    <property name='sort' value='#{instTermDetailsList.OLD_DAYS}' />
+                    <facet name='header'>
+                      <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                        <property name='id' value='htmlOutputText19' />
+                        <property name='raw' value='true' />
+                        <property name='value' value='OLD_DAYS' />
+                      </control>
+                    </facet>
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                      <property name='id' value='htmlOutputText20' />
+                      <property name='raw' value='true' />
+                      <property name='value' value='#{instTermDetailsList.OLD_DAYS}' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+                    <property name='id' value='htmlTableColumn10' />
+                    <property name='label' value='CHANGE_TYPE' />
+                    <property name='rendered' value='false' />
+                    <property name='sort' value='#{instTermDetailsList.CHANGE_TYPE}' />
+                    <facet name='header'>
+                      <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                        <property name='id' value='htmlOutputText21' />
+                        <property name='raw' value='true' />
+                        <property name='value' value='CHANGE_TYPE' />
+                      </control>
+                    </facet>
+                    <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                      <property name='id' value='htmlOutputText22' />
+                      <property name='raw' value='true' />
+                      <property name='value' value='#{instTermDetailsList.CHANGE_TYPE}' />
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+                    <property name='id' value='htmlTableColumn61' />
+                    <property name='label' value='CRSE_YEAR_ID' />
+                    <property name='width' value='82px' />
+                    <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+                      <property name='action' value='#{Authorise_TermdateInstTermView.deleteInstTermbutton_action}' signature='java.lang.String action()' />
+                      <property name='disabled' value='#{Authorise_TermdateInstTermView.currentInstitutionProvider.students gt 0}' />
+                      <property name='id' value='deleteInstTermbutton' />
+                      <property name='refresh' value='instTermForm:instTermpropertySubGroup' />
+                      <property name='toggle' value='_none' />
+                      <property name='value' value='Delete' />
+                      <control component-type='javax.faces.Parameter' renderer-type=''>
+                        <property name='name' value='TermNo' />
+                        <property name='value' value='#{instTermDetailsList.TERM_NO}' />
+                      </control>
+                    </control>
+                  </control>
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='id' value='staticCell21' />
+              <property name='width' value='2%' />
+              <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+                <property name='id' value='blockPanel4' />
+                <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                  <property name='id' value='propertyLine31' />
+                </control>
+              </control>
+            </control>
+          </control>
+        </control>
+      </control>
+      <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+        <property name='id' value='lockBlockPanel' />
+        <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+          <property name='id' value='script11' />
+          <property name='rendered' value='#{Authorise_TermdateCoursesView.authoriseTransation.isValid==false}' />
+          <property name='value' value='if(CAF.model(&quot;#{activePageBean.clientIds[&apos;validationBlockPanel&apos;]}&quot;)!=null) {&#13;&#10;&#9;CAF.model(&quot;#{activePageBean.clientIds[&apos;validationBlockPanel&apos;]}&quot;).refresh();&#13;&#10;} &#13;&#10;&#13;&#10;if(CAF.model(&quot;#{activePageBean.clientIds[&apos;validationModal&apos;]}&quot;)!=null) {&#13;&#10;&#9;CAF.model(&quot;#{activePageBean.clientIds[&apos;validationModal&apos;]}&quot;).show();&#13;&#10;} &#13;&#10;' />
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+          <property name='id' value='staticRow1' />
+          <property name='width' value='100%' />
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='id' value='staticCell1' />
+            <property name='width' value='5%' />
+            <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+              <property name='id' value='blockPanel41' />
+              <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                <property name='id' value='propertyLine311' />
+              </control>
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='align' value='left' />
+            <property name='id' value='staticCell2' />
+            <property name='width' value='75%' />
+            <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+              <property name='id' value='blockPanel411' />
+              <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                <property name='id' value='propertyLine312' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                  <property name='id' value='htmlOutputText' />
+                  <property name='style' value='color: purple; font-size: 12px;font-weight:bold;' />
+                  <property name='value' value='#{Authorise_TermdateInstTermView.courseLockMessage}' />
+                </control>
+              </control>
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='align' value='right' />
+            <property name='id' value='staticCell3' />
+            <property name='width' value='20%' />
+            <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+              <property name='action' value='#{Authorise_TermdateInstTermView.lockButton_action}' signature='java.lang.String action()' />
+              <property name='id' value='lockButton' />
+              <property name='refresh' value='instTermForm:lockBlockPanel,instTermForm:applyInstTermChanges' />
+              <property name='rendered' value='#{Authorise_TermdateInstTermView.courseLocked eq &quot;N&quot;  and Authorise_TermdateInstTermView.currentInstitutionProvider.instCode ne null and Authorise_TermdateInstTermView.courseLockedByAnother eq &quot;N&quot;}' />
+              <property name='toggle' value='_none' />
+              <property name='value' value='Lock Institution' />
+              <control component-type='javax.faces.Parameter' renderer-type=''>
+                <property name='name' value='lockCrseId' />
+                <property name='value' value='#{Authorise_TermdateTermsView.courseDetailsProvider1.CRSE_ID}' />
+              </control>
+              <control component-type='javax.faces.Parameter' renderer-type=''>
+                <property name='name' value='queryChange' />
+                <property name='value' value='N' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+              <property name='action' value='#{Authorise_TermdateInstTermView.unLockButton_action}' signature='java.lang.String action()' />
+              <property name='id' value='unLockButton' />
+              <property name='refresh' value='instTermForm:lockBlockPanel,instTermForm:applyInstTermChanges' />
+              <property name='rendered' value='#{(Authorise_TermdateInstTermView.courseLocked eq &quot;Y&quot;  and Authorise_TermdateInstTermView.currentInstitutionProvider.instCode ne null and Authorise_TermdateInstTermView.courseLockedByAnother eq &quot;N&quot;) or (Authorise_TermdateInstTermView.courseLocked eq &quot;N&quot;  and Authorise_TermdateInstTermView.currentInstitutionProvider.instCode ne null and Authorise_TermdateInstTermView.courseLockedByAnother eq &quot;Y&quot; and securityRoles[&quot;STEPSTermDatesEditAll&quot;])}' />
+              <property name='toggle' value='_none' />
+              <property name='value' value='Unlock Institution' />
+              <control component-type='javax.faces.Parameter' renderer-type=''>
+                <property name='name' value='lockCrseId' />
+                <property name='value' value='#{Authorise_TermdateTermsView.courseDetailsProvider1.CRSE_ID}' />
+              </control>
+              <control component-type='javax.faces.Parameter' renderer-type=''>
+                <property name='name' value='queryChange' />
+                <property name='value' value='N' />
+              </control>
+            </control>
+          </control>
+        </control>
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.ModalDialog' renderer-type='com.webmethods.caf.faces.panel.ModalDialog'>
+      <design-time-attribute name='rolledUp' value='false' />
+      <property name='id' value='validationModal' />
+      <facet name='title'>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+          <property name='id' value='htmlOutputText11' />
+          <property name='raw' value='true' />
+          <property name='value' value='Validation Messages' />
+        </control>
+      </facet>
+      <facet name='submit'>
+        <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+          <property name='action' value='#{Authorise_TermdateInstTermView.clearValidation_action}' signature='java.lang.String action()' />
+          <property name='id' value='clearValidation' />
+          <property name='refresh' value='_none' />
+          <property name='toggle' value='instTermForm:validationModal' />
+          <property name='value' value='OK' />
+        </control>
+      </facet>
+      <facet name='other'>
+        <control component-type='javax.faces.HtmlSelectBooleanCheckbox' renderer-type='com.webmethods.caf.faces.Checkbox'>
+          <property name='id' value='overrideWarningsCheckbox' />
+          <property name='label' value='Override Warnings' />
+          <property name='selected' value='#{Authorise_TermdateInstTermView.overrideWarnings}' />
+          <property name='value' value='#{Authorise_TermdateInstTermView.overrideWarnings}' />
+        </control>
+      </facet>
+      <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+        <property name='id' value='validationBlockPanel' />
+        <control component-type='com.webmethods.caf.faces.table.AsyncTable' renderer-type='com.webmethods.caf.faces.table.AsyncTable'>
+          <property name='footerClass' value='portlet-section-footer' />
+          <property name='headerClass' value='portlet-section-subheader' />
+          <property name='id' value='asyncTable4' />
+          <property name='rowClasses' value='portlet-section-body,portlet-section-alternate' />
+          <property name='rows' value='10' />
+          <property name='selectedRowClass' value='portlet-section-selected' />
+          <property name='value' value='#{Authorise_TermdateInstTermView.validationMessagesProvider1}' />
+          <property name='var' value='validationMessage' />
+          <property name='width' value='100%' />
+          <facet name='footer'>
+            <control component-type='com.webmethods.caf.faces.table.PrevNext' renderer-type='com.webmethods.caf.faces.table.PrevNext'>
+              <property name='id' value='prevNext' />
+              <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+                <property name='id' value='blockPanel' />
+                <property name='style' value='text-align:center;' />
+                <control component-type='com.webmethods.caf.faces.table.DataTotal' renderer-type='com.webmethods.caf.faces.table.DataTotal'>
+                  <property name='id' value='dataTotal' />
+                </control>
+              </control>
+            </control>
+          </facet>
+          <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+            <property name='id' value='htmlTableColumn' />
+            <property name='label' value='Validation Message' />
+            <property name='sort' value='#{validationMessage}' />
+            <facet name='header'>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                <property name='id' value='htmlOutputText1' />
+                <property name='raw' value='true' />
+                <property name='value' value='Validation Message' />
+              </control>
+            </facet>
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='id' value='htmlOutputText2' />
+              <property name='raw' value='true' />
+              <property name='value' value='#{validationMessage}' />
+            </control>
+          </control>
+        </control>
+      </control>
+    </control>
+  </control>
+</view>

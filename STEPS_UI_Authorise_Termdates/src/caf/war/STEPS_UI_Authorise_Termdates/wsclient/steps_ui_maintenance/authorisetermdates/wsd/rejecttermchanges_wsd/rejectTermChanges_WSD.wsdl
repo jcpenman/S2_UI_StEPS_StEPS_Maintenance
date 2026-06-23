@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions name="rejectTermChanges_WSD" targetNamespace="http://saas204/STEPS_UI_Maintenance.AuthoriseTermDates.Flow" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:soapjms="http://www.w3.org/2010/soapjms/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://saas204/STEPS_UI_Maintenance.AuthoriseTermDates.Flow" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://saas204/STEPS_UI_Maintenance.AuthoriseTermDates.Flow" xmlns:tns="http://saas204/STEPS_UI_Maintenance.AuthoriseTermDates.Flow" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+          <xsd:element name="rejectTermChanges" type="tns:rejectTermChanges"/>
+          <xsd:element name="rejectTermChangesResponse" type="tns:rejectTermChangesResponse"/>
+          <xsd:complexType name="rejectTermChanges">
+            <xsd:sequence>
+              <xsd:element name="rejectChanges" nillable="true" type="tns:RejectChanges"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="RejectChanges">
+            <xsd:sequence>
+              <xsd:element name="CHANGE_ID1_IN" nillable="true" type="xsd:decimal"/>
+              <xsd:element name="CHANGE_ID2_IN" nillable="true" type="xsd:decimal"/>
+              <xsd:element name="CHANGE_ID3_IN" nillable="true" type="xsd:decimal"/>
+              <xsd:element name="CHANGE_ID4_IN" nillable="true" type="xsd:decimal"/>
+              <xsd:element name="CHANGE_ID5_IN" nillable="true" type="xsd:decimal"/>
+              <xsd:element name="CHANGE_ID6_IN" nillable="true" type="xsd:decimal"/>
+              <xsd:element name="CHANGE_ID7_IN" nillable="true" type="xsd:decimal"/>
+              <xsd:element name="CHANGE_ID8_IN" nillable="true" type="xsd:decimal"/>
+              <xsd:element name="CHANGE_ID9_IN" nillable="true" type="xsd:decimal"/>
+              <xsd:element name="CHANGE_ID10_IN" nillable="true" type="xsd:decimal"/>
+              <xsd:element name="CHANGE_ID11_IN" nillable="true" type="xsd:decimal"/>
+              <xsd:element name="CHANGE_ID12_IN" nillable="true" type="xsd:decimal"/>
+              <xsd:element name="CHANGE_ID13_IN" nillable="true" type="xsd:decimal"/>
+              <xsd:element name="CHANGE_ID14_IN" nillable="true" type="xsd:decimal"/>
+              <xsd:element name="CHANGE_ID15_IN" nillable="true" type="xsd:decimal"/>
+              <xsd:element name="CHANGE_ID16_IN" nillable="true" type="xsd:decimal"/>
+              <xsd:element name="CHANGE_ID17_IN" nillable="true" type="xsd:decimal"/>
+              <xsd:element name="CHANGE_ID18_IN" nillable="true" type="xsd:decimal"/>
+              <xsd:element name="CHANGE_ID19_IN" nillable="true" type="xsd:decimal"/>
+              <xsd:element name="CHANGE_ID20_IN" nillable="true" type="xsd:decimal"/>
+              <xsd:element name="CHANGE_ID21_IN" nillable="true" type="xsd:decimal"/>
+              <xsd:element name="CHANGE_ID22_IN" nillable="true" type="xsd:decimal"/>
+              <xsd:element name="CHANGE_ID23_IN" nillable="true" type="xsd:decimal"/>
+              <xsd:element name="CHANGE_ID24_IN" nillable="true" type="xsd:decimal"/>
+              <xsd:element name="CHANGE_ID25_IN" nillable="true" type="xsd:decimal"/>
+              <xsd:element name="CHANGE_ID26_IN" nillable="true" type="xsd:decimal"/>
+              <xsd:element name="CHANGE_ID27_IN" nillable="true" type="xsd:decimal"/>
+              <xsd:element name="CHANGE_ID28_IN" nillable="true" type="xsd:decimal"/>
+              <xsd:element name="CHANGE_ID29_IN" nillable="true" type="xsd:decimal"/>
+              <xsd:element name="CHANGE_ID30_IN" nillable="true" type="xsd:decimal"/>
+              <xsd:element name="CHANGE_ID31_IN" nillable="true" type="xsd:decimal"/>
+              <xsd:element name="CHANGE_ID32_IN" nillable="true" type="xsd:decimal"/>
+              <xsd:element name="CHANGE_ID33_IN" nillable="true" type="xsd:decimal"/>
+              <xsd:element name="CHANGE_ID34_IN" nillable="true" type="xsd:decimal"/>
+              <xsd:element name="CHANGE_ID35_IN" nillable="true" type="xsd:decimal"/>
+              <xsd:element name="CHANGE_ID36_IN" nillable="true" type="xsd:decimal"/>
+              <xsd:element name="CHANGE_ID37_IN" nillable="true" type="xsd:decimal"/>
+              <xsd:element name="CHANGE_ID38_IN" nillable="true" type="xsd:decimal"/>
+              <xsd:element name="CHANGE_ID39_IN" nillable="true" type="xsd:decimal"/>
+              <xsd:element name="CHANGE_ID40_IN" nillable="true" type="xsd:decimal"/>
+              <xsd:element name="CHANGE_ID41_IN" nillable="true" type="xsd:decimal"/>
+              <xsd:element name="CHANGE_ID42_IN" nillable="true" type="xsd:decimal"/>
+              <xsd:element name="CHANGE_ID43_IN" nillable="true" type="xsd:decimal"/>
+              <xsd:element name="CHANGE_ID44_IN" nillable="true" type="xsd:decimal"/>
+              <xsd:element name="CHANGE_ID45_IN" nillable="true" type="xsd:decimal"/>
+              <xsd:element name="CHANGE_ID46_IN" nillable="true" type="xsd:decimal"/>
+              <xsd:element name="CHANGE_ID47_IN" nillable="true" type="xsd:decimal"/>
+              <xsd:element name="CHANGE_ID48_IN" nillable="true" type="xsd:decimal"/>
+              <xsd:element name="CHANGE_ID49_IN" nillable="true" type="xsd:decimal"/>
+              <xsd:element name="CHANGE_ID50_IN" nillable="true" type="xsd:decimal"/>
+              <xsd:element name="USER_IN" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="rejectTermChangesResponse">
+            <xsd:sequence>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="rejectTermChanges_WSD_PortType_rejectTermChanges">
+    <wsdl:part name="parameters" element="tns:rejectTermChanges">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="rejectTermChanges_WSD_PortType_rejectTermChangesResponse">
+    <wsdl:part name="parameters" element="tns:rejectTermChangesResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="rejectTermChanges_WSD_PortType">
+    <wsdl:operation name="rejectTermChanges">
+      <wsdl:input message="tns:rejectTermChanges_WSD_PortType_rejectTermChanges">
+    </wsdl:input>
+      <wsdl:output message="tns:rejectTermChanges_WSD_PortType_rejectTermChangesResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_UI_Maintenance_AuthoriseTermDates_Flow_rejectTermChanges_WSD_Binder" type="tns:rejectTermChanges_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="rejectTermChanges">
+      <soap:operation soapAction="STEPS_UI_Maintenance_AuthoriseTermDates_Flow_rejectTermChanges_WSD_Binder_rejectTermChanges" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="STEPS_UI_Maintenance.AuthoriseTermDates.WSD.rejectTermChanges_WSD">
+    <wsdl:port name="STEPS_UI_Maintenance_AuthoriseTermDates_Flow_rejectTermChanges_WSD_Port" binding="tns:STEPS_UI_Maintenance_AuthoriseTermDates_Flow_rejectTermChanges_WSD_Binder">
+      <soap:address location="http://saas204:5555/ws/STEPS_UI_Maintenance.AuthoriseTermDates.WSD:rejectTermChanges_WSD/STEPS_UI_Maintenance_AuthoriseTermDates_Flow_rejectTermChanges_WSD_Port"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions name="addNMSBPaymentDate_WSD" targetNamespace="http://WMSTEPSIS/STEPS_UI_NMSBPaymentDates/WSD/addNMSBPaymentDate_WSD" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:tns="http://WMSTEPSIS/STEPS_UI_NMSBPaymentDates/WSD/addNMSBPaymentDate_WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://WMSTEPSIS/STEPS_UI_NMSBPaymentDates/WSD/addNMSBPaymentDate_WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/STEPS_UI_NMSBPaymentDates/WSD/addNMSBPaymentDate_WSD">
+          <xsd:complexType name="addNMSBPaymentDateFlow">
+            <xsd:sequence>
+              <xsd:element name="payment_date_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="employee_in" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="addNMSBPaymentDateFlowResponse">
+            <xsd:sequence>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        			<xsd:element name="addNMSBPaymentDateFlow" type="tns:addNMSBPaymentDateFlow"/>
+			<xsd:element name="addNMSBPaymentDateFlowResponse" type="tns:addNMSBPaymentDateFlowResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="addNMSBPaymentDate_WSD_PortType_addNMSBPaymentDateFlowResponse">
+    <wsdl:part name="parameters" element="tns:addNMSBPaymentDateFlowResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="addNMSBPaymentDate_WSD_PortType_addNMSBPaymentDateFlow">
+    <wsdl:part name="parameters" element="tns:addNMSBPaymentDateFlow">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="addNMSBPaymentDate_WSD_PortType">
+    <wsdl:operation name="addNMSBPaymentDate">
+      <wsdl:input message="tns:addNMSBPaymentDate_WSD_PortType_addNMSBPaymentDateFlow">
+    </wsdl:input>
+      <wsdl:output message="tns:addNMSBPaymentDate_WSD_PortType_addNMSBPaymentDateFlowResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_UI_NMSBPaymentDates_WSD_addNMSBPaymentDate_WSD_Binder" type="tns:addNMSBPaymentDate_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="addNMSBPaymentDate">
+      <soap:operation soapAction="STEPS_UI_NMSBPaymentDates_WSD_addNMSBPaymentDate_WSD_Binder_addNMSBPaymentDate" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="addNMSBPaymentDate_WSD">
+    <wsdl:port name="STEPS_UI_NMSBPaymentDates_WSD_addNMSBPaymentDate_WSD_Port" binding="tns:STEPS_UI_NMSBPaymentDates_WSD_addNMSBPaymentDate_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/STEPS_UI_NMSBPaymentDates.WSD:addNMSBPaymentDate_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

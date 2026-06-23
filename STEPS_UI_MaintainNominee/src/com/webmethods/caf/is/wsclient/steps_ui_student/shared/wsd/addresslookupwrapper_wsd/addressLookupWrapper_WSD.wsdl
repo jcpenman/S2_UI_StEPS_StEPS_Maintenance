@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions xmlns:tns="http://WMSTEPSIS/STEPS_UI_Student/Shared/WSD/addressLookupWrapper_WSD" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" name="addressLookupWrapper_WSD" targetNamespace="http://WMSTEPSIS/STEPS_UI_Student/Shared/WSD/addressLookupWrapper_WSD">
+  <wsdl:types>
+    <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/STEPS_UI_Student/Shared/WSD/addressLookupWrapper_WSD" xmlns:SOAP_ENC="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" targetNamespace="http://WMSTEPSIS/STEPS_UI_Student/Shared/WSD/addressLookupWrapper_WSD">
+          
+          <xsd:complexType name="addressLookupWrapper">
+            <xsd:sequence>
+              <xsd:element name="postCode" nillable="true" type="xsd:string"/>
+              <xsd:element name="premise" nillable="true" type="xsd:string" minOccurs="0"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="addressLookupWrapperResponse">
+            <xsd:sequence>
+              <xsd:element name="premises" nillable="true" type="tns:premises" minOccurs="0"/>
+              <xsd:element name="address" nillable="true" type="tns:address" minOccurs="0"/>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="premises">
+            <xsd:sequence>
+              <xsd:element name="commercial" nillable="true" type="tns:commercial"/>
+              <xsd:element name="residential" nillable="true" type="tns:residential"/>
+              <xsd:element name="addressArray" nillable="true" type="tns:ArrayOfstring"/>
+              <xsd:element name="postCode" nillable="true" type="xsd:string"/>
+              <xsd:element name="mailsort" nillable="true" type="xsd:string"/>
+              <xsd:element name="premise" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="commercial">
+            <xsd:sequence>
+              <xsd:element name="commercialPremises" nillable="true" type="tns:ArrayOfstring"/>
+              <xsd:element name="additionalDetails" nillable="true" type="tns:additionalDetails"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="ArrayOfstring">
+<xsd:sequence>
+			<xsd:element name="ArrayOfstringItem" type="xsd:string" maxOccurs="unbounded"/>
+		</xsd:sequence>
+
+          </xsd:complexType>
+          <xsd:complexType name="additionalDetails">
+            <xsd:sequence>
+              <xsd:element name="commercialPremiseOrgNames" nillable="true" type="tns:ArrayOfstring"/>
+              <xsd:element name="commercialPremiseNames" nillable="true" type="tns:ArrayOfstring"/>
+              <xsd:element name="commercialPremiseNumbers" nillable="true" type="tns:ArrayOfstring"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="residential">
+            <xsd:sequence>
+              <xsd:element name="residentialPremises" nillable="true" type="tns:ArrayOfstring"/>
+              <xsd:element name="additionalDetails" nillable="true" type="tns:additionalDetails2"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="additionalDetails2">
+            <xsd:sequence>
+              <xsd:element name="residentialPremiseNames" nillable="true" type="tns:ArrayOfstring"/>
+              <xsd:element name="residentialPremiseNumbers" nillable="true" type="tns:ArrayOfstring"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="address">
+            <xsd:sequence>
+              <xsd:element name="addressLine1" nillable="true" type="xsd:string"/>
+              <xsd:element name="addressLine2" nillable="true" type="xsd:string"/>
+              <xsd:element name="addressLine3" nillable="true" type="xsd:string"/>
+              <xsd:element name="addressLine4" nillable="true" type="xsd:string"/>
+              <xsd:element name="postCode" nillable="true" type="xsd:string"/>
+              <xsd:element name="mailsort" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        			<xsd:element name="addressLookupWrapper" type="tns:addressLookupWrapper"/>
+			<xsd:element name="addressLookupWrapperResponse" type="tns:addressLookupWrapperResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="addressLookupWrapper_WSD_PortType_addressLookupWrapperResponse">
+    <wsdl:part name="parameters" element="tns:addressLookupWrapperResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="addressLookupWrapper_WSD_PortType_addressLookupWrapper">
+    <wsdl:part name="parameters" element="tns:addressLookupWrapper">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="addressLookupWrapper_WSD_PortType">
+    <wsdl:operation name="addressLookupWrapper">
+      <wsdl:input message="tns:addressLookupWrapper_WSD_PortType_addressLookupWrapper">
+    </wsdl:input>
+      <wsdl:output message="tns:addressLookupWrapper_WSD_PortType_addressLookupWrapperResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_UI_Student_Shared_WSD_addressLookupWrapper_WSD_Binder" type="tns:addressLookupWrapper_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="addressLookupWrapper">
+      <soap:operation soapAction="STEPS_UI_Student_Shared_WSD_addressLookupWrapper_WSD_Binder_addressLookupWrapper" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="addressLookupWrapper_WSD">
+    <wsdl:port name="STEPS_UI_Student_Shared_WSD_addressLookupWrapper_WSD_Port" binding="tns:STEPS_UI_Student_Shared_WSD_addressLookupWrapper_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/STEPS_UI_Student.Shared.WSD:addressLookupWrapper_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

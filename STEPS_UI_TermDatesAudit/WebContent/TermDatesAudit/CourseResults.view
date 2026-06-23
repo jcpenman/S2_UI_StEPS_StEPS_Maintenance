@@ -1,0 +1,360 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<view>
+  <property name='pageManagedBean' value='CourseResultsView' />
+  <property name='preferencesBean' value='TermDatesAudit' />
+  <design-time-attribute name='portlet' value='TermDatesAudit' />
+  <control component-type='com.webmethods.caf.faces.output.ErrorMessages' renderer-type='com.webmethods.caf.faces.output.ErrorMessages'>
+    <property name='id' value='messages' />
+  </control>
+  <control component-type='com.webmethods.caf.faces.command.CommandForm' renderer-type='com.webmethods.caf.faces.Form'>
+    <property name='defaultFocus' value='_first' />
+    <property name='id' value='courseResultsForm' />
+    <control component-type='com.webmethods.caf.faces.table.CategorizedTable' renderer-type='com.webmethods.caf.faces.table.CategorizedTable'>
+      <design-time-attribute name='controlGetterMethod' value='getCourseResultsTable' />
+      <property name='footerClass' value='portlet-section-footer' />
+      <property name='headerClass' value='portlet-section-subheader' />
+      <property name='id' value='courseResultsTable' />
+      <property name='rowClasses' value='portlet-section-body,portlet-section-alternate' />
+      <property name='rows' value='100' />
+      <property name='selectedRowClass' value='portlet-section-selected' />
+      <property name='value' value='#{CourseResultsView.courseResultsProvider}' />
+      <property name='var' value='courseResult' />
+      <property name='width' value='100%' />
+      <facet name='footer'>
+        <control component-type='com.webmethods.caf.faces.table.PrevNext' renderer-type='com.webmethods.caf.faces.table.PrevNext'>
+          <property name='id' value='prevNext' />
+          <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+            <property name='id' value='blockPanel' />
+            <property name='style' value='text-align:center;' />
+            <control component-type='com.webmethods.caf.faces.table.DataTotal' renderer-type='com.webmethods.caf.faces.table.DataTotal'>
+              <property name='changePageSize' value='true' />
+              <property name='id' value='dataTotal' />
+            </control>
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='id' value='htmlOutputText' />
+              <property name='style' value='margin-left:50px;' />
+              <property name='value' value=' ' />
+            </control>
+            <control component-type='com.webmethods.caf.faces.table.DataPages' renderer-type='com.webmethods.caf.faces.table.DataPages'>
+              <property name='id' value='dataPages' />
+            </control>
+          </control>
+        </control>
+      </facet>
+      <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <property name='id' value='htmlTableColumn' />
+        <property name='label' value='Row Num' />
+        <property name='rendered' value='false' />
+        <property name='sort' value='#{courseResult.rowNum}' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+            <property name='id' value='htmlOutputText1' />
+            <property name='raw' value='true' />
+            <property name='value' value='Row Num' />
+          </control>
+        </facet>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+          <property name='id' value='htmlOutputText2' />
+          <property name='raw' value='true' />
+          <property name='value' value='#{courseResult.rowNum}' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <property name='id' value='htmlTableColumn1' />
+        <property name='label' value='Audit Tab' />
+        <property name='rendered' value='false' />
+        <property name='sort' value='#{courseResult.auditTab}' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+            <property name='id' value='htmlOutputText3' />
+            <property name='raw' value='true' />
+            <property name='value' value='Audit Tab' />
+          </control>
+        </facet>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+          <property name='id' value='htmlOutputText4' />
+          <property name='raw' value='true' />
+          <property name='value' value='#{courseResult.auditTab}' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <property name='ascending' value='false' />
+        <property name='id' value='htmlTableColumn2' />
+        <property name='label' value='Audit Date Time' />
+        <property name='sort' value='#{courseResult.sortableAuditDateTime}' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+            <property name='id' value='htmlOutputText5' />
+            <property name='raw' value='true' />
+            <property name='value' value='Audit Date Time' />
+          </control>
+        </facet>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+          <property name='id' value='htmlOutputText6' />
+          <property name='style' value='#{courseResult.action eq &quot;INSERT&quot; ? &apos;color: blue &apos; :  courseResult.action eq &quot;UPDATE&quot; ? &apos;color: green &apos; : courseResult.action eq &quot;DELETE&quot; ?  &apos;color: red &apos; :  &apos;&apos;}' />
+          <property name='value' value='#{courseResult.auditDateTime}' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <property name='id' value='htmlTableColumn3' />
+        <property name='label' value='Sortable Audit Date Time' />
+        <property name='rendered' value='false' />
+        <property name='sort' value='#{courseResult.sortableAuditDateTime}' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+            <property name='id' value='htmlOutputText7' />
+            <property name='raw' value='true' />
+            <property name='value' value='Sortable Audit Date Time' />
+          </control>
+        </facet>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+          <property name='id' value='htmlOutputText8' />
+          <property name='raw' value='true' />
+          <property name='value' value='#{courseResult.sortableAuditDateTime}' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <property name='id' value='htmlTableColumn4' />
+        <property name='label' value='Inst Code' />
+        <property name='sort' value='#{courseResult.instCode}' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+            <property name='id' value='htmlOutputText9' />
+            <property name='raw' value='true' />
+            <property name='value' value='Institution Code' />
+          </control>
+        </facet>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+          <property name='id' value='htmlOutputText10' />
+          <property name='style' value='#{courseResult.action eq &quot;INSERT&quot; ? &apos;color: blue &apos; :  courseResult.action eq &quot;UPDATE&quot; ? &apos;color: green &apos; : courseResult.action eq &quot;DELETE&quot; ?  &apos;color: red &apos; :  &apos;&apos;}' />
+          <property name='value' value='#{courseResult.instCode}' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <property name='id' value='htmlTableColumn5' />
+        <property name='label' value='Inst Name' />
+        <property name='sort' value='#{courseResult.instName}' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+            <property name='id' value='htmlOutputText11' />
+            <property name='raw' value='true' />
+            <property name='value' value='Institution Name' />
+          </control>
+        </facet>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+          <property name='id' value='htmlOutputText12' />
+          <property name='style' value='#{courseResult.action eq &quot;INSERT&quot; ? &apos;color: blue &apos; :  courseResult.action eq &quot;UPDATE&quot; ? &apos;color: green &apos; : courseResult.action eq &quot;DELETE&quot; ?  &apos;color: red &apos; :  &apos;&apos;}' />
+          <property name='value' value='#{courseResult.instName}' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <property name='id' value='htmlTableColumn6' />
+        <property name='label' value='Crse Code' />
+        <property name='sort' value='#{courseResult.crseCode}' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+            <property name='id' value='htmlOutputText13' />
+            <property name='raw' value='true' />
+            <property name='value' value='Course Code' />
+          </control>
+        </facet>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+          <property name='id' value='htmlOutputText14' />
+          <property name='style' value='#{courseResult.action eq &quot;INSERT&quot; ? &apos;color: blue &apos; :  courseResult.action eq &quot;UPDATE&quot; ? &apos;color: green &apos; : courseResult.action eq &quot;DELETE&quot; ?  &apos;color: red &apos; :  &apos;&apos;}' />
+          <property name='value' value='#{courseResult.crseCode}' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <property name='id' value='htmlTableColumn7' />
+        <property name='label' value='Crse Name' />
+        <property name='sort' value='#{courseResult.crseName}' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+            <property name='id' value='htmlOutputText15' />
+            <property name='raw' value='true' />
+            <property name='value' value='Course Name' />
+          </control>
+        </facet>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+          <property name='id' value='htmlOutputText16' />
+          <property name='style' value='#{courseResult.action eq &quot;INSERT&quot; ? &apos;color: blue &apos; :  courseResult.action eq &quot;UPDATE&quot; ? &apos;color: green &apos; : courseResult.action eq &quot;DELETE&quot; ?  &apos;color: red &apos; :  &apos;&apos;}' />
+          <property name='value' value='#{courseResult.crseName}' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <property name='id' value='htmlTableColumn8' />
+        <property name='label' value='Campus Name' />
+        <property name='rendered' value='false' />
+        <property name='sort' value='#{courseResult.campusName}' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+            <property name='id' value='htmlOutputText17' />
+            <property name='raw' value='true' />
+            <property name='value' value='Campus Name' />
+          </control>
+        </facet>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+          <property name='id' value='htmlOutputText18' />
+          <property name='raw' value='true' />
+          <property name='value' value='#{courseResult.campusName}' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <property name='id' value='htmlTableColumn9' />
+        <property name='label' value='Session Code' />
+        <property name='rendered' value='false' />
+        <property name='sort' value='#{courseResult.sessionCode}' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+            <property name='id' value='htmlOutputText19' />
+            <property name='raw' value='true' />
+            <property name='value' value='Session Code' />
+          </control>
+        </facet>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+          <property name='id' value='htmlOutputText20' />
+          <property name='raw' value='true' />
+          <property name='value' value='#{courseResult.sessionCode}' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <property name='id' value='htmlTableColumn10' />
+        <property name='label' value='Crse Year No' />
+        <property name='rendered' value='false' />
+        <property name='sort' value='#{courseResult.crseYearNo}' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+            <property name='id' value='htmlOutputText21' />
+            <property name='raw' value='true' />
+            <property name='value' value='Crse Year No' />
+          </control>
+        </facet>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+          <property name='id' value='htmlOutputText22' />
+          <property name='raw' value='true' />
+          <property name='value' value='#{courseResult.crseYearNo}' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <property name='id' value='htmlTableColumn11' />
+        <property name='label' value='Term No' />
+        <property name='rendered' value='false' />
+        <property name='sort' value='#{courseResult.termNo}' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+            <property name='id' value='htmlOutputText23' />
+            <property name='raw' value='true' />
+            <property name='value' value='Term No' />
+          </control>
+        </facet>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+          <property name='id' value='htmlOutputText24' />
+          <property name='raw' value='true' />
+          <property name='value' value='#{courseResult.termNo}' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <property name='id' value='htmlTableColumn12' />
+        <property name='label' value='Column Name' />
+        <property name='sort' value='#{courseResult.columnName}' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+            <property name='id' value='htmlOutputText25' />
+            <property name='raw' value='true' />
+            <property name='value' value='Column Name' />
+          </control>
+        </facet>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+          <property name='id' value='htmlOutputText26' />
+          <property name='style' value='#{courseResult.action eq &quot;INSERT&quot; ? &apos;color: blue &apos; :  courseResult.action eq &quot;UPDATE&quot; ? &apos;color: green &apos; : courseResult.action eq &quot;DELETE&quot; ?  &apos;color: red &apos; :  &apos;&apos;}' />
+          <property name='value' value='#{courseResult.columnName}' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <property name='id' value='htmlTableColumn13' />
+        <property name='label' value='Old Value' />
+        <property name='sort' value='#{courseResult.oldValue}' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+            <property name='id' value='htmlOutputText27' />
+            <property name='raw' value='true' />
+            <property name='value' value='Old Value' />
+          </control>
+        </facet>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+          <property name='id' value='htmlOutputText28' />
+          <property name='style' value='#{courseResult.action eq &quot;INSERT&quot; ? &apos;color: blue &apos; :  courseResult.action eq &quot;UPDATE&quot; ? &apos;color: green &apos; : courseResult.action eq &quot;DELETE&quot; ?  &apos;color: red &apos; :  &apos;&apos;}' />
+          <property name='value' value='#{courseResult.oldValue}' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <property name='id' value='htmlTableColumn14' />
+        <property name='label' value='New Value' />
+        <property name='sort' value='#{courseResult.newValue}' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+            <property name='id' value='htmlOutputText29' />
+            <property name='raw' value='true' />
+            <property name='value' value='New Value' />
+          </control>
+        </facet>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+          <property name='id' value='htmlOutputText30' />
+          <property name='style' value='#{courseResult.action eq &quot;INSERT&quot; ? &apos;color: blue &apos; :  courseResult.action eq &quot;UPDATE&quot; ? &apos;color: green &apos; : courseResult.action eq &quot;DELETE&quot; ?  &apos;color: red &apos; :  &apos;&apos;}' />
+          <property name='value' value='#{courseResult.newValue}' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <property name='id' value='htmlTableColumn15' />
+        <property name='label' value='Action' />
+        <property name='sort' value='#{courseResult.action}' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+            <property name='id' value='htmlOutputText31' />
+            <property name='raw' value='true' />
+            <property name='value' value='Action' />
+          </control>
+        </facet>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+          <property name='id' value='htmlOutputText32' />
+          <property name='style' value='#{courseResult.action eq &quot;INSERT&quot; ? &apos;color: blue &apos; :  courseResult.action eq &quot;UPDATE&quot; ? &apos;color: green &apos; : courseResult.action eq &quot;DELETE&quot; ?  &apos;color: red &apos; :  &apos;&apos;}' />
+          <property name='value' value='#{courseResult.action}' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <property name='id' value='htmlTableColumn16' />
+        <property name='label' value='Username' />
+        <property name='sort' value='#{courseResult.username}' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+            <property name='id' value='htmlOutputText33' />
+            <property name='raw' value='true' />
+            <property name='value' value='User ID' />
+          </control>
+        </facet>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+          <property name='id' value='htmlOutputText34' />
+          <property name='style' value='#{courseResult.action eq &quot;INSERT&quot; ? &apos;color: blue &apos; :  courseResult.action eq &quot;UPDATE&quot; ? &apos;color: green &apos; : courseResult.action eq &quot;DELETE&quot; ?  &apos;color: red &apos; :  &apos;&apos;}' />
+          <property name='value' value='#{courseResult.username}' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <property name='id' value='htmlTableColumn17' />
+        <property name='label' value='Employee Name' />
+        <property name='sort' value='#{courseResult.employeeName}' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+            <property name='id' value='htmlOutputText35' />
+            <property name='raw' value='true' />
+            <property name='value' value='Employee Name' />
+          </control>
+        </facet>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+          <property name='id' value='htmlOutputText36' />
+          <property name='style' value='#{courseResult.action eq &quot;INSERT&quot; ? &apos;color: blue &apos; :  courseResult.action eq &quot;UPDATE&quot; ? &apos;color: green &apos; : courseResult.action eq &quot;DELETE&quot; ?  &apos;color: red &apos; :  &apos;&apos;}' />
+          <property name='value' value='#{courseResult.employeeName}' />
+        </control>
+      </control>
+    </control>
+  </control>
+</view>

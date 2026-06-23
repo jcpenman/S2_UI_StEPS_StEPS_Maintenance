@@ -1,0 +1,564 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsclients>
+<webservice authenticationMethod="1" isConnectionURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:getStudCrseTermsCount_WSD?WSDL" isService="STEPS_UI_Student.MaintainInstitution.Course.WSD:getStudCrseTermsCount_WSD" name="getStudCrseTermsCount_WSD" package="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.course.wsd.getstudcrsetermscount_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/caf/war/STEPS_UI_Maintain_Institution/wsclient/steps_ui_student/maintaininstitution/course/wsd/getstudcrsetermscount_wsd/getStudCrseTermsCount_WSD.wsdl" wsdlURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:getStudCrseTermsCount_WSD?WSDL">
+<wsproxy className="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.course.wsd.getstudcrsetermscount_wsd.IgetStudCrseTermsCount_WSD_PortType">
+<wsclient annotated="true" managedBean="GetStudCrseTermsCount" operation="getStudCrseTermsCount"/>
+</wsproxy>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getstudcrsetermscount_wsd\IgetStudCrseTermsCount_WSD_PortType.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getstudcrsetermscount_wsd\getStudCrseTermsCount_WSDHelper.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getstudcrsetermscount_wsd\getStudCrseTermsCount.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getstudcrsetermscount_wsd\getStudCrseTermsCountResponse.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getstudcrsetermscount_wsd\getStudCrseTermsCount_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:getSubCategoryInfo_WSD?WSDL" isService="STEPS_UI_Student.MaintainInstitution.Course.WSD:getSubCategoryInfo_WSD" name="getSubCategoryInfo_WSD" package="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.course.wsd.getsubcategoryinfo_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/caf/war/STEPS_UI_Maintain_Institution/wsclient/steps_ui_student/maintaininstitution/course/wsd/getsubcategoryinfo_wsd/getSubCategoryInfo_WSD.wsdl" wsdlURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:getSubCategoryInfo_WSD?WSDL">
+<wsproxy className="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.course.wsd.getsubcategoryinfo_wsd.IgetSubCategoryInfo_WSD_PortType">
+<wsclient annotated="true" managedBean="GetSubCategoryInfo" operation="getSubCategoryInfo"/>
+</wsproxy>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getsubcategoryinfo_wsd\IgetSubCategoryInfo_WSD_PortType.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getsubcategoryinfo_wsd\getSubCategoryInfo_WSDHelper.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getsubcategoryinfo_wsd\getSubCategoryInfo.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getsubcategoryinfo_wsd\GenericDD.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getsubcategoryinfo_wsd\getSubCategoryInfoResponse.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getsubcategoryinfo_wsd\getSubCategoryInfo_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Inst.WSD:getCampusDetail_WSD?WSDL" isService="STEPS_UI_Student.MaintainInstitution.Inst.WSD:getCampusDetail_WSD" name="getCampusDetail_WSD" package="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.inst.wsd.getcampusdetail_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/caf/war/STEPS_UI_Maintain_Institution/wsclient/steps_ui_student/maintaininstitution/inst/wsd/getcampusdetail_wsd/getCampusDetail_WSD.wsdl" wsdlURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Inst.WSD:getCampusDetail_WSD?WSDL">
+<wsproxy className="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.inst.wsd.getcampusdetail_wsd.IgetCampusDetails_WSD_PortType">
+<wsclient annotated="true" managedBean="GetCampusDetail" operation="getCampusDetails"/>
+</wsproxy>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getcampusdetail_wsd\IgetCampusDetails_WSD_PortType.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getcampusdetail_wsd\getCampusDetail_WSDHelper.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getcampusdetail_wsd\getCampusDetails.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getcampusdetail_wsd\campusDetails.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getcampusdetail_wsd\getCampusDetailsResponse.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getcampusdetail_wsd\getCampusDetail_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:deleteCourseYear_WSD?WSDL" isService="STEPS_UI_Student.MaintainInstitution.Course.WSD:deleteCourseYear_WSD" name="deleteCourseYear_WSD" package="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.course.wsd.deletecourseyear_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/caf/war/STEPS_UI_Maintain_Institution/wsclient/steps_ui_student/maintaininstitution/course/wsd/deletecourseyear_wsd/deleteCourseYear_WSD.wsdl" wsdlURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:deleteCourseYear_WSD?WSDL">
+<wsproxy className="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.course.wsd.deletecourseyear_wsd.IdeleteCourseYear_WSD_PortType">
+<wsclient annotated="true" managedBean="DeleteCourseYear" operation="deleteCourseYear"/>
+</wsproxy>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\deletecourseyear_wsd\IdeleteCourseYear_WSD_PortType.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\deletecourseyear_wsd\deleteCourseYear_WSDHelper.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\deletecourseyear_wsd\deleteCourseYear.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\deletecourseyear_wsd\deleteCourseYearResponse.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\deletecourseyear_wsd\deleteCourseYear_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:getDsaOnlyFlagCount_WSD?WSDL" isService="STEPS_UI_Student.MaintainInstitution.Course.WSD:getDsaOnlyFlagCount_WSD" name="getDsaOnlyFlagCount_WSD" package="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.course.wsd.getdsaonlyflagcount_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/caf/war/STEPS_UI_Maintain_Institution/wsclient/steps_ui_student/maintaininstitution/course/wsd/getdsaonlyflagcount_wsd/getDsaOnlyFlagCount_WSD.wsdl" wsdlURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:getDsaOnlyFlagCount_WSD?WSDL">
+<wsproxy className="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.course.wsd.getdsaonlyflagcount_wsd.IgetDsaOnlyFlagCount_WSD_PortType">
+<wsclient annotated="true" managedBean="GetDsaOnlyFlagCount" operation="getDsaOnlyFlagCount"/>
+</wsproxy>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getdsaonlyflagcount_wsd\IgetDsaOnlyFlagCount_WSD_PortType.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getdsaonlyflagcount_wsd\getDsaOnlyFlagCount_WSDHelper.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getdsaonlyflagcount_wsd\getDsaOnlyFlagCount.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getdsaonlyflagcount_wsd\getDsaOnlyFlagCountResponse.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getdsaonlyflagcount_wsd\getDsaOnlyFlagCount_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="-1" isConnectionURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:searchCourseList_WSD?WSDL" isService="STEPS_UI_Student.MaintainInstitution.Course.WSD:searchCourseList_WSD" name="searchCourseList_WSD" package="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.course.wsd.searchcourselist_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/caf/war/STEPS_UI_Maintain_Institution/wsclient/steps_ui_student/maintaininstitution/course/wsd/searchcourselist_wsd/searchCourseList_WSD.wsdl" wsdlURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:searchCourseList_WSD?WSDL">
+<wsproxy className="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.course.wsd.searchcourselist_wsd.IsearchCourseList_WSD_PortType">
+<wsclient annotated="true" managedBean="SearchCourseList" operation="searchCourseList"/>
+</wsproxy>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\searchcourselist_wsd\IsearchCourseList_WSD_PortType.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\searchcourselist_wsd\searchCourseList_WSDHelper.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\searchcourselist_wsd\course.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\searchcourselist_wsd\searchCourseListResponse.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\searchcourselist_wsd\searchCourseList.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\searchcourselist_wsd\searchCourseList_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://172.26.33.73:5555/ws/SAAS_Utilities.generallock.service:isLocked_WSD?WSDL" isService="SAAS_Utilities.generallock.service:isLocked_WSD" name="isLocked_WSD" package="caf.war.STEPS_UI_Maintain_Institution.wsclient.saas_utilities.generallock.service.islocked_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/caf/war/STEPS_UI_Maintain_Institution/wsclient/saas_utilities/generallock/service/islocked_wsd/isLocked_WSD.wsdl" wsdlURL="http://172.26.33.73:5555/ws/SAAS_Utilities.generallock.service:isLocked_WSD?WSDL">
+<wsproxy className="caf.war.STEPS_UI_Maintain_Institution.wsclient.saas_utilities.generallock.service.islocked_wsd.IFS_isLocked_WSD_PortType">
+<wsclient annotated="true" managedBean="isLocked" operation="FS_isLocked"/>
+</wsproxy>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\saas_utilities\generallock\service\islocked_wsd\IFS_isLocked_WSD_PortType.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\saas_utilities\generallock\service\islocked_wsd\isLocked_WSDHelper.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\saas_utilities\generallock\service\islocked_wsd\FS_isLockedResponse.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\saas_utilities\generallock\service\islocked_wsd\FS_isLocked.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\saas_utilities\generallock\service\islocked_wsd\isLocked_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://172.26.33.73:5555/ws/STEPS_UI_Validation.WSD:isPostcodeValid_WSD?WSDL" isService="STEPS_UI_Validation.WSD:isPostcodeValid_WSD" name="isPostcodeValid_WSD" package="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_validation.wsd.ispostcodevalid_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/caf/war/STEPS_UI_Maintain_Institution/wsclient/steps_ui_validation/wsd/ispostcodevalid_wsd/isPostcodeValid_WSD.wsdl" wsdlURL="http://172.26.33.73:5555/ws/STEPS_UI_Validation.WSD:isPostcodeValid_WSD?WSDL">
+<wsproxy className="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_validation.wsd.ispostcodevalid_wsd.IisPostcodeValid_WSD_PortType">
+<wsclient annotated="true" managedBean="IsPostcodeValid" operation="isPostcodeValid"/>
+</wsproxy>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_validation\wsd\ispostcodevalid_wsd\IisPostcodeValid_WSD_PortType.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_validation\wsd\ispostcodevalid_wsd\isPostcodeValid_WSDHelper.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_validation\wsd\ispostcodevalid_wsd\isPostcodeValidResponse.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_validation\wsd\ispostcodevalid_wsd\isPostcodeValid.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_validation\wsd\ispostcodevalid_wsd\isPostcodeValid_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:deleteCrseSession_WSD?WSDL" isService="STEPS_UI_Student.MaintainInstitution.Course.WSD:deleteCrseSession_WSD" name="deleteCrseSession_WSD" package="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.course.wsd.deletecrsesession_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/caf/war/STEPS_UI_Maintain_Institution/wsclient/steps_ui_student/maintaininstitution/course/wsd/deletecrsesession_wsd/deleteCrseSession_WSD.wsdl" wsdlURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:deleteCrseSession_WSD?WSDL">
+<wsproxy className="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.course.wsd.deletecrsesession_wsd.IdeleteCrseSession_WSD_PortType">
+<wsclient annotated="true" managedBean="DeleteCrseSession" operation="deleteCrseSession"/>
+</wsproxy>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\deletecrsesession_wsd\IdeleteCrseSession_WSD_PortType.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\deletecrsesession_wsd\deleteCrseSession_WSDHelper.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\deletecrsesession_wsd\deleteCrseSessionResponse.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\deletecrsesession_wsd\deleteCrseSession.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\deletecrsesession_wsd\deleteCrseSession_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://172.26.33.73:5555/ws/SAAS_Utilities.generallock.service:unlockRecord_WSD?WSDL" isService="SAAS_Utilities.generallock.service:unlockRecord_WSD" name="unlockRecord_WSD" package="caf.war.STEPS_UI_Maintain_Institution.wsclient.saas_utilities.generallock.service.unlockrecord_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/caf/war/STEPS_UI_Maintain_Institution/wsclient/saas_utilities/generallock/service/unlockrecord_wsd/unlockRecord_WSD.wsdl" wsdlURL="http://172.26.33.73:5555/ws/SAAS_Utilities.generallock.service:unlockRecord_WSD?WSDL">
+<wsproxy className="caf.war.STEPS_UI_Maintain_Institution.wsclient.saas_utilities.generallock.service.unlockrecord_wsd.IFS_unlockRecord_WSD_PortType">
+<wsclient annotated="true" managedBean="UnlockRecord" operation="FS_unlockRecord"/>
+</wsproxy>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\saas_utilities\generallock\service\unlockrecord_wsd\IFS_unlockRecord_WSD_PortType.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\saas_utilities\generallock\service\unlockrecord_wsd\unlockRecord_WSDHelper.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\saas_utilities\generallock\service\unlockrecord_wsd\FS_unlockRecordResponse.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\saas_utilities\generallock\service\unlockrecord_wsd\FS_unlockRecord.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\saas_utilities\generallock\service\unlockrecord_wsd\unlockRecord_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:insertCrseTermChanges_WSD?WSDL" isService="STEPS_UI_Student.MaintainInstitution.Course.WSD:insertCrseTermChanges_WSD" name="insertCrseTermChanges_WSD" package="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.course.wsd.insertcrsetermchanges_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/caf/war/STEPS_UI_Maintain_Institution/wsclient/steps_ui_student/maintaininstitution/course/wsd/insertcrsetermchanges_wsd/insertCrseTermChanges_WSD.wsdl" wsdlURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:insertCrseTermChanges_WSD?WSDL">
+<wsproxy className="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.course.wsd.insertcrsetermchanges_wsd.IinsertCrseTermChanges_WSD_PortType">
+<wsclient annotated="true" managedBean="InsertCrseTermChanges" operation="insertCrseTermChanges"/>
+</wsproxy>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\insertcrsetermchanges_wsd\IinsertCrseTermChanges_WSD_PortType.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\insertcrsetermchanges_wsd\insertCrseTermChanges_WSDHelper.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\insertcrsetermchanges_wsd\insertCrseTermChangesResponse.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\insertcrsetermchanges_wsd\CrseTermChange.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\insertcrsetermchanges_wsd\insertCrseTermChanges_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:getHEICrseCodeCount_WSD?WSDL" isService="STEPS_UI_Student.MaintainInstitution.Course.WSD:getHEICrseCodeCount_WSD" name="getHEICrseCodeCount_WSD" package="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.course.wsd.getheicrsecodecount_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/caf/war/STEPS_UI_Maintain_Institution/wsclient/steps_ui_student/maintaininstitution/course/wsd/getheicrsecodecount_wsd/getHEICrseCodeCount_WSD.wsdl" wsdlURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:getHEICrseCodeCount_WSD?WSDL">
+<wsproxy className="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.course.wsd.getheicrsecodecount_wsd.IgetHEICrseCodeCount_WSD_PortType">
+<wsclient annotated="true" managedBean="GetHEICrseCodeCount" operation="getHEICrseCodeCount"/>
+</wsproxy>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getheicrsecodecount_wsd\IgetHEICrseCodeCount_WSD_PortType.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getheicrsecodecount_wsd\getHEICrseCodeCount_WSDHelper.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getheicrsecodecount_wsd\getHEICrseCodeCountResponse.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getheicrsecodecount_wsd\getHEICrseCodeCount.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getheicrsecodecount_wsd\getHEICrseCodeCount_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:getCrseTermDates_WSD?WSDL" isService="STEPS_UI_Student.MaintainInstitution.Course.WSD:getCrseTermDates_WSD" name="getCrseTermDates_WSD" package="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.course.wsd.getcrsetermdates_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/caf/war/STEPS_UI_Maintain_Institution/wsclient/steps_ui_student/maintaininstitution/course/wsd/getcrsetermdates_wsd/getCrseTermDates_WSD.wsdl" wsdlURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:getCrseTermDates_WSD?WSDL">
+<wsproxy className="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.course.wsd.getcrsetermdates_wsd.IgetCrseTermDates_WSD_PortType">
+<wsclient annotated="true" managedBean="GetCrseTermDates" operation="getCrseTermDates"/>
+</wsproxy>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getcrsetermdates_wsd\IgetCrseTermDates_WSD_PortType.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getcrsetermdates_wsd\getCrseTermDates_WSDHelper.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getcrsetermdates_wsd\getCrseTermDates.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getcrsetermdates_wsd\CrseTermDates.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getcrsetermdates_wsd\getCrseTermDatesResponse.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getcrsetermdates_wsd\getCrseTermDates_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Inst.WSD:updateCampus_WSD?WSDL" isService="STEPS_UI_Student.MaintainInstitution.Inst.WSD:updateCampus_WSD" name="updateCampus_WSD" package="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.inst.wsd.updatecampus_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/caf/war/STEPS_UI_Maintain_Institution/wsclient/steps_ui_student/maintaininstitution/inst/wsd/updatecampus_wsd/updateCampus_WSD.wsdl" wsdlURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Inst.WSD:updateCampus_WSD?WSDL">
+<wsproxy className="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.inst.wsd.updatecampus_wsd.IupdateCampus_WSD_PortType">
+<wsclient annotated="true" managedBean="UpdateCampus" operation="updateCampus"/>
+</wsproxy>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\updatecampus_wsd\IupdateCampus_WSD_PortType.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\updatecampus_wsd\updateCampus_WSDHelper.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\updatecampus_wsd\updateCampus.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\updatecampus_wsd\updateCampusResponse.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\updatecampus_wsd\updateCampus_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:getLatestSessionCode_WSD?WSDL" isService="STEPS_UI_Student.MaintainInstitution.Course.WSD:getLatestSessionCode_WSD" name="getLatestSessionCode_WSD" package="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.course.wsd.getlatestsessioncode_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/caf/war/STEPS_UI_Maintain_Institution/wsclient/steps_ui_student/maintaininstitution/course/wsd/getlatestsessioncode_wsd/getLatestSessionCode_WSD.wsdl" wsdlURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:getLatestSessionCode_WSD?WSDL">
+<wsproxy className="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.course.wsd.getlatestsessioncode_wsd.IgetLatestSessionCode_WSD_PortType">
+<wsclient annotated="true" managedBean="GetLatestSessionCode" operation="getLatestSessionCode"/>
+</wsproxy>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getlatestsessioncode_wsd\IgetLatestSessionCode_WSD_PortType.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getlatestsessioncode_wsd\getLatestSessionCode_WSDHelper.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getlatestsessioncode_wsd\getLatestSessionCode.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getlatestsessioncode_wsd\getLatestSessionCodeResponse.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getlatestsessioncode_wsd\getLatestSessionCode_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="-1" isConnectionURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:insertCourse_WSD?WSDL" isService="STEPS_UI_Student.MaintainInstitution.Course.WSD:insertCourse_WSD" name="insertCourse_WSD" package="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.course.wsd.insertcourse_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/caf/war/STEPS_UI_Maintain_Institution/wsclient/steps_ui_student/maintaininstitution/course/wsd/insertcourse_wsd/insertCourse_WSD.wsdl" wsdlURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:insertCourse_WSD?WSDL">
+<wsproxy className="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.course.wsd.insertcourse_wsd.IinsertCourse_WSD_PortType">
+<wsclient annotated="true" managedBean="InsertCourse2" operation="insertCourse"/>
+</wsproxy>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\insertcourse_wsd\IinsertCourse_WSD_PortType.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\insertcourse_wsd\insertCourse_WSDHelper.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\insertcourse_wsd\courseDetails.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\insertcourse_wsd\insertCourseResponse.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\insertcourse_wsd\insertCourse.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\insertcourse_wsd\insertCourse_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Inst.WSD:getStudInstTermsCount_WSD?WSDL" isService="STEPS_UI_Student.MaintainInstitution.Inst.WSD:getStudInstTermsCount_WSD" name="getStudInstTermsCount_WSD" package="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.inst.wsd.getstudinsttermscount_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/caf/war/STEPS_UI_Maintain_Institution/wsclient/steps_ui_student/maintaininstitution/inst/wsd/getstudinsttermscount_wsd/getStudInstTermsCount_WSD.wsdl" wsdlURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Inst.WSD:getStudInstTermsCount_WSD?WSDL">
+<wsproxy className="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.inst.wsd.getstudinsttermscount_wsd.IgetStudInstTermsCount_WSD_PortType">
+<wsclient annotated="true" managedBean="GetStudInstTermsCount" operation="getStudInstTermsCount"/>
+</wsproxy>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getstudinsttermscount_wsd\IgetStudInstTermsCount_WSD_PortType.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getstudinsttermscount_wsd\getStudInstTermsCount_WSDHelper.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getstudinsttermscount_wsd\getStudInstTermsCount.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getstudinsttermscount_wsd\getStudInstTermsCountResponse.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getstudinsttermscount_wsd\getStudInstTermsCount_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:getGeneratedCourseCode_WSD?WSDL" isService="STEPS_UI_Student.MaintainInstitution.Course.WSD:getGeneratedCourseCode_WSD" name="getGeneratedCourseCode_WSD" package="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.course.wsd.getgeneratedcoursecode_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/caf/war/STEPS_UI_Maintain_Institution/wsclient/steps_ui_student/maintaininstitution/course/wsd/getgeneratedcoursecode_wsd/getGeneratedCourseCode_WSD.wsdl" wsdlURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:getGeneratedCourseCode_WSD?WSDL">
+<wsproxy className="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.course.wsd.getgeneratedcoursecode_wsd.IgetGeneratedCourseCode_WSD_PortType">
+<wsclient annotated="true" managedBean="GetGeneratedCourseCode" operation="getGeneratedCourseCode"/>
+</wsproxy>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getgeneratedcoursecode_wsd\IgetGeneratedCourseCode_WSD_PortType.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getgeneratedcoursecode_wsd\getGeneratedCourseCode_WSDHelper.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getgeneratedcoursecode_wsd\getGeneratedCourseCodeResponse.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getgeneratedcoursecode_wsd\getGeneratedCourseCode.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getgeneratedcoursecode_wsd\getGeneratedCourseCode_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:addCourseSession_WSD?WSDL" isService="STEPS_UI_Student.MaintainInstitution.Course.WSD:addCourseSession_WSD" name="addCourseSession_WSD" package="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.course.wsd.addcoursesession_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/caf/war/STEPS_UI_Maintain_Institution/wsclient/steps_ui_student/maintaininstitution/course/wsd/addcoursesession_wsd/addCourseSession_WSD.wsdl" wsdlURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:addCourseSession_WSD?WSDL">
+<wsproxy className="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.course.wsd.addcoursesession_wsd.IaddCourseSession_WSD_PortType">
+<wsclient annotated="true" managedBean="AddCourseSession" operation="addCourseSession"/>
+</wsproxy>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\addcoursesession_wsd\IaddCourseSession_WSD_PortType.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\addcoursesession_wsd\addCourseSession_WSDHelper.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\addcoursesession_wsd\addCourseSessionResponse.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\addcoursesession_wsd\addCourseSession.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\addcoursesession_wsd\addCourseSession_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="-1" isConnectionURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:getSessionDetail_WSD?WSDL" isService="STEPS_UI_Student.MaintainInstitution.Course.WSD:getSessionDetail_WSD" name="getSessionDetail_WSD" package="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.course.wsd.getsessiondetail_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/caf/war/STEPS_UI_Maintain_Institution/wsclient/steps_ui_student/maintaininstitution/course/wsd/getsessiondetail_wsd/getSessionDetail_WSD.wsdl" wsdlURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:getSessionDetail_WSD?WSDL">
+<wsproxy className="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.course.wsd.getsessiondetail_wsd.IgetSessionDetail_WSD_PortType">
+<wsclient annotated="true" managedBean="GetSessionDetail" operation="getSessionDetail"/>
+</wsproxy>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getsessiondetail_wsd\IgetSessionDetail_WSD_PortType.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getsessiondetail_wsd\getSessionDetail_WSDHelper.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getsessiondetail_wsd\getSessionDetail.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getsessiondetail_wsd\getSessionDetailResponse.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getsessiondetail_wsd\crseYearDetails.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getsessiondetail_wsd\sessionDetails.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getsessiondetail_wsd\getSessionDetail_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:deleteCrseTermDates_WSD?WSDL" isService="STEPS_UI_Student.MaintainInstitution.Course.WSD:deleteCrseTermDates_WSD" name="deleteCrseTermDates_WSD" package="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.course.wsd.deletecrsetermdates_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/caf/war/STEPS_UI_Maintain_Institution/wsclient/steps_ui_student/maintaininstitution/course/wsd/deletecrsetermdates_wsd/deleteCrseTermDates_WSD.wsdl" wsdlURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:deleteCrseTermDates_WSD?WSDL">
+<wsproxy className="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.course.wsd.deletecrsetermdates_wsd.IdeleteCrseTermDates_WSD_PortType">
+<wsclient annotated="true" managedBean="DeleteCrseTermDates" operation="deleteCrseTermDates"/>
+</wsproxy>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\deletecrsetermdates_wsd\IdeleteCrseTermDates_WSD_PortType.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\deletecrsetermdates_wsd\deleteCrseTermDates_WSDHelper.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\deletecrsetermdates_wsd\deleteCrseTermDatesResponse.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\deletecrsetermdates_wsd\deleteCrseTermDates.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\deletecrsetermdates_wsd\deleteCrseTermDates_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Inst.WSD:getInstBankDetails_WSD?WSDL" isService="STEPS_UI_Student.MaintainInstitution.Inst.WSD:getInstBankDetails_WSD" name="getInstBankDetails_WSD" package="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.inst.wsd.getinstbankdetails_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/caf/war/STEPS_UI_Maintain_Institution/wsclient/steps_ui_student/maintaininstitution/inst/wsd/getinstbankdetails_wsd/getInstBankDetails_WSD.wsdl" wsdlURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Inst.WSD:getInstBankDetails_WSD?WSDL">
+<wsproxy className="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.inst.wsd.getinstbankdetails_wsd.IgetInstBankDetails_WSD_PortType">
+<wsclient annotated="true" managedBean="GetInstBankDetails" operation="getInstBankDetails"/>
+</wsproxy>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getinstbankdetails_wsd\IgetInstBankDetails_WSD_PortType.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getinstbankdetails_wsd\getInstBankDetails_WSDHelper.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getinstbankdetails_wsd\getInstBankDetails.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getinstbankdetails_wsd\instBankDetails.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getinstbankdetails_wsd\getInstBankDetailsResponse.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getinstbankdetails_wsd\getInstBankDetails_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="-1" isConnectionURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Inst.WSD:updateInstDetails_WSD?WSDL" isService="STEPS_UI_Student.MaintainInstitution.Inst.WSD:updateInstDetails_WSD" name="updateInstDetails_WSD" package="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.inst.wsd.updateinstdetails_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/caf/war/STEPS_UI_Maintain_Institution/wsclient/steps_ui_student/maintaininstitution/inst/wsd/updateinstdetails_wsd/updateInstDetails_WSD.wsdl" wsdlURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Inst.WSD:updateInstDetails_WSD?WSDL">
+<wsproxy className="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.inst.wsd.updateinstdetails_wsd.IupdateInstDetails_WSD_PortType">
+<wsclient annotated="true" managedBean="UpdateInstDetails" operation="updateInstDetails"/>
+</wsproxy>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\updateinstdetails_wsd\IupdateInstDetails_WSD_PortType.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\updateinstdetails_wsd\updateInstDetails_WSDHelper.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\updateinstdetails_wsd\updateInstDetails.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\updateinstdetails_wsd\InstDetails.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\updateinstdetails_wsd\updateInstDetailsResponse.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\updateinstdetails_wsd\updateInstDetails_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Inst.WSD:getCampusInfo_WSD?WSDL" isService="STEPS_UI_Student.MaintainInstitution.Inst.WSD:getCampusInfo_WSD" name="getCampusInfo_WSD" package="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.inst.wsd.getcampusinfo_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/caf/war/STEPS_UI_Maintain_Institution/wsclient/steps_ui_student/maintaininstitution/inst/wsd/getcampusinfo_wsd/getCampusInfo_WSD.wsdl" wsdlURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Inst.WSD:getCampusInfo_WSD?WSDL">
+<wsproxy className="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.inst.wsd.getcampusinfo_wsd.IgetCampusInfo_WSD_PortType">
+<wsclient annotated="true" managedBean="GetCampusInfo2" operation="getCampusInfo"/>
+<wsclient annotated="true" managedBean="GetCampusInfo" operation="getCampusInfo"/>
+</wsproxy>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getcampusinfo_wsd\IgetCampusInfo_WSD_PortType.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getcampusinfo_wsd\getCampusInfo_WSDHelper.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getcampusinfo_wsd\getCampusInfo.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getcampusinfo_wsd\GenericDD.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getcampusinfo_wsd\getCampusInfoResponse.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getcampusinfo_wsd\getCampusInfo_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:getCourseSessionList_WSD?WSDL" isService="STEPS_UI_Student.MaintainInstitution.Course.WSD:getCourseSessionList_WSD" name="getCourseSessionList_WSD" package="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.course.wsd.getcoursesessionlist_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/caf/war/STEPS_UI_Maintain_Institution/wsclient/steps_ui_student/maintaininstitution/course/wsd/getcoursesessionlist_wsd/getCourseSessionList_WSD.wsdl" wsdlURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:getCourseSessionList_WSD?WSDL">
+<wsproxy className="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.course.wsd.getcoursesessionlist_wsd.IgetCourseSessionList_WSD_PortType">
+<wsclient annotated="true" managedBean="GetCourseSessionList" operation="getCourseSessionList"/>
+</wsproxy>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getcoursesessionlist_wsd\IgetCourseSessionList_WSD_PortType.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getcoursesessionlist_wsd\getCourseSessionList_WSDHelper.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getcoursesessionlist_wsd\getCourseSessionList.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getcoursesessionlist_wsd\GenericDD.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getcoursesessionlist_wsd\getCourseSessionListResponse.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getcoursesessionlist_wsd\getCourseSessionList_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="-1" isConnectionURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Inst.WSD:getInstituteDetails_WSD?WSDL" isService="STEPS_UI_Student.MaintainInstitution.Inst.WSD:getInstituteDetails_WSD" name="getInstituteDetails_WSD" package="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.inst.wsd.getinstitutedetails_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/caf/war/STEPS_UI_Maintain_Institution/wsclient/steps_ui_student/maintaininstitution/inst/wsd/getinstitutedetails_wsd/getInstituteDetails_WSD.wsdl" wsdlURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Inst.WSD:getInstituteDetails_WSD?WSDL">
+<wsproxy className="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.inst.wsd.getinstitutedetails_wsd.IgetInstituteDetails_WSD_PortType">
+<wsclient annotated="true" managedBean="GetInstituteDetails" operation="getInstituteDetails"/>
+</wsproxy>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getinstitutedetails_wsd\IgetInstituteDetails_WSD_PortType.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getinstitutedetails_wsd\getInstituteDetails_WSDHelper.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getinstitutedetails_wsd\getInstituteDetails.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getinstitutedetails_wsd\getInstituteDetailsResponse.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getinstitutedetails_wsd\InstDetails.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getinstitutedetails_wsd\getInstituteDetails_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Inst.WSD:addInstTermDates_WSD?WSDL" isService="STEPS_UI_Student.MaintainInstitution.Inst.WSD:addInstTermDates_WSD" name="addInstTermDates_WSD" package="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.inst.wsd.addinsttermdates_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/caf/war/STEPS_UI_Maintain_Institution/wsclient/steps_ui_student/maintaininstitution/inst/wsd/addinsttermdates_wsd/addInstTermDates_WSD.wsdl" wsdlURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Inst.WSD:addInstTermDates_WSD?WSDL">
+<wsproxy className="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.inst.wsd.addinsttermdates_wsd.IaddInstTermDates_WSD_PortType">
+<wsclient annotated="true" managedBean="AddInstTermDates" operation="addInstTermDates"/>
+</wsproxy>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\addinsttermdates_wsd\IaddInstTermDates_WSD_PortType.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\addinsttermdates_wsd\addInstTermDates_WSDHelper.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\addinsttermdates_wsd\addInstTermDates.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\addinsttermdates_wsd\addInstTermDatesResponse.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\addinsttermdates_wsd\InstTermDates.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\addinsttermdates_wsd\addInstTermDates_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Inst.WSD:insertCampus_WSD?WSDL" isService="STEPS_UI_Student.MaintainInstitution.Inst.WSD:insertCampus_WSD" name="insertCampus_WSD" package="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.inst.wsd.insertcampus_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/caf/war/STEPS_UI_Maintain_Institution/wsclient/steps_ui_student/maintaininstitution/inst/wsd/insertcampus_wsd/insertCampus_WSD.wsdl" wsdlURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Inst.WSD:insertCampus_WSD?WSDL">
+<wsproxy className="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.inst.wsd.insertcampus_wsd.IinsertCampus_WSD_PortType">
+<wsclient annotated="true" managedBean="InsertCampus" operation="insertCampus"/>
+</wsproxy>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\insertcampus_wsd\IinsertCampus_WSD_PortType.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\insertcampus_wsd\insertCampus_WSDHelper.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\insertcampus_wsd\insertCampus.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\insertcampus_wsd\insertCampusResponse.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\insertcampus_wsd\insertCampus_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://172.26.33.73:5555/ws/STEPS_UI_Validation.WSD:isBankDetailsValid_WSD?WSDL" isService="STEPS_UI_Validation.WSD:isBankDetailsValid_WSD" name="isBankDetailsValid_WSD" package="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_validation.wsd.isbankdetailsvalid_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/caf/war/STEPS_UI_Maintain_Institution/wsclient/steps_ui_validation/wsd/isbankdetailsvalid_wsd/isBankDetailsValid_WSD.wsdl" wsdlURL="http://172.26.33.73:5555/ws/STEPS_UI_Validation.WSD:isBankDetailsValid_WSD?WSDL">
+<wsproxy className="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_validation.wsd.isbankdetailsvalid_wsd.IisBankDetailsValid_WSD_PortType">
+<wsclient annotated="true" managedBean="IsBankDetailsValid" operation="isBankDetailsValid"/>
+</wsproxy>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_validation\wsd\isbankdetailsvalid_wsd\IisBankDetailsValid_WSD_PortType.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_validation\wsd\isbankdetailsvalid_wsd\isBankDetailsValid_WSDHelper.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_validation\wsd\isbankdetailsvalid_wsd\isBankDetailsValidResponse.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_validation\wsd\isbankdetailsvalid_wsd\isBankDetailsValid.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_validation\wsd\isbankdetailsvalid_wsd\isBankDetailsValid_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Inst.WSD:getInstSessionList_WSD?WSDL" isService="STEPS_UI_Student.MaintainInstitution.Inst.WSD:getInstSessionList_WSD" name="getInstSessionList_WSD" package="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.inst.wsd.getinstsessionlist_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/caf/war/STEPS_UI_Maintain_Institution/wsclient/steps_ui_student/maintaininstitution/inst/wsd/getinstsessionlist_wsd/getInstSessionList_WSD.wsdl" wsdlURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Inst.WSD:getInstSessionList_WSD?WSDL">
+<wsproxy className="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.inst.wsd.getinstsessionlist_wsd.IgetInstSessionList_WSD_PortType">
+<wsclient annotated="true" managedBean="GetInstSessionList" operation="getInstSessionList"/>
+</wsproxy>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getinstsessionlist_wsd\IgetInstSessionList_WSD_PortType.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getinstsessionlist_wsd\getInstSessionList_WSDHelper.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getinstsessionlist_wsd\getInstSessionList.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getinstsessionlist_wsd\GenericDD.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getinstsessionlist_wsd\getInstSessionListResponse.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getinstsessionlist_wsd\getInstSessionList_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Inst.WSD:getInstTermDates_WSD?WSDL" isService="STEPS_UI_Student.MaintainInstitution.Inst.WSD:getInstTermDates_WSD" name="getInstTermDates_WSD" package="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.inst.wsd.getinsttermdates_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/caf/war/STEPS_UI_Maintain_Institution/wsclient/steps_ui_student/maintaininstitution/inst/wsd/getinsttermdates_wsd/getInstTermDates_WSD.wsdl" wsdlURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Inst.WSD:getInstTermDates_WSD?WSDL">
+<wsproxy className="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.inst.wsd.getinsttermdates_wsd.IgetInstTermDates_WSD_PortType">
+<wsclient annotated="true" managedBean="GetInstTermDates2" operation="getInstTermDates"/>
+</wsproxy>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getinsttermdates_wsd\IgetInstTermDates_WSD_PortType.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getinsttermdates_wsd\getInstTermDates_WSDHelper.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getinsttermdates_wsd\getInstTermDates.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getinsttermdates_wsd\InstTermDates.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getinsttermdates_wsd\getInstTermDatesResponse.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getinsttermdates_wsd\getInstTermDates_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Inst.WSD:insertInstTermChanges_WSD?WSDL" isService="STEPS_UI_Student.MaintainInstitution.Inst.WSD:insertInstTermChanges_WSD" name="insertInstTermChanges_WSD" package="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.inst.wsd.insertinsttermchanges_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/caf/war/STEPS_UI_Maintain_Institution/wsclient/steps_ui_student/maintaininstitution/inst/wsd/insertinsttermchanges_wsd/insertInstTermChanges_WSD.wsdl" wsdlURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Inst.WSD:insertInstTermChanges_WSD?WSDL">
+<wsproxy className="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.inst.wsd.insertinsttermchanges_wsd.IinsertInstTermChanges_WSD_PortType">
+<wsclient annotated="true" managedBean="InsertInstTermChanges" operation="insertInstTermChanges"/>
+</wsproxy>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\insertinsttermchanges_wsd\IinsertInstTermChanges_WSD_PortType.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\insertinsttermchanges_wsd\insertInstTermChanges_WSDHelper.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\insertinsttermchanges_wsd\insertInstTermChangesResponse.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\insertinsttermchanges_wsd\InstTermChange.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\insertinsttermchanges_wsd\insertInstTermChanges_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:getCourseList_WSD?WSDL" isService="STEPS_UI_Student.MaintainInstitution.Course.WSD:getCourseList_WSD" name="getCourseList_WSD" package="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.course.wsd.getcourselist_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/caf/war/STEPS_UI_Maintain_Institution/wsclient/steps_ui_student/maintaininstitution/course/wsd/getcourselist_wsd/getCourseList_WSD.wsdl" wsdlURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:getCourseList_WSD?WSDL">
+<wsproxy className="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.course.wsd.getcourselist_wsd.IgetCourseList_WSD_PortType">
+<wsclient annotated="true" managedBean="GetCourseList" operation="getCourseList"/>
+</wsproxy>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getcourselist_wsd\IgetCourseList_WSD_PortType.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getcourselist_wsd\getCourseList_WSDHelper.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getcourselist_wsd\getCourseList.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getcourselist_wsd\course.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getcourselist_wsd\getCourseListResponse.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getcourselist_wsd\getCourseList_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Inst.WSD:updateInstTermDates_WSD?WSDL" isService="STEPS_UI_Student.MaintainInstitution.Inst.WSD:updateInstTermDates_WSD" name="updateInstTermDates_WSD" package="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.inst.wsd.updateinsttermdates_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/caf/war/STEPS_UI_Maintain_Institution/wsclient/steps_ui_student/maintaininstitution/inst/wsd/updateinsttermdates_wsd/updateInstTermDates_WSD.wsdl" wsdlURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Inst.WSD:updateInstTermDates_WSD?WSDL">
+<wsproxy className="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.inst.wsd.updateinsttermdates_wsd.IupdateInstTermDates_WSD_PortType">
+<wsclient annotated="true" managedBean="UpdateInstTermDates" operation="updateInstTermDates"/>
+</wsproxy>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\updateinsttermdates_wsd\IupdateInstTermDates_WSD_PortType.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\updateinsttermdates_wsd\updateInstTermDates_WSDHelper.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\updateinsttermdates_wsd\updateInstTermDates.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\updateinsttermdates_wsd\updateInstTermDatesResponse.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\updateinsttermdates_wsd\InstTermDates.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\updateinsttermdates_wsd\updateInstTermDates_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Inst.WSD:getCampusDetails_WSD?WSDL" isService="STEPS_UI_Student.MaintainInstitution.Inst.WSD:getCampusDetails_WSD" name="getCampusDetails_WSD" package="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.inst.wsd.getcampusdetails_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/caf/war/STEPS_UI_Maintain_Institution/wsclient/steps_ui_student/maintaininstitution/inst/wsd/getcampusdetails_wsd/getCampusDetails_WSD.wsdl" wsdlURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Inst.WSD:getCampusDetails_WSD?WSDL">
+<wsproxy className="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.inst.wsd.getcampusdetails_wsd.IgetCampusDetails_WSD_PortType">
+<wsclient annotated="true" managedBean="GetCampusDetails" operation="getCampusDetails"/>
+</wsproxy>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getcampusdetails_wsd\IgetCampusDetails_WSD_PortType.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getcampusdetails_wsd\getCampusDetails_WSDHelper.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getcampusdetails_wsd\getCampusDetails.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getcampusdetails_wsd\campusDetails.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getcampusdetails_wsd\getCampusDetailsResponse.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getcampusdetails_wsd\getCampusDetails_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Inst.WSD:deleteInstTermDates_WSD?WSDL" isService="STEPS_UI_Student.MaintainInstitution.Inst.WSD:deleteInstTermDates_WSD" name="deleteInstTermDates_WSD" package="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.inst.wsd.deleteinsttermdates_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/caf/war/STEPS_UI_Maintain_Institution/wsclient/steps_ui_student/maintaininstitution/inst/wsd/deleteinsttermdates_wsd/deleteInstTermDates_WSD.wsdl" wsdlURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Inst.WSD:deleteInstTermDates_WSD?WSDL">
+<wsproxy className="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.inst.wsd.deleteinsttermdates_wsd.IdeleteInstTermDates_WSD_PortType">
+<wsclient annotated="true" managedBean="DeleteInstTermDates" operation="deleteInstTermDates"/>
+</wsproxy>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\deleteinsttermdates_wsd\IdeleteInstTermDates_WSD_PortType.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\deleteinsttermdates_wsd\deleteInstTermDates_WSDHelper.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\deleteinsttermdates_wsd\deleteInstTermDatesResponse.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\deleteinsttermdates_wsd\deleteInstTermDates.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\deleteinsttermdates_wsd\deleteInstTermDates_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:getCrseTermDetails_WSD?WSDL" isService="STEPS_UI_Student.MaintainInstitution.Course.WSD:getCrseTermDetails_WSD" name="getCrseTermDetails_WSD" package="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.course.wsd.getcrsetermdetails_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/caf/war/STEPS_UI_Maintain_Institution/wsclient/steps_ui_student/maintaininstitution/course/wsd/getcrsetermdetails_wsd/getCrseTermDetails_WSD.wsdl" wsdlURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:getCrseTermDetails_WSD?WSDL">
+<wsproxy className="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.course.wsd.getcrsetermdetails_wsd.IgetCrseTermDetails_WSD_PortType">
+<wsclient annotated="true" managedBean="GetCrseTermDetails" operation="getCrseTermDetails"/>
+</wsproxy>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getcrsetermdetails_wsd\IgetCrseTermDetails_WSD_PortType.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getcrsetermdetails_wsd\getCrseTermDetails_WSDHelper.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getcrsetermdetails_wsd\getCrseTermDetails.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getcrsetermdetails_wsd\CrseTermDetails.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getcrsetermdetails_wsd\getCrseTermDetailsResponse.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getcrsetermdetails_wsd\getCrseTermDetails_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:getMaxTermDatesSession_WSD?WSDL" isService="STEPS_UI_Student.MaintainInstitution.Course.WSD:getMaxTermDatesSession_WSD" name="getMaxTermDatesSession_WSD" package="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.course.wsd.getmaxtermdatessession_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/caf/war/STEPS_UI_Maintain_Institution/wsclient/steps_ui_student/maintaininstitution/course/wsd/getmaxtermdatessession_wsd/getMaxTermDatesSession_WSD.wsdl" wsdlURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:getMaxTermDatesSession_WSD?WSDL">
+<wsproxy className="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.course.wsd.getmaxtermdatessession_wsd.IgetMaxTermDatesSession_WSD_PortType">
+<wsclient annotated="true" managedBean="GetMaxTermDatesSession" operation="getMaxTermDatesSession"/>
+</wsproxy>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getmaxtermdatessession_wsd\IgetMaxTermDatesSession_WSD_PortType.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getmaxtermdatessession_wsd\getMaxTermDatesSession_WSDHelper.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getmaxtermdatessession_wsd\getMaxTermDatesSession.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getmaxtermdatessession_wsd\getMaxTermDatesSessionResponse.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getmaxtermdatessession_wsd\getMaxTermDatesSession_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://172.26.33.73:5555/ws/SAAS_Utilities.generallock.service:lockRecord_WSD?WSDL" isService="SAAS_Utilities.generallock.service:lockRecord_WSD" name="lockRecord_WSD" package="caf.war.STEPS_UI_Maintain_Institution.wsclient.saas_utilities.generallock.service.lockrecord_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/caf/war/STEPS_UI_Maintain_Institution/wsclient/saas_utilities/generallock/service/lockrecord_wsd/lockRecord_WSD.wsdl" wsdlURL="http://172.26.33.73:5555/ws/SAAS_Utilities.generallock.service:lockRecord_WSD?WSDL">
+<wsproxy className="caf.war.STEPS_UI_Maintain_Institution.wsclient.saas_utilities.generallock.service.lockrecord_wsd.IFS_lockRecord_WSD_PortType">
+<wsclient annotated="true" managedBean="LockRecord" operation="FS_lockRecord"/>
+</wsproxy>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\saas_utilities\generallock\service\lockrecord_wsd\IFS_lockRecord_WSD_PortType.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\saas_utilities\generallock\service\lockrecord_wsd\lockRecord_WSDHelper.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\saas_utilities\generallock\service\lockrecord_wsd\FS_lockRecordResponse.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\saas_utilities\generallock\service\lockrecord_wsd\FS_lockRecord.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\saas_utilities\generallock\service\lockrecord_wsd\lockRecord_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Inst.WSD:getInstLocationInfo_WSD?WSDL" isService="STEPS_UI_Student.MaintainInstitution.Inst.WSD:getInstLocationInfo_WSD" name="getInstLocationInfo_WSD" package="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.inst.wsd.getinstlocationinfo_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/caf/war/STEPS_UI_Maintain_Institution/wsclient/steps_ui_student/maintaininstitution/inst/wsd/getinstlocationinfo_wsd/getInstLocationInfo_WSD.wsdl" wsdlURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Inst.WSD:getInstLocationInfo_WSD?WSDL">
+<wsproxy className="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.inst.wsd.getinstlocationinfo_wsd.IgetInstLocationInfo_WSD_PortType">
+<wsclient annotated="true" managedBean="GetInstLocationInfo" operation="getInstLocationInfo"/>
+</wsproxy>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getinstlocationinfo_wsd\IgetInstLocationInfo_WSD_PortType.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getinstlocationinfo_wsd\getInstLocationInfo_WSDHelper.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getinstlocationinfo_wsd\getInstLocationInfo.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getinstlocationinfo_wsd\GenericDD.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getinstlocationinfo_wsd\getInstLocationInfoResponse.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getinstlocationinfo_wsd\getInstLocationInfo_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="-1" isConnectionURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Inst.WSD:addInstitute_WSD?WSDL" isService="STEPS_UI_Student.MaintainInstitution.Inst.WSD:addInstitute_WSD" name="addInstitute_WSD" package="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.inst.wsd.addinstitute_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/caf/war/STEPS_UI_Maintain_Institution/wsclient/steps_ui_student/maintaininstitution/inst/wsd/addinstitute_wsd/addInstitute_WSD.wsdl" wsdlURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Inst.WSD:addInstitute_WSD?WSDL">
+<wsproxy className="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.inst.wsd.addinstitute_wsd.IaddInstitute_WSD_PortType">
+<wsclient annotated="true" managedBean="AddInstitute" operation="addInstitute"/>
+</wsproxy>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\addinstitute_wsd\IaddInstitute_WSD_PortType.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\addinstitute_wsd\addInstitute_WSDHelper.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\addinstitute_wsd\addInstitute.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\addinstitute_wsd\InstDetails.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\addinstitute_wsd\addInstituteResponse.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\addinstitute_wsd\addInstitute_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Inst.WSD:getVacantInstSessionYears_WSD?WSDL" isService="STEPS_UI_Student.MaintainInstitution.Inst.WSD:getVacantInstSessionYears_WSD" name="getVacantInstSessionYears_WSD" package="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.inst.wsd.getvacantinstsessionyears_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/caf/war/STEPS_UI_Maintain_Institution/wsclient/steps_ui_student/maintaininstitution/inst/wsd/getvacantinstsessionyears_wsd/getVacantInstSessionYears_WSD.wsdl" wsdlURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Inst.WSD:getVacantInstSessionYears_WSD?WSDL">
+<wsproxy className="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.inst.wsd.getvacantinstsessionyears_wsd.IgetVacantInstSessionYears_WSD_PortType">
+<wsclient annotated="true" managedBean="GetVacantInstSessionYears" operation="getVacantInstSessionYears"/>
+</wsproxy>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getvacantinstsessionyears_wsd\IgetVacantInstSessionYears_WSD_PortType.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getvacantinstsessionyears_wsd\getVacantInstSessionYears_WSDHelper.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getvacantinstsessionyears_wsd\getVacantInstSessionYearsInput.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getvacantinstsessionyears_wsd\GenericDD.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getvacantinstsessionyears_wsd\getVacantInstSessionYearsOutput.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getvacantinstsessionyears_wsd\getVacantInstSessionYears_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:saveCrseTermDates_WSD?WSDL" isService="STEPS_UI_Student.MaintainInstitution.Course.WSD:saveCrseTermDates_WSD" name="saveCrseTermDates_WSD" package="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.course.wsd.savecrsetermdates_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/caf/war/STEPS_UI_Maintain_Institution/wsclient/steps_ui_student/maintaininstitution/course/wsd/savecrsetermdates_wsd/saveCrseTermDates_WSD.wsdl" wsdlURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:saveCrseTermDates_WSD?WSDL">
+<wsproxy className="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.course.wsd.savecrsetermdates_wsd.IsaveCrseTermDates_WSD_PortType">
+<wsclient annotated="true" managedBean="SaveCrseTermDates" operation="saveCrseTermDates"/>
+</wsproxy>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\savecrsetermdates_wsd\IsaveCrseTermDates_WSD_PortType.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\savecrsetermdates_wsd\saveCrseTermDates_WSDHelper.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\savecrsetermdates_wsd\saveCrseTermDatesResponse.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\savecrsetermdates_wsd\CrseTermDates.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\savecrsetermdates_wsd\saveCrseTermDates_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Inst.WSD:getInstCategoryInfo_WSD?WSDL" isService="STEPS_UI_Student.MaintainInstitution.Inst.WSD:getInstCategoryInfo_WSD" name="getInstCategoryInfo_WSD" package="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.inst.wsd.getinstcategoryinfo_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/caf/war/STEPS_UI_Maintain_Institution/wsclient/steps_ui_student/maintaininstitution/inst/wsd/getinstcategoryinfo_wsd/getInstCategoryInfo_WSD.wsdl" wsdlURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Inst.WSD:getInstCategoryInfo_WSD?WSDL">
+<wsproxy className="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.inst.wsd.getinstcategoryinfo_wsd.IgetInstCategoryInfo_WSD_PortType">
+<wsclient annotated="true" managedBean="GetInstCategoryInfo" operation="getInstCategoryInfo"/>
+</wsproxy>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getinstcategoryinfo_wsd\IgetInstCategoryInfo_WSD_PortType.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getinstcategoryinfo_wsd\getInstCategoryInfo_WSDHelper.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getinstcategoryinfo_wsd\getInstCategoryInfo.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getinstcategoryinfo_wsd\GenericDD.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getinstcategoryinfo_wsd\getInstCategoryInfoResponse.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getinstcategoryinfo_wsd\getInstCategoryInfo_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:updateDefaultTermsFlag_WSD?WSDL" isService="STEPS_UI_Student.MaintainInstitution.Course.WSD:updateDefaultTermsFlag_WSD" name="updateDefaultTermsFlag_WSD" package="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.course.wsd.updatedefaulttermsflag_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/caf/war/STEPS_UI_Maintain_Institution/wsclient/steps_ui_student/maintaininstitution/course/wsd/updatedefaulttermsflag_wsd/updateDefaultTermsFlag_WSD.wsdl" wsdlURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:updateDefaultTermsFlag_WSD?WSDL">
+<wsproxy className="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.course.wsd.updatedefaulttermsflag_wsd.IupdateDefaultTermsFlag_WSD_PortType">
+<wsclient annotated="true" managedBean="UpdateDefaultTermsFlag" operation="updateDefaultTermsFlag"/>
+</wsproxy>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\updatedefaulttermsflag_wsd\IupdateDefaultTermsFlag_WSD_PortType.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\updatedefaulttermsflag_wsd\updateDefaultTermsFlag_WSDHelper.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\updatedefaulttermsflag_wsd\updateDefaultTermsFlagResponse.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\updatedefaulttermsflag_wsd\updateDefaultTermsFlag.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\updatedefaulttermsflag_wsd\updateDefaultTermsFlag_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:getVacantCrseSessionYears_WSD?WSDL" isService="STEPS_UI_Student.MaintainInstitution.Course.WSD:getVacantCrseSessionYears_WSD" name="getVacantCrseSessionYears_WSD" package="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.course.wsd.getvacantcrsesessionyears_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/caf/war/STEPS_UI_Maintain_Institution/wsclient/steps_ui_student/maintaininstitution/course/wsd/getvacantcrsesessionyears_wsd/getVacantCrseSessionYears_WSD.wsdl" wsdlURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:getVacantCrseSessionYears_WSD?WSDL">
+<wsproxy className="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.course.wsd.getvacantcrsesessionyears_wsd.IgetVacantCrseSessionYears_WSD_PortType">
+<wsclient annotated="true" managedBean="GetVacantCrseSessionYears" operation="getVacantCrseSessionYears"/>
+</wsproxy>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getvacantcrsesessionyears_wsd\IgetVacantCrseSessionYears_WSD_PortType.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getvacantcrsesessionyears_wsd\getVacantCrseSessionYears_WSDHelper.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getvacantcrsesessionyears_wsd\GenericDD.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getvacantcrsesessionyears_wsd\getVacantCrseSessionYearsResponse.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getvacantcrsesessionyears_wsd\getVacantCrseSessionYears.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getvacantcrsesessionyears_wsd\getVacantCrseSessionYears_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Inst.WSD:searchInstitute_WSD?WSDL" isService="STEPS_UI_Student.MaintainInstitution.Inst.WSD:searchInstitute_WSD" name="searchInstitute_WSD" package="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.inst.wsd.searchinstitute_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/caf/war/STEPS_UI_Maintain_Institution/wsclient/steps_ui_student/maintaininstitution/inst/wsd/searchinstitute_wsd/searchInstitute_WSD.wsdl" wsdlURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Inst.WSD:searchInstitute_WSD?WSDL">
+<wsproxy className="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.inst.wsd.searchinstitute_wsd.IsearchInstitute_WSD_PortType">
+<wsclient annotated="true" managedBean="SearchInstitute" operation="searchInstitute"/>
+</wsproxy>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\searchinstitute_wsd\IsearchInstitute_WSD_PortType.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\searchinstitute_wsd\searchInstitute_WSDHelper.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\searchinstitute_wsd\searchInstitute.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\searchinstitute_wsd\Inst.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\searchinstitute_wsd\searchInstituteResponse.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\searchinstitute_wsd\searchInstitute_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:getQualTypesInfo_WSD?WSDL" isService="STEPS_UI_Student.MaintainInstitution.Course.WSD:getQualTypesInfo_WSD" name="getQualTypesInfo_WSD" package="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.course.wsd.getqualtypesinfo_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/caf/war/STEPS_UI_Maintain_Institution/wsclient/steps_ui_student/maintaininstitution/course/wsd/getqualtypesinfo_wsd/getQualTypesInfo_WSD.wsdl" wsdlURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:getQualTypesInfo_WSD?WSDL">
+<wsproxy className="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.course.wsd.getqualtypesinfo_wsd.IgetQualTypesInfo_WSD_PortType">
+<wsclient annotated="true" managedBean="GetQualTypesInfo" operation="getQualTypesInfo"/>
+</wsproxy>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getqualtypesinfo_wsd\IgetQualTypesInfo_WSD_PortType.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getqualtypesinfo_wsd\getQualTypesInfo_WSDHelper.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getqualtypesinfo_wsd\getQualTypesInfo.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getqualtypesinfo_wsd\GenericDD.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getqualtypesinfo_wsd\getQualTypesInfoResponse.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getqualtypesinfo_wsd\getQualTypesInfo_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="-1" isConnectionURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:updateSessionDetails_WSD?WSDL" isService="STEPS_UI_Student.MaintainInstitution.Course.WSD:updateSessionDetails_WSD" name="updateSessionDetails_WSD" package="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.course.wsd.updatesessiondetails_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/caf/war/STEPS_UI_Maintain_Institution/wsclient/steps_ui_student/maintaininstitution/course/wsd/updatesessiondetails_wsd/updateSessionDetails_WSD.wsdl" wsdlURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:updateSessionDetails_WSD?WSDL">
+<wsproxy className="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.course.wsd.updatesessiondetails_wsd.IupdateSessionDetails_WSD_PortType">
+<wsclient annotated="true" managedBean="UpdateSessionDetails" operation="updateSessionDetails"/>
+</wsproxy>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\updatesessiondetails_wsd\IupdateSessionDetails_WSD_PortType.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\updatesessiondetails_wsd\updateSessionDetails_WSDHelper.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\updatesessiondetails_wsd\updateSessionDetails.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\updatesessiondetails_wsd\crseYearDetails.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\updatesessiondetails_wsd\updateSessionDetailsResponse.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\updatesessiondetails_wsd\updateSessionDetails_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Inst.WSD:getInstTermDetails_WSD?WSDL" isService="STEPS_UI_Student.MaintainInstitution.Inst.WSD:getInstTermDetails_WSD" name="getInstTermDetails_WSD" package="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.inst.wsd.getinsttermdetails_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/caf/war/STEPS_UI_Maintain_Institution/wsclient/steps_ui_student/maintaininstitution/inst/wsd/getinsttermdetails_wsd/getInstTermDetails_WSD.wsdl" wsdlURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Inst.WSD:getInstTermDetails_WSD?WSDL">
+<wsproxy className="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.inst.wsd.getinsttermdetails_wsd.IgetInstTermDetails_WSD_PortType">
+<wsclient annotated="true" managedBean="GetInstTermDetails" operation="getInstTermDetails"/>
+</wsproxy>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getinsttermdetails_wsd\IgetInstTermDetails_WSD_PortType.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getinsttermdetails_wsd\getInstTermDetails_WSDHelper.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getinsttermdetails_wsd\InstTermDetails.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getinsttermdetails_wsd\getInstTermDetailsResponse.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getinsttermdetails_wsd\getInstTermDetails.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\getinsttermdetails_wsd\getInstTermDetails_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="-1" isConnectionURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:getCourseDetails_WSD?WSDL" isService="STEPS_UI_Student.MaintainInstitution.Course.WSD:getCourseDetails_WSD" name="getCourseDetails_WSD" package="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.course.wsd.getcoursedetails_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/caf/war/STEPS_UI_Maintain_Institution/wsclient/steps_ui_student/maintaininstitution/course/wsd/getcoursedetails_wsd/getCourseDetails_WSD.wsdl" wsdlURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:getCourseDetails_WSD?WSDL">
+<wsproxy className="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.course.wsd.getcoursedetails_wsd.IgetCourseDetails_WSD_PortType">
+<wsclient annotated="true" managedBean="GetCourseDetails" operation="getCourseDetails"/>
+</wsproxy>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getcoursedetails_wsd\IgetCourseDetails_WSD_PortType.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getcoursedetails_wsd\getCourseDetails_WSDHelper.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getcoursedetails_wsd\getCourseDetailsResponse.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getcoursedetails_wsd\courseDetails.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getcoursedetails_wsd\getCourseDetails.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\getcoursedetails_wsd\getCourseDetails_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Inst.WSD:updateInstBankDetails_WSD?WSDL" isService="STEPS_UI_Student.MaintainInstitution.Inst.WSD:updateInstBankDetails_WSD" name="updateInstBankDetails_WSD" package="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.inst.wsd.updateinstbankdetails_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/caf/war/STEPS_UI_Maintain_Institution/wsclient/steps_ui_student/maintaininstitution/inst/wsd/updateinstbankdetails_wsd/updateInstBankDetails_WSD.wsdl" wsdlURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Inst.WSD:updateInstBankDetails_WSD?WSDL">
+<wsproxy className="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.inst.wsd.updateinstbankdetails_wsd.IupdateInstBankDetails_WSD_PortType">
+<wsclient annotated="true" managedBean="UpdateInstBankDetails" operation="updateInstBankDetails"/>
+</wsproxy>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\updateinstbankdetails_wsd\IupdateInstBankDetails_WSD_PortType.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\updateinstbankdetails_wsd\updateInstBankDetails_WSDHelper.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\updateinstbankdetails_wsd\updateInstBankDetails.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\updateinstbankdetails_wsd\updateInstBankDetailsResponse.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\inst\wsd\updateinstbankdetails_wsd\updateInstBankDetails_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="-1" isConnectionURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:updateCourseDetails_WSD?WSDL" isService="STEPS_UI_Student.MaintainInstitution.Course.WSD:updateCourseDetails_WSD" name="updateCourseDetails_WSD" package="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.course.wsd.updatecoursedetails_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/caf/war/STEPS_UI_Maintain_Institution/wsclient/steps_ui_student/maintaininstitution/course/wsd/updatecoursedetails_wsd/updateCourseDetails_WSD.wsdl" wsdlURL="http://172.26.33.73:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:updateCourseDetails_WSD?WSDL">
+<wsproxy className="caf.war.STEPS_UI_Maintain_Institution.wsclient.steps_ui_student.maintaininstitution.course.wsd.updatecoursedetails_wsd.IupdateCourseDetails_WSD_PortType">
+<wsclient annotated="true" managedBean="UpdateCourseDetails" operation="updateCourseDetails"/>
+</wsproxy>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\updatecoursedetails_wsd\IupdateCourseDetails_WSD_PortType.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\updatecoursedetails_wsd\updateCourseDetails_WSDHelper.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\updatecoursedetails_wsd\courseDetails.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\updatecoursedetails_wsd\updateCourseDetailsResponse.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\updatecoursedetails_wsd\updateCourseDetails.java</generatedfile>
+<generatedfile>caf\war\STEPS_UI_Maintain_Institution\wsclient\steps_ui_student\maintaininstitution\course\wsd\updatecoursedetails_wsd\updateCourseDetails_WSD.map</generatedfile>
+</webservice>
+</wsclients>

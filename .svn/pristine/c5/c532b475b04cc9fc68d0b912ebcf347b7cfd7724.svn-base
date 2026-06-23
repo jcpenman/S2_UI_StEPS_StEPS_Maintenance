@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions name="getCrseTermDates_WSD" targetNamespace="http://saas204/STEPS_UI_Student.MaintainInstitution.Course.Flow" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:soapjms="http://www.w3.org/2010/soapjms/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://saas204/STEPS_UI_Student.MaintainInstitution.Course.Flow" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://saas204/STEPS_UI_Student.MaintainInstitution.Course.Flow" xmlns:tns="http://saas204/STEPS_UI_Student.MaintainInstitution.Course.Flow" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+          <xsd:element name="getCrseTermDates" type="tns:getCrseTermDates"/>
+          <xsd:element name="getCrseTermDatesResponse" type="tns:getCrseTermDatesResponse"/>
+          <xsd:complexType name="getCrseTermDates">
+            <xsd:sequence>
+              <xsd:element name="instCode_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="sessionCode_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="crseCode_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="crseYearNo_in" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="getCrseTermDatesResponse">
+            <xsd:sequence>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+              <xsd:element maxOccurs="unbounded" name="crseTermDates" nillable="true" type="tns:CrseTermDates"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="CrseTermDates">
+            <xsd:sequence>
+              <xsd:element name="crse_year_no" nillable="true" type="xsd:string"/>
+              <xsd:element name="termNo" nillable="true" type="xsd:string"/>
+              <xsd:element name="startDate" nillable="true" type="xsd:string"/>
+              <xsd:element name="endDate" nillable="true" type="xsd:string"/>
+              <xsd:element name="days" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="getCrseTermDates_WSD_PortType_getCrseTermDatesResponse">
+    <wsdl:part name="parameters" element="tns:getCrseTermDatesResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="getCrseTermDates_WSD_PortType_getCrseTermDates">
+    <wsdl:part name="parameters" element="tns:getCrseTermDates">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="getCrseTermDates_WSD_PortType">
+    <wsdl:operation name="getCrseTermDates">
+      <wsdl:input message="tns:getCrseTermDates_WSD_PortType_getCrseTermDates">
+    </wsdl:input>
+      <wsdl:output message="tns:getCrseTermDates_WSD_PortType_getCrseTermDatesResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_UI_Student_MaintainInstitution_Course_Flow_getCrseTermDates_WSD_Binder" type="tns:getCrseTermDates_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="getCrseTermDates">
+      <soap:operation soapAction="STEPS_UI_Student_MaintainInstitution_Course_Flow_getCrseTermDates_WSD_Binder_getCrseTermDates" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="STEPS_UI_Student.MaintainInstitution.Course.WSD.getCrseTermDates_WSD">
+    <wsdl:port name="STEPS_UI_Student_MaintainInstitution_Course_Flow_getCrseTermDates_WSD_Port" binding="tns:STEPS_UI_Student_MaintainInstitution_Course_Flow_getCrseTermDates_WSD_Binder">
+      <soap:address location="http://saas204:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:getCrseTermDates_WSD/STEPS_UI_Student_MaintainInstitution_Course_Flow_getCrseTermDates_WSD_Port"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

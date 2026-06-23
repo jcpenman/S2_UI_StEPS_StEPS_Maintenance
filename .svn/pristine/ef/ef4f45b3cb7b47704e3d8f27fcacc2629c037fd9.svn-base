@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions xmlns:tns="http://WMSTEPSIS/POC_UI_REPORT/WSD/getHeaderInfo_WSD" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" name="getHeaderInfo_WSD" targetNamespace="http://WMSTEPSIS/POC_UI_REPORT/WSD/getHeaderInfo_WSD">
+  <wsdl:types>
+    <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/POC_UI_REPORT/WSD/getHeaderInfo_WSD" targetNamespace="http://WMSTEPSIS/POC_UI_REPORT/WSD/getHeaderInfo_WSD">
+          <xsd:complexType name="getHeaderInfo">
+            <xsd:sequence>
+              <xsd:element name="stud_ref_no_in" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="getHeaderInfoResponse">
+            <xsd:sequence>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="ERROR_TEXT" nillable="true" type="xsd:string"/>
+              <xsd:element name="header" nillable="true" type="tns:headerInfo"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="headerInfo">
+            <xsd:sequence>
+              <xsd:element name="name_out" nillable="true" type="xsd:string"/>
+              <xsd:element name="nino_out" nillable="true" type="xsd:string"/>
+              <xsd:element name="dob_out" nillable="true" type="xsd:string"/>
+              <xsd:element name="marital_status_out" nillable="true" type="xsd:string"/>
+              <xsd:element name="house_no_name_out" nillable="true" type="xsd:string"/>
+              <xsd:element name="addr1_out" nillable="true" type="xsd:string"/>
+              <xsd:element name="addr2_out" nillable="true" type="xsd:string"/>
+              <xsd:element name="addr3_out" nillable="true" type="xsd:string"/>
+              <xsd:element name="addr4_out" nillable="true" type="xsd:string"/>
+              <xsd:element name="post_code_out" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        			<xsd:element name="getHeaderInfo" type="tns:getHeaderInfo"/>
+			<xsd:element name="getHeaderInfoResponse" type="tns:getHeaderInfoResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="getHeaderInfo_WSD_PortType_getHeaderInfo">
+    <wsdl:part name="parameters" element="tns:getHeaderInfo">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="getHeaderInfo_WSD_PortType_getHeaderInfoResponse">
+    <wsdl:part name="parameters" element="tns:getHeaderInfoResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="getHeaderInfo_WSD_PortType">
+    <wsdl:operation name="getHeaderInfo">
+      <wsdl:input message="tns:getHeaderInfo_WSD_PortType_getHeaderInfo">
+    </wsdl:input>
+      <wsdl:output message="tns:getHeaderInfo_WSD_PortType_getHeaderInfoResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="POC_UI_REPORT_WSD_getHeaderInfo_WSD_Binder" type="tns:getHeaderInfo_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="getHeaderInfo">
+      <soap:operation soapAction="POC_UI_REPORT_WSD_getHeaderInfo_WSD_Binder_getHeaderInfo" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="getHeaderInfo_WSD">
+    <wsdl:port name="POC_UI_REPORT_WSD_getHeaderInfo_WSD_Port" binding="tns:POC_UI_REPORT_WSD_getHeaderInfo_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/POC_UI_REPORT.WSD:getHeaderInfo_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

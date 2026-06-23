@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions xmlns:tns="http://WMSTEPSIS/STEPS_UI_Maintenance/DSAAllowances/WSD/setOtherMaximums_WSD" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" name="setOtherMaximums_WSD" targetNamespace="http://WMSTEPSIS/STEPS_UI_Maintenance/DSAAllowances/WSD/setOtherMaximums_WSD">
+  <wsdl:types>
+    <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/STEPS_UI_Maintenance/DSAAllowances/WSD/setOtherMaximums_WSD" targetNamespace="http://WMSTEPSIS/STEPS_UI_Maintenance/DSAAllowances/WSD/setOtherMaximums_WSD">
+          <xsd:complexType name="setOtherMaximums">
+            <xsd:sequence>
+              <xsd:element name="amendedOtherMaximum" nillable="true" type="tns:OtherMaximum"/>
+              <xsd:element name="employee_in" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="OtherMaximum">
+            <xsd:sequence>
+              <xsd:element name="STUD_RATE_ID" nillable="true" type="xsd:string"/>
+              <xsd:element name="DISAB_NON_MED_MAX" nillable="true" type="xsd:string"/>
+              <xsd:element name="DISAB_EQUIP_MAX" nillable="true" type="xsd:string"/>
+              <xsd:element name="DISAB_BASIC_MAX" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="setOtherMaximumsResponse">
+            <xsd:sequence>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        			<xsd:element name="setOtherMaximums" type="tns:setOtherMaximums"/>
+			<xsd:element name="setOtherMaximumsResponse" type="tns:setOtherMaximumsResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="setOtherMaximums_WSD_PortType_setOtherMaximumsResponse">
+    <wsdl:part name="parameters" element="tns:setOtherMaximumsResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="setOtherMaximums_WSD_PortType_setOtherMaximums">
+    <wsdl:part name="parameters" element="tns:setOtherMaximums">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="setOtherMaximums_WSD_PortType">
+    <wsdl:operation name="setOtherMaximums">
+      <wsdl:input message="tns:setOtherMaximums_WSD_PortType_setOtherMaximums">
+    </wsdl:input>
+      <wsdl:output message="tns:setOtherMaximums_WSD_PortType_setOtherMaximumsResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_UI_Maintenance_DSAAllowances_WSD_setOtherMaximums_WSD_Binder" type="tns:setOtherMaximums_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="setOtherMaximums">
+      <soap:operation soapAction="STEPS_UI_Maintenance_DSAAllowances_WSD_setOtherMaximums_WSD_Binder_setOtherMaximums" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="setOtherMaximums_WSD">
+    <wsdl:port name="STEPS_UI_Maintenance_DSAAllowances_WSD_setOtherMaximums_WSD_Port" binding="tns:STEPS_UI_Maintenance_DSAAllowances_WSD_setOtherMaximums_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/STEPS_UI_Maintenance.DSAAllowances.WSD:setOtherMaximums_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

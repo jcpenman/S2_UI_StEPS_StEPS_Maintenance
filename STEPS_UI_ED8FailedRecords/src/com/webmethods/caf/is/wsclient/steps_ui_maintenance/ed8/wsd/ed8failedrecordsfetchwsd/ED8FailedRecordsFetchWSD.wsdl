@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions xmlns:tns="http://WMSTEPSIS/STEPS_UI_Maintenance/ED8/WSD/ED8FailedRecordsFetchWSD" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" name="ED8FailedRecordsFetchWSD" targetNamespace="http://WMSTEPSIS/STEPS_UI_Maintenance/ED8/WSD/ED8FailedRecordsFetchWSD">
+  <wsdl:types>
+    <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/STEPS_UI_Maintenance/ED8/WSD/ED8FailedRecordsFetchWSD" xmlns:SOAP_ENC="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" targetNamespace="http://WMSTEPSIS/STEPS_UI_Maintenance/ED8/WSD/ED8FailedRecordsFetchWSD">
+          
+          <xsd:complexType name="processED8FailedRecordsFromFile">
+            <xsd:sequence>
+              <xsd:element name="ED8FlatFileName" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="processED8FailedRecordsFromFileResponse">
+            <xsd:sequence>
+              <xsd:element name="ED8FailedRecords" nillable="true" type="tns:ArrayOfED8ProcessedRecordFailed"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="ED8ProcessedRecordFailed">
+            <xsd:sequence>
+              <xsd:element name="studRefId" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="studSessionId" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="studCourseYearID" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="recordFailedReasons" nillable="true" type="tns:ArrayOfstring"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="ArrayOfstring">
+<xsd:sequence>
+			<xsd:element name="ArrayOfstringItem" type="xsd:string" maxOccurs="unbounded"/>
+		</xsd:sequence>
+
+          </xsd:complexType>
+          <xsd:complexType name="ArrayOfED8ProcessedRecordFailed">
+<xsd:sequence>
+			<xsd:element name="ArrayOfED8ProcessedRecordFailedItem" type="tns:ED8ProcessedRecordFailed" maxOccurs="unbounded"/>
+		</xsd:sequence>
+
+          </xsd:complexType>
+        			<xsd:element name="processED8FailedRecordsFromFile" type="tns:processED8FailedRecordsFromFile"/>
+			<xsd:element name="processED8FailedRecordsFromFileResponse" type="tns:processED8FailedRecordsFromFileResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="ED8FailedRecordsFetchWSD_PortType_processED8FailedRecordsFromFile">
+    <wsdl:part name="parameters" element="tns:processED8FailedRecordsFromFile">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="ED8FailedRecordsFetchWSD_PortType_processED8FailedRecordsFromFileResponse">
+    <wsdl:part name="parameters" element="tns:processED8FailedRecordsFromFileResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="ED8FailedRecordsFetchWSD_PortType">
+    <wsdl:operation name="processED8FailedRecordsFromFile">
+      <wsdl:input message="tns:ED8FailedRecordsFetchWSD_PortType_processED8FailedRecordsFromFile">
+    </wsdl:input>
+      <wsdl:output message="tns:ED8FailedRecordsFetchWSD_PortType_processED8FailedRecordsFromFileResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_UI_Maintenance_ED8_WSD_ED8FailedRecordsFetchWSD_Binder" type="tns:ED8FailedRecordsFetchWSD_PortType">
+    <soap12:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="processED8FailedRecordsFromFile">
+      <soap12:operation soapAction="STEPS_UI_Maintenance_ED8_WSD_ED8FailedRecordsFetchWSD_Binder_processED8FailedRecordsFromFile" style="document"/>
+      <wsdl:input>
+        <soap12:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="ED8FailedRecordsFetchWSD">
+    <wsdl:port name="STEPS_UI_Maintenance_ED8_WSD_ED8FailedRecordsFetchWSD_Port" binding="tns:STEPS_UI_Maintenance_ED8_WSD_ED8FailedRecordsFetchWSD_Binder">
+      <soap12:address location="http://WMSTEPSIS:5555/ws/STEPS_UI_Maintenance.ED8.WSD:ED8FailedRecordsFetchWSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

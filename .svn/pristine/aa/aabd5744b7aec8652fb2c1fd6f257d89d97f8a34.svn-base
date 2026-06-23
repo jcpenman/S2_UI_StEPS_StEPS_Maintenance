@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions xmlns:tns="http://WMSTEPSIS/POC_UI_REPORT/WSD/getAllAwards_WSD" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" name="getAllAwards_WSD" targetNamespace="http://WMSTEPSIS/POC_UI_REPORT/WSD/getAllAwards_WSD">
+  <wsdl:types>
+    <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/POC_UI_REPORT/WSD/getAllAwards_WSD" xmlns:SOAP_ENC="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" targetNamespace="http://WMSTEPSIS/POC_UI_REPORT/WSD/getAllAwards_WSD">
+          
+          <xsd:complexType name="getAllAwardDetails">
+            <xsd:sequence>
+              <xsd:element name="stud_crse_year_id" nillable="true" type="xsd:string"/>
+              <xsd:element name="pipelineOption" nillable="true" type="xsd:string" minOccurs="0"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="getAllAwardDetailsResponse">
+            <xsd:sequence>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="ERROR_TEXT" nillable="true" type="xsd:string"/>
+              <xsd:element name="studAwards" nillable="true" type="tns:ArrayOfstudAwards"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="studAwards">
+            <xsd:sequence>
+              <xsd:element name="award_type_descript" nillable="true" type="xsd:string"/>
+              <xsd:element name="net_amount_awarded" nillable="true" type="xsd:string"/>
+              <xsd:element name="net_amount_paid" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="ArrayOfstudAwards">
+<xsd:sequence>
+			<xsd:element name="ArrayOfstudAwardsItem" type="tns:studAwards" maxOccurs="unbounded"/>
+		</xsd:sequence>
+
+          </xsd:complexType>
+        			<xsd:element name="getAllAwardDetails" type="tns:getAllAwardDetails"/>
+			<xsd:element name="getAllAwardDetailsResponse" type="tns:getAllAwardDetailsResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="getAllAwards_WSD_PortType_getAllAwardDetailsResponse">
+    <wsdl:part name="parameters" element="tns:getAllAwardDetailsResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="getAllAwards_WSD_PortType_getAllAwardDetails">
+    <wsdl:part name="parameters" element="tns:getAllAwardDetails">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="getAllAwards_WSD_PortType">
+    <wsdl:operation name="getAllAwardDetails">
+      <wsdl:input message="tns:getAllAwards_WSD_PortType_getAllAwardDetails">
+    </wsdl:input>
+      <wsdl:output message="tns:getAllAwards_WSD_PortType_getAllAwardDetailsResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="POC_UI_REPORT_WSD_getAllAwards_WSD_Binder" type="tns:getAllAwards_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="getAllAwardDetails">
+      <soap:operation soapAction="POC_UI_REPORT_WSD_getAllAwards_WSD_Binder_getAllAwardDetails" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="getAllAwards_WSD">
+    <wsdl:port name="POC_UI_REPORT_WSD_getAllAwards_WSD_Port" binding="tns:POC_UI_REPORT_WSD_getAllAwards_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/POC_UI_REPORT.WSD:getAllAwards_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

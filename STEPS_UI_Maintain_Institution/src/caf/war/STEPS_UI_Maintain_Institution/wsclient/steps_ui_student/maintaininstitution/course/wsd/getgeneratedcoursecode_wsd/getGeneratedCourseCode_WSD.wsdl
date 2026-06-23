@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions name="getGeneratedCourseCode_WSD" targetNamespace="http://192.168.186.204/STEPS_UI_Student.MaintainInstitution.Course.WSD:getGeneratedCourseCode_WSD" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:soapjms="http://www.w3.org/2010/soapjms/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://192.168.186.204/STEPS_UI_Student.MaintainInstitution.Course.WSD:getGeneratedCourseCode_WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://192.168.186.204/STEPS_UI_Student.MaintainInstitution.Course.WSD:getGeneratedCourseCode_WSD" xmlns:tns="http://192.168.186.204/STEPS_UI_Student.MaintainInstitution.Course.WSD:getGeneratedCourseCode_WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+          <xsd:element name="getGeneratedCourseCode" type="tns:getGeneratedCourseCode"/>
+          <xsd:element name="getGeneratedCourseCodeResponse" type="tns:getGeneratedCourseCodeResponse"/>
+          <xsd:complexType name="getGeneratedCourseCode">
+            <xsd:sequence>
+              <xsd:element name="instCode_in" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="getGeneratedCourseCodeResponse">
+            <xsd:sequence>
+              <xsd:element name="generatedCrseCode" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="getGeneratedCourseCode_WSD_PortType_getGeneratedCourseCode">
+    <wsdl:part name="parameters" element="tns:getGeneratedCourseCode">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="getGeneratedCourseCode_WSD_PortType_getGeneratedCourseCodeResponse">
+    <wsdl:part name="parameters" element="tns:getGeneratedCourseCodeResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="getGeneratedCourseCode_WSD_PortType">
+    <wsdl:operation name="getGeneratedCourseCode">
+      <wsdl:input message="tns:getGeneratedCourseCode_WSD_PortType_getGeneratedCourseCode">
+    </wsdl:input>
+      <wsdl:output message="tns:getGeneratedCourseCode_WSD_PortType_getGeneratedCourseCodeResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_UI_Student_MaintainInstitution_Course_WSD_getGeneratedCourseCode_WSD_Binder" type="tns:getGeneratedCourseCode_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="getGeneratedCourseCode">
+      <soap:operation soapAction="STEPS_UI_Student_MaintainInstitution_Course_WSD_getGeneratedCourseCode_WSD_Binder_getGeneratedCourseCode" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="STEPS_UI_Student.MaintainInstitution.Course.WSD.getGeneratedCourseCode_WSD">
+    <wsdl:port name="STEPS_UI_Student_MaintainInstitution_Course_WSD_getGeneratedCourseCode_WSD_Port" binding="tns:STEPS_UI_Student_MaintainInstitution_Course_WSD_getGeneratedCourseCode_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/STEPS_UI_Student.MaintainInstitution.Course.WSD:getGeneratedCourseCode_WSD/STEPS_UI_Student_MaintainInstitution_Course_WSD_getGeneratedCourseCode_WSD_Port"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

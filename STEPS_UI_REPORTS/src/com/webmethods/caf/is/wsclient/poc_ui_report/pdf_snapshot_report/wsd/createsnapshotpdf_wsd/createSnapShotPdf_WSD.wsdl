@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions xmlns:tns="http://WMSTEPSIS/POC_UI_REPORT/PDF_SNAPSHOT_REPORT/WSD/createSnapShotPdf_WSD" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" name="createSnapShotPdf_WSD" targetNamespace="http://WMSTEPSIS/POC_UI_REPORT/PDF_SNAPSHOT_REPORT/WSD/createSnapShotPdf_WSD">
+  <wsdl:types>
+    <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/POC_UI_REPORT/PDF_SNAPSHOT_REPORT/WSD/createSnapShotPdf_WSD" xmlns:SOAP_ENC="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" targetNamespace="http://WMSTEPSIS/POC_UI_REPORT/PDF_SNAPSHOT_REPORT/WSD/createSnapShotPdf_WSD">
+          
+          <xsd:complexType name="createPDFReport">
+            <xsd:sequence>
+              <xsd:element name="stud_ref_no_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="reportHeader" nillable="true" type="xsd:string"/>
+              <xsd:element name="studDetails" nillable="true" type="tns:ArrayOfPDFInput"/>
+              <xsd:element name="sessionHeader" nillable="true" type="xsd:string"/>
+              <xsd:element name="sessionDetails" nillable="true" type="tns:ArrayOfPDFInput"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="PDFInput">
+            <xsd:sequence>
+              <xsd:element name="Label" nillable="true" type="xsd:string"/>
+              <xsd:element name="Value" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="ArrayOfPDFInput">
+<xsd:sequence>
+			<xsd:element name="ArrayOfPDFInputItem" type="tns:PDFInput" maxOccurs="unbounded"/>
+		</xsd:sequence>
+
+          </xsd:complexType>
+          <xsd:complexType name="createPDFReportResponse">
+            <xsd:sequence>
+              <xsd:element name="ERROR_TEXT" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        			<xsd:element name="createPDFReport" type="tns:createPDFReport"/>
+			<xsd:element name="createPDFReportResponse" type="tns:createPDFReportResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="createSnapShotPdf_WSD_PortType_createPDFReportResponse">
+    <wsdl:part name="parameters" element="tns:createPDFReportResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="createSnapShotPdf_WSD_PortType_createPDFReport">
+    <wsdl:part name="parameters" element="tns:createPDFReport">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="createSnapShotPdf_WSD_PortType">
+    <wsdl:operation name="createPDFReport">
+      <wsdl:input message="tns:createSnapShotPdf_WSD_PortType_createPDFReport">
+    </wsdl:input>
+      <wsdl:output message="tns:createSnapShotPdf_WSD_PortType_createPDFReportResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="POC_UI_REPORT_PDF_SNAPSHOT_REPORT_WSD_createSnapShotPdf_WSD_Binder" type="tns:createSnapShotPdf_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="createPDFReport">
+      <soap:operation soapAction="POC_UI_REPORT_PDF_SNAPSHOT_REPORT_WSD_createSnapShotPdf_WSD_Binder_createPDFReport" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="createSnapShotPdf_WSD">
+    <wsdl:port name="POC_UI_REPORT_PDF_SNAPSHOT_REPORT_WSD_createSnapShotPdf_WSD_Port" binding="tns:POC_UI_REPORT_PDF_SNAPSHOT_REPORT_WSD_createSnapShotPdf_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/POC_UI_REPORT.PDF_SNAPSHOT_REPORT.WSD:createSnapShotPdf_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

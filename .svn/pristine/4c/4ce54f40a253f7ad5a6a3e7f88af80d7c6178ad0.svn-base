@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions xmlns:tns="http://WMSTEPSIS/StEPS_UI_Report/WSD/getCategoriesAllAppendedList_WSD" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" name="getCategoriesAllAppendedList_WSD" targetNamespace="http://WMSTEPSIS/StEPS_UI_Report/WSD/getCategoriesAllAppendedList_WSD">
+  <wsdl:types>
+    <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/StEPS_UI_Report/WSD/getCategoriesAllAppendedList_WSD" xmlns:SOAP_ENC="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" targetNamespace="http://WMSTEPSIS/StEPS_UI_Report/WSD/getCategoriesAllAppendedList_WSD">
+          
+          <xsd:complexType name="getCategoriesAllAppendedList">
+            <xsd:sequence>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="getCategoriesAllAppendedListResponse">
+            <xsd:sequence>
+              <xsd:element name="allAppendedCategories" nillable="true" type="tns:ArrayOfCategory"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="Category">
+            <xsd:sequence>
+              <xsd:element name="batchTypeCode" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="documentTypeCode" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="taskType" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="categoryName" nillable="true" type="xsd:string"/>
+              <xsd:element name="categoryNameDisplayLabel" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="ArrayOfCategory">
+<xsd:sequence>
+			<xsd:element name="ArrayOfCategoryItem" type="tns:Category" maxOccurs="unbounded"/>
+		</xsd:sequence>
+
+          </xsd:complexType>
+        			<xsd:element name="getCategoriesAllAppendedList" type="tns:getCategoriesAllAppendedList"/>
+			<xsd:element name="getCategoriesAllAppendedListResponse" type="tns:getCategoriesAllAppendedListResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="getCategoriesAllAppendedList_WSD_PortType_getCategoriesAllAppendedListResponse">
+    <wsdl:part name="parameters" element="tns:getCategoriesAllAppendedListResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="getCategoriesAllAppendedList_WSD_PortType_getCategoriesAllAppendedList">
+    <wsdl:part name="parameters" element="tns:getCategoriesAllAppendedList">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="getCategoriesAllAppendedList_WSD_PortType">
+    <wsdl:operation name="getCategoriesAllAppendedList">
+      <wsdl:input message="tns:getCategoriesAllAppendedList_WSD_PortType_getCategoriesAllAppendedList">
+    </wsdl:input>
+      <wsdl:output message="tns:getCategoriesAllAppendedList_WSD_PortType_getCategoriesAllAppendedListResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="StEPS_UI_Report_WSD_getCategoriesAllAppendedList_WSD_Binder" type="tns:getCategoriesAllAppendedList_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="getCategoriesAllAppendedList">
+      <soap:operation soapAction="StEPS_UI_Report_WSD_getCategoriesAllAppendedList_WSD_Binder_getCategoriesAllAppendedList" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="getCategoriesAllAppendedList_WSD">
+    <wsdl:port name="StEPS_UI_Report_WSD_getCategoriesAllAppendedList_WSD_Port" binding="tns:StEPS_UI_Report_WSD_getCategoriesAllAppendedList_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/StEPS_UI_Report.WSD:getCategoriesAllAppendedList_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

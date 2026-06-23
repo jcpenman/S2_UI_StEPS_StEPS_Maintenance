@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions xmlns:tns="http://WMSTEPSIS/STEPS_UI_Maintenance/DSAAllowances/WSD/valOthMax_WSD" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" name="valOthMax_WSD" targetNamespace="http://WMSTEPSIS/STEPS_UI_Maintenance/DSAAllowances/WSD/valOthMax_WSD">
+  <wsdl:types>
+    <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/STEPS_UI_Maintenance/DSAAllowances/WSD/valOthMax_WSD" xmlns:SOAP_ENC="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" targetNamespace="http://WMSTEPSIS/STEPS_UI_Maintenance/DSAAllowances/WSD/valOthMax_WSD">
+          
+          <xsd:complexType name="validateOtherMaximums">
+            <xsd:sequence>
+              <xsd:element name="amendedOtherMaximums" nillable="true" type="tns:OtherMaximum"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="OtherMaximum">
+            <xsd:sequence>
+              <xsd:element name="STUD_RATE_ID" nillable="true" type="xsd:string"/>
+              <xsd:element name="DISAB_NON_MED_MAX" nillable="true" type="xsd:string"/>
+              <xsd:element name="DISAB_EQUIP_MAX" nillable="true" type="xsd:string"/>
+              <xsd:element name="DISAB_BASIC_MAX" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="validateOtherMaximumsResponse">
+            <xsd:sequence>
+              <xsd:element name="isValid" nillable="true" type="xsd:boolean"/>
+              <xsd:element name="validationMessages" nillable="true" type="tns:ArrayOfstring"/>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="ArrayOfstring">
+<xsd:sequence>
+			<xsd:element name="ArrayOfstringItem" type="xsd:string" maxOccurs="unbounded"/>
+		</xsd:sequence>
+
+          </xsd:complexType>
+        			<xsd:element name="validateOtherMaximums" type="tns:validateOtherMaximums"/>
+			<xsd:element name="validateOtherMaximumsResponse" type="tns:validateOtherMaximumsResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="valOthMax_WSD_PortType_validateOtherMaximums">
+    <wsdl:part name="parameters" element="tns:validateOtherMaximums">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="valOthMax_WSD_PortType_validateOtherMaximumsResponse">
+    <wsdl:part name="parameters" element="tns:validateOtherMaximumsResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="valOthMax_WSD_PortType">
+    <wsdl:operation name="validateOtherMaximums">
+      <wsdl:input message="tns:valOthMax_WSD_PortType_validateOtherMaximums">
+    </wsdl:input>
+      <wsdl:output message="tns:valOthMax_WSD_PortType_validateOtherMaximumsResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_UI_Maintenance_DSAAllowances_WSD_valOthMax_WSD_Binder" type="tns:valOthMax_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="validateOtherMaximums">
+      <soap:operation soapAction="STEPS_UI_Maintenance_DSAAllowances_WSD_valOthMax_WSD_Binder_validateOtherMaximums" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="valOthMax_WSD">
+    <wsdl:port name="STEPS_UI_Maintenance_DSAAllowances_WSD_valOthMax_WSD_Port" binding="tns:STEPS_UI_Maintenance_DSAAllowances_WSD_valOthMax_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/STEPS_UI_Maintenance.DSAAllowances.WSD:valOthMax_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

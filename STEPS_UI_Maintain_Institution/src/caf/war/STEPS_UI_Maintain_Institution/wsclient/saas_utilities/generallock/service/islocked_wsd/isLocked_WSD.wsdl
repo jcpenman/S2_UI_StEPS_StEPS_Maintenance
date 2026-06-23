@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions name="isLocked_WSD" targetNamespace="http://saas204/SAAS_Utilities.generallock.flow" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:soapjms="http://www.w3.org/2010/soapjms/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://saas204/SAAS_Utilities.generallock.flow" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://saas204/SAAS_Utilities.generallock.flow" xmlns:tns="http://saas204/SAAS_Utilities.generallock.flow" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+          <xsd:element name="FS_isLocked" type="tns:FS_isLocked"/>
+          <xsd:element name="FS_isLockedResponse" type="tns:FS_isLockedResponse"/>
+          <xsd:complexType name="FS_isLocked">
+            <xsd:sequence>
+              <xsd:element name="USERNAME_IN" nillable="true" type="xsd:string"/>
+              <xsd:element name="REFERENCE_TYPE_IN" nillable="true" type="xsd:string"/>
+              <xsd:element name="REFERENCE_ID_IN" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="FS_isLockedResponse">
+            <xsd:sequence>
+              <xsd:element name="LOCKED_STATUS" nillable="true" type="xsd:string"/>
+              <xsd:element name="LOCKED_MESSAGE" nillable="true" type="xsd:string"/>
+              <xsd:element name="LOCKED_BY" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="FS_isLocked_WSD_PortType_FS_isLocked">
+    <wsdl:part name="parameters" element="tns:FS_isLocked">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="FS_isLocked_WSD_PortType_FS_isLockedResponse">
+    <wsdl:part name="parameters" element="tns:FS_isLockedResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="FS_isLocked_WSD_PortType">
+    <wsdl:operation name="FS_isLocked">
+      <wsdl:input message="tns:FS_isLocked_WSD_PortType_FS_isLocked">
+    </wsdl:input>
+      <wsdl:output message="tns:FS_isLocked_WSD_PortType_FS_isLockedResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="SAAS_Utilities_generallock_flow_FS_isLocked_WSD_Binder" type="tns:FS_isLocked_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="FS_isLocked">
+      <soap:operation soapAction="SAAS_Utilities_generallock_flow_FS_isLocked_WSD_Binder_FS_isLocked" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="SAAS_Utilities.generallock.service.isLocked_WSD">
+    <wsdl:port name="SAAS_Utilities_generallock_flow_FS_isLocked_WSD_Port" binding="tns:SAAS_Utilities_generallock_flow_FS_isLocked_WSD_Binder">
+      <soap:address location="http://saas204:5555/ws/SAAS_Utilities.generallock.service:isLocked_WSD/SAAS_Utilities_generallock_flow_FS_isLocked_WSD_Port"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

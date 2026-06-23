@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pageflow:Pageflow xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:pageflow="http://www.sybase.com/suade/pageflow" id="pf14230517996750" configfile="/STEPS_UI_NMSBPaymentDates/WebContent/WEB-INF/faces-config.xml">
+  <nodes xsi:type="pageflow:PFPage" name="Nmsbpaymentdatesui/*" x="122" y="178" id="pf14231304241220" referenceLink="//@navigationRule.0/@fromViewId|" outlinks="pf14231304241221" path="/Nmsbpaymentdatesui/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="Nmsbpaymentdatesui/default.view" x="338" y="178" id="pf14231304241222" referenceLink="//@navigationRule.0/@navigationCase.0/@toViewId|" inlinks="pf14231304241221" path="/Nmsbpaymentdatesui/default.view"/>
+  <links id="pf14231304241221" target="pf14231304241222" source="pf14231304241220" outcome="default"/>
+</pageflow:Pageflow>

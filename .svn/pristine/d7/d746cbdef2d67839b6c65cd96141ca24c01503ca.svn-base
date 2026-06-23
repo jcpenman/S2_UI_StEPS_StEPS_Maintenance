@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions xmlns:tns="http://WMSTEPSIS/STEPS_UI_Maintenance/Nominee/WSD/getNominee_WSD" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" name="getNominee_WSD" targetNamespace="http://WMSTEPSIS/STEPS_UI_Maintenance/Nominee/WSD/getNominee_WSD">
+  <wsdl:types>
+    <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/STEPS_UI_Maintenance/Nominee/WSD/getNominee_WSD" targetNamespace="http://WMSTEPSIS/STEPS_UI_Maintenance/Nominee/WSD/getNominee_WSD">
+          <xsd:complexType name="getNominee">
+            <xsd:sequence>
+              <xsd:element name="nominee_id_in" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="getNomineeResponse">
+            <xsd:sequence>
+              <xsd:element name="Nominee" nillable="true" type="tns:Nominee"/>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="Nominee">
+            <xsd:sequence>
+              <xsd:element name="Forename" nillable="true" type="xsd:string"/>
+              <xsd:element name="Surname" nillable="true" type="xsd:string"/>
+              <xsd:element name="CompanyName" nillable="true" type="xsd:string"/>
+              <xsd:element name="PayeeName" nillable="true" type="xsd:string"/>
+              <xsd:element name="HouseNoName" nillable="true" type="xsd:string"/>
+              <xsd:element name="Addr1" nillable="true" type="xsd:string"/>
+              <xsd:element name="Addr2" nillable="true" type="xsd:string"/>
+              <xsd:element name="Addr3" nillable="true" type="xsd:string"/>
+              <xsd:element name="Addr4" nillable="true" type="xsd:string"/>
+              <xsd:element name="PostCode" nillable="true" type="xsd:string"/>
+              <xsd:element name="TeleNo" nillable="true" type="xsd:string"/>
+              <xsd:element name="BankAccount" nillable="true" type="xsd:string"/>
+              <xsd:element name="SortCode" nillable="true" type="xsd:string"/>
+              <xsd:element name="PaymentMethod" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        			<xsd:element name="getNominee" type="tns:getNominee"/>
+			<xsd:element name="getNomineeResponse" type="tns:getNomineeResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="getNominee_WSD_PortType_getNominee">
+    <wsdl:part name="parameters" element="tns:getNominee">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="getNominee_WSD_PortType_getNomineeResponse">
+    <wsdl:part name="parameters" element="tns:getNomineeResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="getNominee_WSD_PortType">
+    <wsdl:operation name="getNominee">
+      <wsdl:input message="tns:getNominee_WSD_PortType_getNominee">
+    </wsdl:input>
+      <wsdl:output message="tns:getNominee_WSD_PortType_getNomineeResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_UI_Maintenance_Nominee_WSD_getNominee_WSD_Binder" type="tns:getNominee_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="getNominee">
+      <soap:operation soapAction="STEPS_UI_Maintenance_Nominee_WSD_getNominee_WSD_Binder_getNominee" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="getNominee_WSD">
+    <wsdl:port name="STEPS_UI_Maintenance_Nominee_WSD_getNominee_WSD_Port" binding="tns:STEPS_UI_Maintenance_Nominee_WSD_getNominee_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/STEPS_UI_Maintenance.Nominee.WSD:getNominee_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

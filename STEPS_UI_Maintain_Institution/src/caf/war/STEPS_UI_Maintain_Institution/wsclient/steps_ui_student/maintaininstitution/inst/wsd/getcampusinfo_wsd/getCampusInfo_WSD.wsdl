@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions name="getCampusInfo_WSD" targetNamespace="http://saas204/STEPS_UI_Student.MaintainInstitution.Inst.Flow" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:soapjms="http://www.w3.org/2010/soapjms/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://saas204/STEPS_UI_Student.MaintainInstitution.Inst.Flow" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://saas204/STEPS_UI_Student.MaintainInstitution.Inst.Flow" xmlns:tns="http://saas204/STEPS_UI_Student.MaintainInstitution.Inst.Flow" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+          <xsd:element name="getCampusInfo" type="tns:getCampusInfo"/>
+          <xsd:element name="getCampusInfoResponse" type="tns:getCampusInfoResponse"/>
+          <xsd:complexType name="getCampusInfo">
+            <xsd:sequence>
+              <xsd:element name="instCode_in" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="getCampusInfoResponse">
+            <xsd:sequence>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element maxOccurs="unbounded" name="CampusInfo" nillable="true" type="tns:GenericDD"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="GenericDD">
+            <xsd:sequence>
+              <xsd:element name="value" nillable="true" type="xsd:string"/>
+              <xsd:element name="label" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="getCampusInfo_WSD_PortType_getCampusInfoResponse">
+    <wsdl:part name="parameters" element="tns:getCampusInfoResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="getCampusInfo_WSD_PortType_getCampusInfo">
+    <wsdl:part name="parameters" element="tns:getCampusInfo">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="getCampusInfo_WSD_PortType">
+    <wsdl:operation name="getCampusInfo">
+      <wsdl:input message="tns:getCampusInfo_WSD_PortType_getCampusInfo">
+    </wsdl:input>
+      <wsdl:output message="tns:getCampusInfo_WSD_PortType_getCampusInfoResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_UI_Student_MaintainInstitution_Inst_Flow_getCampusInfo_WSD_Binder" type="tns:getCampusInfo_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="getCampusInfo">
+      <soap:operation soapAction="STEPS_UI_Student_MaintainInstitution_Inst_Flow_getCampusInfo_WSD_Binder_getCampusInfo" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="STEPS_UI_Student.MaintainInstitution.Inst.WSD.getCampusInfo_WSD">
+    <wsdl:port name="STEPS_UI_Student_MaintainInstitution_Inst_Flow_getCampusInfo_WSD_Port" binding="tns:STEPS_UI_Student_MaintainInstitution_Inst_Flow_getCampusInfo_WSD_Binder">
+      <soap:address location="http://saas204:5555/ws/STEPS_UI_Student.MaintainInstitution.Inst.WSD:getCampusInfo_WSD/STEPS_UI_Student_MaintainInstitution_Inst_Flow_getCampusInfo_WSD_Port"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

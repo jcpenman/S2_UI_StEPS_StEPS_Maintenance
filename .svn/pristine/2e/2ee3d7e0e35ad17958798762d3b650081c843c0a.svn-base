@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions name="executeSearch_WSD" targetNamespace="http://192.168.186.204/STEPS_UI_Maintenance.TermDatesAudit.WSD:executeSearch_WSD" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:soapjms="http://www.w3.org/2010/soapjms/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://192.168.186.204/STEPS_UI_Maintenance.TermDatesAudit.WSD:executeSearch_WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://192.168.186.204/STEPS_UI_Maintenance.TermDatesAudit.WSD:executeSearch_WSD" xmlns:tns="http://192.168.186.204/STEPS_UI_Maintenance.TermDatesAudit.WSD:executeSearch_WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+          <xsd:element name="executeSearch" type="tns:executeSearch"/>
+          <xsd:element name="executeSearchResponse" type="tns:executeSearchResponse"/>
+          <xsd:complexType name="executeSearch">
+            <xsd:sequence>
+              <xsd:element name="searchCriteria" nillable="true" type="tns:SearchCriteria"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="SearchCriteria">
+            <xsd:sequence>
+              <xsd:element name="instCode" nillable="true" type="xsd:string"/>
+              <xsd:element name="crseCode" nillable="true" type="xsd:string"/>
+              <xsd:element name="username" nillable="true" type="xsd:string"/>
+              <xsd:element name="action" nillable="true" type="xsd:string"/>
+              <xsd:element name="dateFrom" nillable="true" type="xsd:string"/>
+              <xsd:element name="dateTo" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="executeSearchResponse">
+            <xsd:sequence>
+              <xsd:element name="searchCriteriaValidation" nillable="true" type="tns:SearchCriteriaValidation"/>
+              <xsd:element name="searchResults" nillable="true" type="tns:SearchResultSet"/>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="SearchCriteriaValidation">
+            <xsd:sequence>
+              <xsd:element name="isValidSearchCriteria" nillable="true" type="xsd:string"/>
+              <xsd:element name="searchCriteriaValidationMsg" nillable="true" type="xsd:string"/>
+              <xsd:element name="runInstitutionSearch" nillable="true" type="xsd:string"/>
+              <xsd:element name="runCourseSearch" nillable="true" type="xsd:string"/>
+              <xsd:element name="matchedInstitutionName" nillable="true" type="xsd:string"/>
+              <xsd:element name="matchedCourseName" nillable="true" type="xsd:string"/>
+              <xsd:element name="matchedEmployeeName" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="SearchResultSet">
+            <xsd:sequence>
+              <xsd:element maxOccurs="unbounded" name="institutionResults" nillable="true" type="tns:SearchResult"/>
+              <xsd:element maxOccurs="unbounded" name="institutionTermResults" nillable="true" type="tns:SearchResult"/>
+              <xsd:element maxOccurs="unbounded" name="campusResults" nillable="true" type="tns:SearchResult"/>
+              <xsd:element maxOccurs="unbounded" name="financeResults" nillable="true" type="tns:SearchResult"/>
+              <xsd:element maxOccurs="unbounded" name="courseResults" nillable="true" type="tns:SearchResult"/>
+              <xsd:element maxOccurs="unbounded" name="courseSessionResults" nillable="true" type="tns:SearchResult"/>
+              <xsd:element maxOccurs="unbounded" name="courseYearResults" nillable="true" type="tns:SearchResult"/>
+              <xsd:element maxOccurs="unbounded" name="courseTermResults" nillable="true" type="tns:SearchResult"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="SearchResult">
+            <xsd:sequence>
+              <xsd:element name="rowNum" nillable="true" type="xsd:string"/>
+              <xsd:element name="auditTab" nillable="true" type="xsd:string"/>
+              <xsd:element name="auditDateTime" nillable="true" type="xsd:string"/>
+              <xsd:element name="sortableAuditDateTime" nillable="true" type="xsd:string"/>
+              <xsd:element name="instCode" nillable="true" type="xsd:string"/>
+              <xsd:element name="instName" nillable="true" type="xsd:string"/>
+              <xsd:element name="crseCode" nillable="true" type="xsd:string"/>
+              <xsd:element name="crseName" nillable="true" type="xsd:string"/>
+              <xsd:element name="campusName" nillable="true" type="xsd:string"/>
+              <xsd:element name="sessionCode" nillable="true" type="xsd:string"/>
+              <xsd:element name="crseYearNo" nillable="true" type="xsd:string"/>
+              <xsd:element name="termNo" nillable="true" type="xsd:string"/>
+              <xsd:element name="columnName" nillable="true" type="xsd:string"/>
+              <xsd:element name="oldValue" nillable="true" type="xsd:string"/>
+              <xsd:element name="newValue" nillable="true" type="xsd:string"/>
+              <xsd:element name="action" nillable="true" type="xsd:string"/>
+              <xsd:element name="username" nillable="true" type="xsd:string"/>
+              <xsd:element name="employeeName" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="executeSearch_WSD_PortType_executeSearchResponse">
+    <wsdl:part name="parameters" element="tns:executeSearchResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="executeSearch_WSD_PortType_executeSearch">
+    <wsdl:part name="parameters" element="tns:executeSearch">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="executeSearch_WSD_PortType">
+    <wsdl:operation name="executeSearch">
+      <wsdl:input message="tns:executeSearch_WSD_PortType_executeSearch">
+    </wsdl:input>
+      <wsdl:output message="tns:executeSearch_WSD_PortType_executeSearchResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_UI_Maintenance_TermDatesAudit_WSD_executeSearch_WSD_Binder" type="tns:executeSearch_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="executeSearch">
+      <soap:operation soapAction="STEPS_UI_Maintenance_TermDatesAudit_WSD_executeSearch_WSD_Binder_executeSearch" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="STEPS_UI_Maintenance.TermDatesAudit.WSD.executeSearch_WSD">
+    <wsdl:port name="STEPS_UI_Maintenance_TermDatesAudit_WSD_executeSearch_WSD_Port" binding="tns:STEPS_UI_Maintenance_TermDatesAudit_WSD_executeSearch_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/STEPS_UI_Maintenance.TermDatesAudit.WSD:executeSearch_WSD/STEPS_UI_Maintenance_TermDatesAudit_WSD_executeSearch_WSD_Port"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>
